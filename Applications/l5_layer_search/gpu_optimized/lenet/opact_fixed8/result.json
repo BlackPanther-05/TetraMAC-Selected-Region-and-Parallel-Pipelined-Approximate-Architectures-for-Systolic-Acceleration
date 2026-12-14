@@ -1,0 +1,82 @@
+{
+  "model": "lenet",
+  "design": "opact",
+  "level": 5,
+  "numeric_mode": "fixed8",
+  "status": {
+    "stop_reason": "all_layers_feasible",
+    "generations_completed": 0,
+    "evaluations": 1,
+    "objectives": [
+      "maximize_accuracy",
+      "maximize_approximate_layer_fraction"
+    ]
+  },
+  "selected": {
+    "accuracy": 0.972,
+    "seconds_per_sample": 0.0004954814439988696,
+    "samples": 500,
+    "metrics": {},
+    "genes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relative_drop": 0.012195121951219523,
+    "feasible": true,
+    "approximate_layers": 6,
+    "total_layers": 6
+  },
+  "search_archive": [
+    {
+      "accuracy": 0.972,
+      "seconds_per_sample": 0.0004954814439988696,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "relative_drop": 0.012195121951219523,
+      "feasible": true,
+      "approximate_layers": 6,
+      "total_layers": 6
+    }
+  ],
+  "heldout": {
+    "accuracy": 0.972,
+    "seconds_per_sample": 0.0005171752040005231,
+    "samples": 500,
+    "metrics": {}
+  },
+  "heldout_relative_drop": 0.014198782961460458,
+  "heldout_feasible": true,
+  "selected_layers": [
+    "conv1",
+    "conv2",
+    "conv3",
+    "fc1",
+    "fc2",
+    "fc3"
+  ],
+  "energy": {
+    "approximate_multiplications_per_sample": 273192.0,
+    "exact_multiplications_per_sample": 0.0,
+    "genus_design": "opact_fixed_point_mul_L5",
+    "power_reference_frequency_mhz": 1000.0,
+    "frequency_assumption": "Genus constraint clock; verify against power activity",
+    "switching_energy_per_mul_pj": 0.0311352,
+    "total_energy_per_mul_pj": 0.056506799999999996,
+    "approximate_switching_energy_per_sample_pj": 8505.8875584,
+    "approximate_total_energy_per_sample_pj": 15437.2057056,
+    "combined_multiplier_energy_per_sample_pj": 15437.2057056,
+    "exclusions": "non-multiplier arithmetic, quantization adapters, memory, control; exact-layer energy unknown unless provided"
+  }
+}

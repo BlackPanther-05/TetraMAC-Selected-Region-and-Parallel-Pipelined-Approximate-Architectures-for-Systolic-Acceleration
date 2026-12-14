@@ -1,0 +1,3 @@
+model,design,numeric_mode,approximate_layers,total_layers,heldout_feasible,heldout_accuracy,heldout_relative_drop,approximate_energy_pj,combined_energy_pj,stop_reason
+lenet,proposed_2,fp32,6,6,True,0.986,0.0,94626.605808,94626.605808,all_layers_feasible
+bert,proposed_2,fp32,44,44,True,0.8555045871559633,0.0026737967914437694,28335321.810432,28335321.810432,all_layers_feasible

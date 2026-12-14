@@ -1,0 +1,45 @@
+{
+  "timestamp_utc": "2026-11-13T11:02:58.676024+00:00",
+  "status": "CPU backend/control validation passed; GPU application validation pending",
+  "designs": [
+    "base",
+    "ampps",
+    "pctm",
+    "opact",
+    "scaletrim",
+    "proposed",
+    "four-regions",
+    "four-computation-pipeline"
+  ],
+  "formats": [
+    "uint8",
+    "int8",
+    "fixed8",
+    "fp8",
+    "fp32"
+  ],
+  "design_format_configurations": 40,
+  "unit_tests_passed": 11,
+  "tiled_matmul_subcases": 40,
+  "exhaustive_eight_bit_pairs_per_design_format_real_lane": 65536,
+  "fp32_vectors_per_design_real_lane": 5481,
+  "gpu_application_inference_run": false,
+  "reason": "NVIDIA driver unavailable; torch.cuda.is_available() is false; inference preflight correctly exited 2",
+  "application_accuracy_or_speed_claimed": false,
+  "source_sha256": {
+    "Applications/run_multiplier_applications.py": "c118390e580cc17bbd0cc2d0ea39508820d64f207946042bb229d780adff0e6f",
+    "Applications/multiplier_application_backend.py": "5bed7e806b97d41763e44458e0d016a063658ea76d8fdff51e42a7c0096df72a",
+    "Applications/tests/test_multiplier_applications.py": "61688ab3e0431b0aed2c5f9e96038f56177e63e88a0737fb9282e17d8556de78",
+    "Applications/MULTIPLIER_APPLICATIONS.md": "127840c5460f1d8783dbc64a93a150c0a3583b6c3a1d6ae62cadf4cd016f039d"
+  },
+  "backend_manifest_sha256": {
+    "base": "a055c8e4c9fdce50ba41df3b6a68a2ad9b823903bb70eda6ba8a5033f9961700",
+    "ampps": "1bf26c35ed63476102a5c81faa0a9ee10840138f7eb0d71bb07a339cb7e067a8",
+    "pctm": "fab8225112457ba3200d7eb7b878200055dd1422916391e54b89fed23b5c4acb",
+    "opact": "502fdb44d57e89dc821abae5a9e6d7d2d05022930d4a99a44439a879aa6d86bf",
+    "scaletrim": "bec5141bac22cacd5ff07476bc2e250b0dc48e0a55b9b8342b0c36a62b4fc84f",
+    "proposed": "ae75c93d2aa2c49b4d5f1a8e7dc6c6668df6330fcb5d2592c06b8acb58660a78",
+    "four-regions": "944acb07eff80b40fd4eb71c8bbb5efc86c8067693b737d72d60b7a208ea0e6c",
+    "four-computation-pipeline": "761a817bcdd9f00e30224b6fc9cfd5eab400d898951901eb2b168645827385b7"
+  }
+}

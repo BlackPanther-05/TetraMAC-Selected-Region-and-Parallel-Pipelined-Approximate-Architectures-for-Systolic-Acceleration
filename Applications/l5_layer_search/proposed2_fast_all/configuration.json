@@ -1,0 +1,41 @@
+{
+  "prepare": false,
+  "baseline_only": false,
+  "models": [
+    "lenet",
+    "bert",
+    "hubert",
+    "gpt2"
+  ],
+  "designs": [
+    "proposed_2"
+  ],
+  "numeric_modes": [
+    "fp32"
+  ],
+  "device": "cuda:0",
+  "batch_size": 8,
+  "product_chunk": 64,
+  "tile_group": 8,
+  "row_group": 8,
+  "data_workers": 4,
+  "compile_threads": 0,
+  "product_backend": "torch-compile",
+  "no_compile_products": false,
+  "verify_backend": false,
+  "population": 8,
+  "generations": 8,
+  "patience": 3,
+  "max_evals": 32,
+  "max_seconds": 0,
+  "fast": true,
+  "max_accuracy_drop": 0.02,
+  "seed": 42,
+  "max_samples": 1000,
+  "hide_progress": false,
+  "cache": "/home/nipun/Nipun/Research_projects/Approx_t_multiplier_distance/Applications/rtl_layer_cache",
+  "out_dir": "Applications/l5_layer_search/proposed2_fast_all",
+  "genus_csv": "/home/nipun/Nipun/Research_projects/Approx_t_multiplier_distance/Paper_Results/ASIC_Results/genus/asic_genus_summary.csv",
+  "power_frequency_mhz": null,
+  "exact_energy_pj": null
+}

@@ -1,0 +1,15 @@
+{
+  "gpt2": {
+    "baseline": {
+      "acc": 0.9071100917431193,
+      "latency": 0.005615154572296888,
+      "throughput": 178.08948749757187,
+      "dtype": "float32",
+      "dataset": "glue/sst2",
+      "split": "validation",
+      "samples": 872,
+      "checkpoint": "/home/nipun/Nipun/Research_projects/Approx_t_multiplier_distance/Applications/GPT2/gpt2_sst2_best_lora",
+      "device": "cuda"
+    }
+  }
+}

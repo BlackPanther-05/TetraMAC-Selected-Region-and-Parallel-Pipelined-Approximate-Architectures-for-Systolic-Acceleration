@@ -1,0 +1,2 @@
+acc,latency,throughput,layers,region_summary
+0.8509174311926605,0.0174302450998541,57.3715397730334,bert.encoder.layer.0.attention.self.query,-

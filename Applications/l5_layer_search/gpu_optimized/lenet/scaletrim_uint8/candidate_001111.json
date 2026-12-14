@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.106,
+  "seconds_per_sample": 0.00041184909799994783,
+  "samples": 500,
+  "metrics": {},
+  "genes": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ]
+}

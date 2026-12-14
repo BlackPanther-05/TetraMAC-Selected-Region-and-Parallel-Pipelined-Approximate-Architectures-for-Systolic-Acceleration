@@ -1,0 +1,17 @@
+{
+  "signature": "6b725a44798d311715b3cc0d686d904fe8fa14fa18af19b3d1b8e3876744780a",
+  "genes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "evaluation": {
+    "accuracy": 0.9892,
+    "seconds_per_sample": 0.0013458733208477497,
+    "samples": 5000,
+    "metrics": {}
+  }
+}

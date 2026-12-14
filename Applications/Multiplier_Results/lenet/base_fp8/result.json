@@ -1,0 +1,138 @@
+{
+  "signature": "1624624ad85019d6b13622fe293bc75cfd20eeca94d4439367c68f52f9426c78",
+  "status": "completed",
+  "summary": {
+    "job": "lenet/base/fp8",
+    "model": "lenet",
+    "design": "base",
+    "numeric_mode": "fp8",
+    "signature": "1624624ad85019d6b13622fe293bc75cfd20eeca94d4439367c68f52f9426c78",
+    "status": "completed",
+    "reference_search_accuracy": 0.9894,
+    "reference_heldout_accuracy": 0.9858,
+    "total_layers": 6,
+    "dataset_scope": "full available evaluation split",
+    "search_samples": 5000,
+    "heldout_samples": 5000,
+    "gpu": "NVIDIA RTX 4000 Ada Generation",
+    "seed": 42,
+    "batch_size": 4,
+    "max_accuracy_drop": 0.02,
+    "worst_case_accuracy_drop": 0.03,
+    "all_layer_max_drop": 0.01,
+    "product_chunk": 32,
+    "tile_group": 8,
+    "row_group": 4,
+    "all_layers_accuracy": 0.986,
+    "all_layers_relative_drop": 0.0034364261168384463,
+    "all_layers_no_degradation": false,
+    "all_layers_early_stop": true,
+    "selected_layers": 6,
+    "selected_accuracy_tier": "preferred",
+    "selected_search_accuracy": 0.986,
+    "heldout_accuracy": 0.983,
+    "heldout_relative_drop": 0.002840332724690632,
+    "heldout_feasible": true,
+    "heldout_preferred": true,
+    "heldout_accuracy_tier": "preferred",
+    "heldout_no_degradation": false,
+    "numerical_status": "finite_outputs",
+    "approximate_multiplications_per_sample": 273192.0,
+    "total_multiplications_per_sample": 273192.0,
+    "multiplication_coverage": 1.0,
+    "stop_reason": "all_layers_below_early_stop_threshold",
+    "evaluations": 1,
+    "gpu_seconds_per_sample": 0.001240498253144324,
+    "wall_seconds": 12.456055295653641,
+    "latency_scope": "CUDA numerical emulation including first-use compilation where applicable; not FPGA/ASIC latency",
+    "hardware_energy_pj": null,
+    "product_backend": "torch_compile_cuda",
+    "compile_fallback": null
+  },
+  "search_status": {
+    "stop_reason": "all_layers_below_early_stop_threshold",
+    "generations_completed": 0,
+    "all_layers_accuracy": 0.986,
+    "all_layers_relative_drop": 0.0034364261168384463,
+    "all_layers_early_stop": true,
+    "objectives": [
+      "maximize_accuracy",
+      "maximize_approximate_layer_fraction"
+    ],
+    "selected_accuracy_tier": "preferred",
+    "evaluations": 1
+  },
+  "selected": {
+    "accuracy": 0.986,
+    "seconds_per_sample": 0.0012485065568238498,
+    "samples": 5000,
+    "metrics": {},
+    "genes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relative_drop": 0.0034364261168384463,
+    "feasible": true,
+    "preferred_feasible": true,
+    "accuracy_tier": "preferred",
+    "approximate_layers": 6,
+    "total_layers": 6
+  },
+  "archive": [
+    {
+      "accuracy": 0.986,
+      "seconds_per_sample": 0.0012485065568238498,
+      "samples": 5000,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "relative_drop": 0.0034364261168384463,
+      "feasible": true,
+      "preferred_feasible": true,
+      "accuracy_tier": "preferred",
+      "approximate_layers": 6,
+      "total_layers": 6
+    }
+  ],
+  "heldout": {
+    "accuracy": 0.983,
+    "seconds_per_sample": 0.001240498253144324,
+    "samples": 5000,
+    "metrics": {}
+  },
+  "selected_layer_names": [
+    "conv1",
+    "conv2",
+    "conv3",
+    "fc1",
+    "fc2",
+    "fc3"
+  ],
+  "rtl_identity": {
+    "rtl": {
+      "Multiplier/RTL_base/approx_t.v": "5ea3c9a38f2355a3155d142e8435bcc0a1531bf56cb19be4848c5ad614ade1d5",
+      "Multiplier/RTL_base/bit_mask_sel.v": "48505af703dd97caae1939c32c0d6172cafe5216228aa2d6a0819a75558774f4",
+      "Multiplier/RTL_base/fixed_point_mul.v": "c5a1d13b59dbcdb31752e301a293267eee89f3549d07249d5cd78bd08d147493",
+      "Multiplier/RTL_base/floating_point_mul.v": "c9407ce253f4f9b3265d194f9d755230be9f0acc80852343e57ed40aebf0e3ad",
+      "Multiplier/RTL_base/fp8_e4m3_mul.v": "3d7f6b60f29aebb52c56c0bf471c6c6085cee9db33cf2543f541685dd909c93e",
+      "Multiplier/RTL_base/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652",
+      "Multiplier/RTL_base/signed_int_mul.v": "98aef350bb8c7afca12b43ac58ae766de4c78d2a44a14bb3e32c267eda9df750",
+      "Multiplier/RTL_base/unsigned_int_mul.v": "bb6e1ed7715c81708df6d9aae69caf2331a36c07e3f4de49ee4f9a70031ce58f"
+    },
+    "model_sha256": "5bed7e806b97d41763e44458e0d016a063658ea76d8fdff51e42a7c0096df72a",
+    "legacy_model_sha256": "8973a8e0f8a1dd5bb35415d9c2e1182aaee73e15d68456576d8713b697aa898e",
+    "mask": 63,
+    "lane_policy": "scalar"
+  },
+  "scope": "multiplier products only; attention QK/AV and Linear/Conv; FP32 accumulation/adapters"
+}

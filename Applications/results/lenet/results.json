@@ -1,0 +1,139 @@
+{
+  "baseline": {
+    "acc": 0.99275,
+    "latency": 0.00015417417249409483,
+    "throughput": 6486.170697872901
+  },
+  "rtl": [
+    {
+      "acc": 0.9925,
+      "latency": 0.000510484833503142,
+      "throughput": 1958.9220567780983,
+      "hw_latency": 10.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp32",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    },
+    {
+      "acc": 0.99275,
+      "latency": 0.000784732608270133,
+      "throughput": 1274.3194171635141,
+      "hw_latency": 10.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp8",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    }
+  ],
+  "rtl_proposed_2": [
+    {
+      "acc": 0.99275,
+      "latency": 0.00060290755823371,
+      "throughput": 1658.6290656723893,
+      "hw_latency": 30.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp32",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    },
+    {
+      "acc": 0.99275,
+      "latency": 0.0009032104117504787,
+      "throughput": 1107.1617277550388,
+      "hw_latency": 30.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp8",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    }
+  ],
+  "opact": [
+    {
+      "acc": 0.9925,
+      "latency": 0.0014603758164739701,
+      "throughput": 684.7552449988301,
+      "hw_latency": 12.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp32",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    },
+    {
+      "acc": 0.99325,
+      "latency": 0.001754941608000081,
+      "throughput": 569.8195287190171,
+      "hw_latency": 12.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp8",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    }
+  ],
+  "scaletrim": [
+    {
+      "acc": 0.979,
+      "latency": 0.00032786236048559656,
+      "throughput": 3050.0603927785464,
+      "hw_latency": 15.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp32",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    },
+    {
+      "acc": 0.982,
+      "latency": 0.0006119025085063185,
+      "throughput": 1634.2472634097298,
+      "hw_latency": 15.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp8",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    }
+  ],
+  "acbam": [
+    {
+      "acc": 0.993,
+      "latency": 0.0007867905070015695,
+      "throughput": 1270.9863567253299,
+      "hw_latency": 14.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp32",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    },
+    {
+      "acc": 0.9925,
+      "latency": 0.0010726304922427517,
+      "throughput": 932.287499965725,
+      "hw_latency": 14.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp8",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    }
+  ],
+  "fplns": [
+    {
+      "acc": 0.99225,
+      "latency": 0.00031506634497782216,
+      "throughput": 3173.9346837263465,
+      "hw_latency": 11.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp32",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    },
+    {
+      "acc": 0.9925,
+      "latency": 0.0006095864730014,
+      "throughput": 1640.4563491645972,
+      "hw_latency": 11.0,
+      "hw_throughput": 1.0,
+      "genes": "all",
+      "numeric_mode": "fp8",
+      "layers": "conv1,conv2,conv3,fc1,fc2,fc3"
+    }
+  ]
+}

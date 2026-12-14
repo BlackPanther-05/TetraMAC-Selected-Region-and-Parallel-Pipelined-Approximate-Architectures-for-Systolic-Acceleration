@@ -1,0 +1,82 @@
+{
+  "model": "lenet",
+  "design": "proposed_2",
+  "level": 0,
+  "numeric_mode": "fp32",
+  "status": {
+    "stop_reason": "all_layers_feasible",
+    "generations_completed": 0,
+    "evaluations": 1,
+    "objectives": [
+      "maximize_accuracy",
+      "maximize_approximate_layer_fraction"
+    ]
+  },
+  "selected": {
+    "accuracy": 0.984,
+    "seconds_per_sample": 0.016967215262000537,
+    "samples": 500,
+    "metrics": {},
+    "genes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relative_drop": 0.0,
+    "feasible": true,
+    "approximate_layers": 6,
+    "total_layers": 6
+  },
+  "search_archive": [
+    {
+      "accuracy": 0.984,
+      "seconds_per_sample": 0.016967215262000537,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "relative_drop": 0.0,
+      "feasible": true,
+      "approximate_layers": 6,
+      "total_layers": 6
+    }
+  ],
+  "heldout": {
+    "accuracy": 0.986,
+    "seconds_per_sample": 0.004429062904000603,
+    "samples": 500,
+    "metrics": {}
+  },
+  "heldout_relative_drop": 0.0,
+  "heldout_feasible": true,
+  "selected_layers": [
+    "conv1",
+    "conv2",
+    "conv3",
+    "fc1",
+    "fc2",
+    "fc3"
+  ],
+  "energy": {
+    "approximate_multiplications_per_sample": 273192.0,
+    "exact_multiplications_per_sample": 0.0,
+    "genus_design": "proposed_2_floating_point_mul_L0",
+    "power_reference_frequency_mhz": 1000.0,
+    "frequency_assumption": "Genus constraint clock; verify against power activity",
+    "switching_energy_per_mul_pj": 0.15756799999999999,
+    "total_energy_per_mul_pj": 0.34637399999999996,
+    "approximate_switching_energy_per_sample_pj": 43046.31705599999,
+    "approximate_total_energy_per_sample_pj": 94626.605808,
+    "combined_multiplier_energy_per_sample_pj": 94626.605808,
+    "exclusions": "non-multiplier arithmetic, quantization adapters, memory, control; exact-layer energy unknown unless provided"
+  }
+}

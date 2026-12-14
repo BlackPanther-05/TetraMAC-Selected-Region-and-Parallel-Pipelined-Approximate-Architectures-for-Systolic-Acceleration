@@ -19,6 +19,7 @@ testbenches and verification scripts when required.
 
 | Directory | Contents |
 | --- | --- |
+| `Applications/` | Application experiments, tests, model scripts and results; see [setup notes](Applications/README.md) |
 | `Multiplier/` | Baseline, SOTA and proposed RTL, testbenches, analysis/verification scripts and design documentation |
 | `Accelerator/MAC/` | Four implemented MAC architectures, local/external accumulation, tests |
 | `Accelerator/Systollic_Array/` | Three arithmetic architectures, three sizes each, five formats and tests |

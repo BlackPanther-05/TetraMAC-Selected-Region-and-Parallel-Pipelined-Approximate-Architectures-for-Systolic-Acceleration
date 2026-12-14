@@ -1,0 +1,639 @@
+{
+  "model": "lenet",
+  "design": "proposed_2",
+  "level": 0,
+  "numeric_mode": "fixed8",
+  "status": {
+    "stop_reason": "evaluation_or_time_budget",
+    "generations_completed": 0,
+    "evaluations": 32,
+    "objectives": [
+      "maximize_accuracy",
+      "maximize_approximate_layer_fraction"
+    ]
+  },
+  "selected": {
+    "accuracy": 0.972,
+    "seconds_per_sample": 0.00046551035800075624,
+    "samples": 500,
+    "metrics": {},
+    "genes": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "relative_drop": 0.012195121951219523,
+    "feasible": true,
+    "approximate_layers": 5,
+    "total_layers": 6
+  },
+  "search_archive": [
+    {
+      "accuracy": 0.96,
+      "seconds_per_sample": 0.0005207941379994736,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "relative_drop": 0.024390243902439046,
+      "feasible": false,
+      "approximate_layers": 6,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.984,
+      "seconds_per_sample": 7.732571599990479e-05,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_drop": 0.0,
+      "feasible": true,
+      "approximate_layers": 0,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.96,
+      "seconds_per_sample": 0.0004427677419989777,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "relative_drop": 0.024390243902439046,
+      "feasible": false,
+      "approximate_layers": 5,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.974,
+      "seconds_per_sample": 0.00038793148399781784,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "relative_drop": 0.010162601626016269,
+      "feasible": true,
+      "approximate_layers": 4,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.976,
+      "seconds_per_sample": 0.00034570720000192523,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "relative_drop": 0.008130081300813016,
+      "feasible": true,
+      "approximate_layers": 3,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.978,
+      "seconds_per_sample": 0.00025585648600099373,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_drop": 0.0060975609756097615,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.98,
+      "seconds_per_sample": 0.00015713978999701793,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_drop": 0.004065040650406508,
+      "feasible": true,
+      "approximate_layers": 1,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.982,
+      "seconds_per_sample": 0.0001731605999993917,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "relative_drop": 0.002032520325203254,
+      "feasible": true,
+      "approximate_layers": 1,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.98,
+      "seconds_per_sample": 0.0002474261219977052,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "relative_drop": 0.004065040650406508,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.986,
+      "seconds_per_sample": 0.0001431285940016096,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "relative_drop": 0.0,
+      "feasible": true,
+      "approximate_layers": 1,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.972,
+      "seconds_per_sample": 0.0002173881380003877,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "relative_drop": 0.012195121951219523,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.98,
+      "seconds_per_sample": 0.0003727544300018053,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "relative_drop": 0.004065040650406508,
+      "feasible": true,
+      "approximate_layers": 4,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.976,
+      "seconds_per_sample": 0.00012812458199914546,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "relative_drop": 0.008130081300813016,
+      "feasible": true,
+      "approximate_layers": 1,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.972,
+      "seconds_per_sample": 0.00040635506800026634,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "relative_drop": 0.012195121951219523,
+      "feasible": true,
+      "approximate_layers": 4,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.982,
+      "seconds_per_sample": 0.0002765968480016454,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "relative_drop": 0.002032520325203254,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.978,
+      "seconds_per_sample": 0.0003363397180000902,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "relative_drop": 0.0060975609756097615,
+      "feasible": true,
+      "approximate_layers": 3,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.984,
+      "seconds_per_sample": 0.0003215730439987965,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "relative_drop": 0.0,
+      "feasible": true,
+      "approximate_layers": 3,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.98,
+      "seconds_per_sample": 0.00030126870200183474,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "relative_drop": 0.004065040650406508,
+      "feasible": true,
+      "approximate_layers": 3,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.972,
+      "seconds_per_sample": 0.00046551035800075624,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "relative_drop": 0.012195121951219523,
+      "feasible": true,
+      "approximate_layers": 5,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.984,
+      "seconds_per_sample": 0.00022150076999969315,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "relative_drop": 0.0,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.972,
+      "seconds_per_sample": 0.00025221995399988373,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "relative_drop": 0.012195121951219523,
+      "feasible": true,
+      "approximate_layers": 3,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.98,
+      "seconds_per_sample": 0.00024781166200045843,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "relative_drop": 0.004065040650406508,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.978,
+      "seconds_per_sample": 0.000378601680000429,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "relative_drop": 0.0060975609756097615,
+      "feasible": true,
+      "approximate_layers": 4,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.96,
+      "seconds_per_sample": 0.00035504564399889204,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "relative_drop": 0.024390243902439046,
+      "feasible": false,
+      "approximate_layers": 4,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.978,
+      "seconds_per_sample": 0.0003152005179981643,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "relative_drop": 0.0060975609756097615,
+      "feasible": true,
+      "approximate_layers": 3,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.97,
+      "seconds_per_sample": 0.00018337812200115876,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "relative_drop": 0.014227642276422777,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.974,
+      "seconds_per_sample": 0.00031975534799857995,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "relative_drop": 0.010162601626016269,
+      "feasible": true,
+      "approximate_layers": 3,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.972,
+      "seconds_per_sample": 0.0003771221419992799,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "relative_drop": 0.012195121951219523,
+      "feasible": true,
+      "approximate_layers": 4,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.974,
+      "seconds_per_sample": 0.00038654520400086765,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "relative_drop": 0.010162601626016269,
+      "feasible": true,
+      "approximate_layers": 4,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.98,
+      "seconds_per_sample": 0.0002453266660013469,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "relative_drop": 0.004065040650406508,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.986,
+      "seconds_per_sample": 0.0002105517099989811,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "relative_drop": 0.0,
+      "feasible": true,
+      "approximate_layers": 2,
+      "total_layers": 6
+    },
+    {
+      "accuracy": 0.976,
+      "seconds_per_sample": 0.00034122076999847193,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "relative_drop": 0.008130081300813016,
+      "feasible": true,
+      "approximate_layers": 4,
+      "total_layers": 6
+    }
+  ],
+  "heldout": {
+    "accuracy": 0.958,
+    "seconds_per_sample": 0.00047292832599850956,
+    "samples": 500,
+    "metrics": {}
+  },
+  "heldout_relative_drop": 0.028397565922920916,
+  "heldout_feasible": false,
+  "selected_layers": [
+    "conv1",
+    "conv2",
+    "conv3",
+    "fc2",
+    "fc3"
+  ],
+  "energy": {
+    "approximate_multiplications_per_sample": 269352.0,
+    "exact_multiplications_per_sample": 3840.0,
+    "genus_design": "proposed_2_fixed_point_mul_L0",
+    "power_reference_frequency_mhz": 1000.0,
+    "frequency_assumption": "Genus constraint clock; verify against power activity",
+    "switching_energy_per_mul_pj": 1.05327,
+    "total_energy_per_mul_pj": 2.3411,
+    "approximate_switching_energy_per_sample_pj": 283700.38104,
+    "approximate_total_energy_per_sample_pj": 630579.9672,
+    "combined_multiplier_energy_per_sample_pj": null,
+    "exclusions": "non-multiplier arithmetic, quantization adapters, memory, control; exact-layer energy unknown unless provided"
+  }
+}

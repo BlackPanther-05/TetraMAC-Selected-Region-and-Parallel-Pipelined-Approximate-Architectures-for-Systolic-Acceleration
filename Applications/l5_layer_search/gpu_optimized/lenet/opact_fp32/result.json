@@ -1,0 +1,82 @@
+{
+  "model": "lenet",
+  "design": "opact",
+  "level": 5,
+  "numeric_mode": "fp32",
+  "status": {
+    "stop_reason": "all_layers_feasible",
+    "generations_completed": 0,
+    "evaluations": 1,
+    "objectives": [
+      "maximize_accuracy",
+      "maximize_approximate_layer_fraction"
+    ]
+  },
+  "selected": {
+    "accuracy": 0.9858,
+    "seconds_per_sample": 0.07554836939159995,
+    "samples": 5000,
+    "metrics": {},
+    "genes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relative_drop": 0.003638568829593629,
+    "feasible": true,
+    "approximate_layers": 6,
+    "total_layers": 6
+  },
+  "search_archive": [
+    {
+      "accuracy": 0.9858,
+      "seconds_per_sample": 0.07554836939159995,
+      "samples": 5000,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "relative_drop": 0.003638568829593629,
+      "feasible": true,
+      "approximate_layers": 6,
+      "total_layers": 6
+    }
+  ],
+  "heldout": {
+    "accuracy": 0.9838,
+    "seconds_per_sample": 0.0092230828578,
+    "samples": 5000,
+    "metrics": {}
+  },
+  "heldout_relative_drop": 0.002028809089064721,
+  "heldout_feasible": true,
+  "selected_layers": [
+    "conv1",
+    "conv2",
+    "conv3",
+    "fc1",
+    "fc2",
+    "fc3"
+  ],
+  "energy": {
+    "approximate_multiplications_per_sample": 273192.0,
+    "exact_multiplications_per_sample": 0.0,
+    "genus_design": "opact_floating_point_mul_L5",
+    "power_reference_frequency_mhz": 1000.0,
+    "frequency_assumption": "Genus constraint clock; verify against power activity",
+    "switching_energy_per_mul_pj": 0.236342,
+    "total_energy_per_mul_pj": 0.498161,
+    "approximate_switching_energy_per_sample_pj": 64566.743664,
+    "approximate_total_energy_per_sample_pj": 136093.599912,
+    "combined_multiplier_energy_per_sample_pj": 136093.599912,
+    "exclusions": "non-multiplier arithmetic, quantization adapters, memory, control; exact-layer energy unknown unless provided"
+  }
+}

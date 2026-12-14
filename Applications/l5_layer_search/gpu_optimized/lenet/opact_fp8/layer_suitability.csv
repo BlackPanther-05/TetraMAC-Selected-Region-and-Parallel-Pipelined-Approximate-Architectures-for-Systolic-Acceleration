@@ -1,0 +1,7 @@
+layer,selected,multiplications_per_sample,feasible_configurations,feasible_configurations_including_layer
+conv1,True,86400.0,20,11
+conv2,True,153600.0,20,8
+conv3,False,18432.0,20,1
+fc1,False,3840.0,20,4
+fc2,True,10080.0,20,10
+fc3,True,840.0,20,9

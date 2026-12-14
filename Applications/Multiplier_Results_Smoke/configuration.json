@@ -1,0 +1,52 @@
+{
+  "prepare": false,
+  "force_prepare": false,
+  "fp32_verify_samples": 4096,
+  "designs": [
+    "base",
+    "ampps",
+    "pctm",
+    "opact",
+    "scaletrim",
+    "proposed",
+    "four-regions",
+    "four-computation-pipeline"
+  ],
+  "numeric_modes": [
+    "uint8",
+    "int8",
+    "fixed8",
+    "fp8",
+    "fp32"
+  ],
+  "models": [
+    "lenet"
+  ],
+  "device": "cuda:0",
+  "jobs": 18,
+  "compile_threads": 18,
+  "data_workers": 2,
+  "batch_size": 1,
+  "product_chunk": 32,
+  "tile_group": 4,
+  "row_group": 4,
+  "population": 8,
+  "generations": 8,
+  "patience": 3,
+  "max_evals": 32,
+  "max_seconds": 0,
+  "max_accuracy_drop": 0.02,
+  "all_layer_max_drop": 0.0,
+  "max_samples": 128,
+  "seed": 42,
+  "hide_progress": false,
+  "no_compile_products": false,
+  "cache": "/home/nipun/Nipun/Research_projects/Accelerator_IP_Approx_t_Multiplier/Applications/multiplier_application_cache",
+  "out_dir": "Applications/Multiplier_Results_Smoke",
+  "no_resume": false,
+  "no_preload_data": false,
+  "fast": true,
+  "scope": "multiplier-only replacement; FP32 accumulation and remaining arithmetic",
+  "gpu": "NVIDIA RTX 4000 Ada Generation",
+  "torch": "2.7.1+cu126"
+}

@@ -1,0 +1,82 @@
+{
+  "model": "lenet",
+  "design": "base",
+  "level": 5,
+  "numeric_mode": "fp8",
+  "status": {
+    "stop_reason": "all_layers_feasible",
+    "generations_completed": 0,
+    "evaluations": 1,
+    "objectives": [
+      "maximize_accuracy",
+      "maximize_approximate_layer_fraction"
+    ]
+  },
+  "selected": {
+    "accuracy": 0.976,
+    "seconds_per_sample": 0.0004861908599996241,
+    "samples": 500,
+    "metrics": {},
+    "genes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relative_drop": 0.008130081300813016,
+    "feasible": true,
+    "approximate_layers": 6,
+    "total_layers": 6
+  },
+  "search_archive": [
+    {
+      "accuracy": 0.976,
+      "seconds_per_sample": 0.0004861908599996241,
+      "samples": 500,
+      "metrics": {},
+      "genes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "relative_drop": 0.008130081300813016,
+      "feasible": true,
+      "approximate_layers": 6,
+      "total_layers": 6
+    }
+  ],
+  "heldout": {
+    "accuracy": 0.978,
+    "seconds_per_sample": 0.0004929535080009373,
+    "samples": 500,
+    "metrics": {}
+  },
+  "heldout_relative_drop": 0.00811359026369169,
+  "heldout_feasible": true,
+  "selected_layers": [
+    "conv1",
+    "conv2",
+    "conv3",
+    "fc1",
+    "fc2",
+    "fc3"
+  ],
+  "energy": {
+    "approximate_multiplications_per_sample": 273192.0,
+    "exact_multiplications_per_sample": 0.0,
+    "genus_design": "base_fp8_e4m3_mul_L5",
+    "power_reference_frequency_mhz": 1000.0,
+    "frequency_assumption": "Genus constraint clock; verify against power activity",
+    "switching_energy_per_mul_pj": 0.154437,
+    "total_energy_per_mul_pj": 0.411972,
+    "approximate_switching_energy_per_sample_pj": 42190.952904,
+    "approximate_total_energy_per_sample_pj": 112547.454624,
+    "combined_multiplier_energy_per_sample_pj": 112547.454624,
+    "exclusions": "non-multiplier arithmetic, quantization adapters, memory, control; exact-layer energy unknown unless provided"
+  }
+}

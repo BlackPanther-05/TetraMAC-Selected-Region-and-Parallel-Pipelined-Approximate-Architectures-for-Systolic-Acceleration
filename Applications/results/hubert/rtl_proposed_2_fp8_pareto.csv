@@ -1,0 +1,3 @@
+acc,latency,throughput,layers,region_summary
+0.7430690774223458,0.0386220299244604,25.891958603829686,backbone.feature_projection.projection,"LL=L2, LH=L2, HL=L2, HH=L2"
+0.7439035697728326,0.056386564361131424,17.73472122889834,backbone.encoder.layers.0.attention.out_proj,"LL=L2, LH=L2, HL=L2, HH=L2"

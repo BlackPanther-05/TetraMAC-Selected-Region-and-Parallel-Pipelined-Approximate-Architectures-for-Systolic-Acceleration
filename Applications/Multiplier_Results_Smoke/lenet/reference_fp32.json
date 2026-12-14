@@ -1,0 +1,31 @@
+{
+  "signature": "ca12bf8d2d8035c723733548f5b584985203b2d6b69104c81b085f71ea37be12",
+  "search": {
+    "accuracy": 0.984375,
+    "seconds_per_sample": 0.005737060098908842,
+    "samples": 64,
+    "metrics": {}
+  },
+  "heldout": {
+    "accuracy": 1.0,
+    "seconds_per_sample": 0.0012432626681402326,
+    "samples": 64,
+    "metrics": {}
+  },
+  "counts": {
+    "conv1": 86400.0,
+    "conv2": 153600.0,
+    "conv3": 18432.0,
+    "fc1": 3840.0,
+    "fc2": 10080.0,
+    "fc3": 840.0
+  },
+  "search_counts": {
+    "conv1": 86400.0,
+    "conv2": 153600.0,
+    "conv3": 18432.0,
+    "fc1": 3840.0,
+    "fc2": 10080.0,
+    "fc3": 840.0
+  }
+}

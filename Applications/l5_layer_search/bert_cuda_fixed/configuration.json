@@ -1,0 +1,40 @@
+{
+  "prepare": false,
+  "baseline_only": false,
+  "models": [
+    "bert"
+  ],
+  "designs": [
+    "base",
+    "ampps",
+    "pctm",
+    "opact",
+    "scaletrim",
+    "proposed_2"
+  ],
+  "numeric_modes": [
+    "fp32"
+  ],
+  "device": "cuda:0",
+  "batch_size": 1,
+  "product_chunk": 32,
+  "tile_group": 4,
+  "row_group": 4,
+  "data_workers": 2,
+  "product_backend": "torch-compile",
+  "no_compile_products": false,
+  "population": 16,
+  "generations": 40,
+  "patience": 5,
+  "max_evals": 256,
+  "max_seconds": 0,
+  "max_accuracy_drop": 0.02,
+  "seed": 42,
+  "max_samples": null,
+  "hide_progress": false,
+  "cache": "/home/nipun/Nipun/Research_projects/Approx_t_multiplier_distance/Applications/rtl_layer_cache",
+  "out_dir": "Applications/l5_layer_search/bert_cuda_fixed",
+  "genus_csv": "/home/nipun/Nipun/Research_projects/Approx_t_multiplier_distance/Paper_Results/ASIC_Results/genus/asic_genus_summary.csv",
+  "power_frequency_mhz": null,
+  "exact_energy_pj": null
+}
