@@ -1,3 +1,8 @@
+> **Legacy CPU/SoC scope:** this OpenROAD flow still targets PicoRV32.
+> The current processor–accelerator coupling uses CVA6 via the separate
+> [CVA6 simulation platform](../Accelerator/Accelerator%20IP%20%2B%20RISCV/CVA6/README.md).
+> These physical-flow results are not CVA6 timing, area or power measurements.
+
 # ASAP7 RTL-to-GDS flows
 
 Three independent entry points use a shared runner and the installed **OpenROAD-flow-scripts (ORFS)**. Existing project RTL, Genus constraints, FPGA constraints, and results are not modified. ORFS performs technology synthesis with Yosys, floorplanning, power-grid generation, placement, clock-tree synthesis where applicable, routing, parasitic extraction, final reports, and GDS merging through its `all` target. This follows the [official ORFS design configuration workflow](https://openroad-flow-scripts.readthedocs.io/en/latest/user/AddingNewDesign.html).

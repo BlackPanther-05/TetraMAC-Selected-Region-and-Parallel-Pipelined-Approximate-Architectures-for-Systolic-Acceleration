@@ -1,0 +1,19 @@
+{
+  "scope": "Fresh partial CVA6 firmware simulation after portable fixture packaging; not a full 36-configuration audit, whole-model inference, or physical implementation",
+  "core_commit": "742dc82a0c706e0a3bfb98b709fd3ee06d50d12a",
+  "configuration": "cv64a6_imafdc_sv39",
+  "firmware_isa": "RV64IMAC",
+  "fixture_headers_verified": 48,
+  "configurations": 8,
+  "matrices_checked": 128,
+  "status": "PASS",
+  "source_sha256": {
+    "CVA6/run.py": "71b1daf9ad829b01dcf91162d2a110c7e56a5fcfae07d5cf82b1f6d1e3c44faf",
+    "CVA6/setup.py": "39f7fac38a3d29a34d68b8e1981aced58c58395e30ac7f746e21d2c5408d95cf",
+    "CVA6/RTL/cva6_accelerator_sim.sv": "33c3fcad876b5f9e3055d116ed40d2bedc61af35160a74e67306d999683dc331",
+    "CVA6/Software/benchmark.c": "64e1e2cbeccbafa710d573ce1bc74eea64cebea6508452d2e1c34058cb38b473",
+    "RTL/accelerator_core.v": "bcf689de41d1add2442ded71f0f5ff3c57d4304619f688844d3b0c8599e59335",
+    "RTL/accelerator_stream_array.v": "d0158316d4e1e50b8ac8afc0c6c90a0e304a2efce01873e9b4d53ab0c90b3b67"
+  },
+  "results_sha256": "0ed3673f17f0c9742fb0b54489511706e16dd53ace036cd56e0a09247d81e268"
+}

@@ -10,9 +10,9 @@ MODES=sim.MODES
 def numbers(s):return [int(x.strip().rstrip('u'),16) for x in s.split(',')]
 def prepare(design,mode,out):
  largest=4 if design=='four-computation-pipeline' else 8
- p=SYSTEM/'build/full'/f'{design}_{largest}x{largest}_{sim.LABEL[mode]}'/'vectors.h'
+ p=HERE/'Fixtures/accelerated'/f'{design}_{largest}x{largest}_{sim.LABEL[mode]}'/'vectors.h'
  rows=[numbers(r) for r in re.findall(r'\{([^{}]+)\}',p.read_text())]
- c=SYSTEM/'Inference/build/estimates/calibration'/f'8x8_{mode}'/'cpu_vectors.h'
+ c=HERE/'Fixtures/cpu'/f'8x8_{mode}'/'cpu_vectors.h'
  cr=[numbers(r) for r in re.findall(r'\{([^{}]+)\}',c.read_text())]
  assert len(rows)==8 and len(cr)==24
  assert all(rows[i][:64]==cr[i] and rows[i][64:128]==cr[8+i] for i in range(8))
@@ -64,7 +64,9 @@ def summarize(rows,out):
  lines+=['','## Equal scalar-PE comparison','','Pipeline SIZE=1/2/4 should be matched to proposed/four-region SIZE=2/4/8 for equal 4/16/64 scalar PEs. At a shared clock, all have the same peak scalar updates per cycle. Pipeline latency and software polling can differ. The equal tile-grid and equal scalar-PE comparisons answer different questions; the ranking must always state which one is used.','','The earlier kernel table changed the mathematical matrix size with the physical array size. It was valid as a small-kernel calibration but did not provide this common-workload equal-grid comparison. Its equality at equal scalar PE count should not have been generalized into an equal-tile-grid conclusion.','','FP8 partial sums are decoded into exact 2^-9 integer units and merged without using the CVA6 FPU; NaNs are preserved. For these <=8-term dot products all finite sums fit exactly in FP32. Signed/unsigned/fixed partial sums are merged as 32-bit integers without overflow for this workload. No new accelerator RTL was introduced.','','Raw counts and firmware identities: [common_workload_cycles.csv](common_workload_cycles.csv). Detailed counters/goldens are in `../build/common_workload/`.']
  (out/'COMMON_WORKLOAD_COMPARISON.md').write_text('\n'.join(lines)+'\n')
 def main():
+ from setup import check
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--modes',nargs='+',choices=list(MODES),default=list(MODES));p.add_argument('--jobs',type=int,default=2);p.add_argument('--compile-jobs',type=int,default=8);p.add_argument('--toolchain-prefix',default='riscv64-unknown-elf-');args=p.parse_args()
+ check(args.toolchain_prefix)
  rows=[];start=time.monotonic()
  with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
   futures=[pool.submit(job,d,s,args) for d,(_,_,sizes) in sim.DESIGNS.items() for s in sizes]

@@ -47,10 +47,9 @@ def build(design,size,args):
   manifest.write_text(json.dumps(dict(signature=signature,identity=identity),indent=2)+'\n')
  return exe,signature
 
-def firmware(out,src,mode,args):
+def firmware(out,cpu,mode,args):
  alias=paths();root=alias/'CVA6';log=out/'compile.log';log.write_text('')
  sources=[root/'Software/start.S',root/'Software/benchmark.c']
- cpu=src.name=='calibrate.c'
  if cpu:sources+=[root/'Software/software_mac.c']
  if cpu:flags=['-DCPU_ONLY']
  else:
@@ -78,20 +77,20 @@ def run_job(design,size,args):
  for mode in args.modes:
   base=HERE/'build'/f'{design}_{size}'/mode;base.mkdir(parents=True,exist_ok=True)
   hw=base/'accelerated';hw.mkdir(exist_ok=True)
-  fixture=SYSTEM/'build/full'/f'{design}_{size}x{size}_{LABEL[mode]}'/'vectors.h'
+  fixture=HERE/'Fixtures/accelerated'/f'{design}_{size}x{size}_{LABEL[mode]}'/'vectors.h'
   (hw/'vectors.h').write_bytes(fixture.read_bytes())
-  fw=firmware(hw,SYSTEM/'Software/test_main.c',mode,args)
+  fw=firmware(hw,False,mode,args)
   cycles,inst,boot,wall,audit=execute(exe,hw,mode)
   # Exact CPU baseline uses identical A/B fixtures and independent exact expected outputs.
   cpu=base/'cpu';cpu.mkdir(exist_ok=True)
-  cpu_fixture=SYSTEM/'Inference/build/estimates/calibration'/f'{n}x{n}_{mode}'/'cpu_vectors.h'
+  cpu_fixture=HERE/'Fixtures/cpu'/f'{n}x{n}_{mode}'/'cpu_vectors.h'
   (cpu/'cpu_vectors.h').write_bytes(cpu_fixture.read_bytes())
   hrows=re.findall(r'\{([^{}]+)\}',fixture.read_text())
   crows=re.findall(r'\{([^{}]+)\}',cpu_fixture.read_text())
   def nums(r):return [int(x.strip().rstrip('u'),16) for x in r.split(',')]
   if len(hrows)!=8 or any(nums(hrows[i])[:n*n]!=nums(crows[i]) or nums(hrows[i])[n*n:2*n*n]!=nums(crows[8+i]) for i in range(8)):
    raise RuntimeError('CPU/accelerator inputs do not match')
-  cpu_fw=firmware(cpu,SYSTEM/'Inference/Software/calibrate.c',mode,args)
+  cpu_fw=firmware(cpu,True,mode,args)
   cpu_cycles,cpu_inst,cpu_boot,cpu_wall,cpu_audit=execute(exe,cpu,mode)
   expected_busy=3*n-1+(7 if DESIGNS[design][1]==2 else 3)+(3 if mode=='fp8' else 0)
   if audit['launches']!=8 or audit['completions']!=8 or audit['per_matrix_native_busy_cycles']!=[expected_busy]*8 or audit['native_busy_cycles']!=8*expected_busy:
@@ -104,14 +103,16 @@ def run_job(design,size,args):
  return rows
 
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--design',choices=['all',*DESIGNS],default='all');p.add_argument('--size',type=int);p.add_argument('--modes',nargs='+',choices=list(MODES),default=list(MODES));p.add_argument('--jobs',type=int,default=2);p.add_argument('--compile-jobs',type=int,default=6);p.add_argument('--toolchain-prefix',default='riscv64-unknown-elf-');args=p.parse_args()
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--design',choices=['all',*DESIGNS],default='all');p.add_argument('--size',type=int);p.add_argument('--modes',nargs='+',choices=list(MODES),default=list(MODES));p.add_argument('--jobs',type=int,default=2);p.add_argument('--compile-jobs',type=int,default=6);p.add_argument('--toolchain-prefix',default='riscv64-unknown-elf-');p.add_argument('--results-dir',type=Path,default=HERE/'Results',help='Output aggregate tables; use a separate folder for partial checks');args=p.parse_args()
+ from setup import check
+ check(args.toolchain_prefix)
  paths();jobs=[(d,s) for d,(_,_,ss) in DESIGNS.items() for s in ss if args.design in ('all',d) and (args.size is None or args.size==s)]
  if not jobs:p.error('No matching design/size')
  rows=[];start=time.monotonic()
  with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
   fs=[pool.submit(run_job,d,s,args) for d,s in jobs]
   for f in concurrent.futures.as_completed(fs):rows+=f.result()
- out=HERE/'Results';out.mkdir(exist_ok=True)
+ out=args.results_dir;out.mkdir(parents=True,exist_ok=True)
  rows.sort(key=lambda r:(r['design'],r['size'],r['format']))
  with (out/'kernel_cycles.csv').open('w') as f:
   w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)

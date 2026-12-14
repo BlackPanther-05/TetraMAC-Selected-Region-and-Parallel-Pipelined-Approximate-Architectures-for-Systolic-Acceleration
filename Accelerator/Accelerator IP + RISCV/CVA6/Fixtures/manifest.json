@@ -1,0 +1,197 @@
+{
+  "scope": "Eight deterministic matrix fixtures per configuration, shared CPU and accelerator inputs; no processor execution required to load these fixtures",
+  "fixtures": [
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_1x1_fixed/vectors.h",
+      "sha256": "b36c74546ef3281859b280dea25b84f827c929e28de90ccb7114ce5620f48756"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_1x1_fp8/vectors.h",
+      "sha256": "7e8f48e09f08eab63c4a8bbbd001e5e83b2f0c4f95b3a37c152ed1861ef2ea20"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_1x1_signed/vectors.h",
+      "sha256": "d54a8a196da86a0c26a59656ceb5c5d95bdd74a914b55d0f5a5fd6762591b3cc"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_1x1_unsigned/vectors.h",
+      "sha256": "e09ad3e6bb6e11d49d07643c46dc3aace424e7e6f9db46f2c1933fb36ac1555f"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_2x2_fixed/vectors.h",
+      "sha256": "90c29a165e5a4842fef6aa1d485a549eae156b230d4bb76d0ab2235aa83eaeea"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_2x2_fp8/vectors.h",
+      "sha256": "360bcc1651af10b9e9eb51d41d3fd15fb61010c590d922e057b8938239cb7dd7"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_2x2_signed/vectors.h",
+      "sha256": "6efce477792fa383e9dedee0b12cecb0110a0f067ed17a3552e9071b6354e99e"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_2x2_unsigned/vectors.h",
+      "sha256": "513150b54c2d0865f0d907694d2d8b5760cf89924f8f6238a47851eb2ce47bb7"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_4x4_fixed/vectors.h",
+      "sha256": "296de0a503c21e7bc8aa57e0af4ee54e2906d802d4b337379e265b742cf33355"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_4x4_fp8/vectors.h",
+      "sha256": "8689c38031ac8f758fb6c15377c1820bea2c343b1c7acc8ee69e02a9601d1549"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_4x4_signed/vectors.h",
+      "sha256": "dcca226de752fb1458fd4eb7fcbae5d2a8531e1d93acea9325b78af8c01a1f53"
+    },
+    {
+      "path": "Fixtures/accelerated/four-computation-pipeline_4x4_unsigned/vectors.h",
+      "sha256": "2576c2fe60230111054c3a4ec4d2eb4397b76574a9ef611bb422ed163d1b31d5"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_2x2_fixed/vectors.h",
+      "sha256": "b36c74546ef3281859b280dea25b84f827c929e28de90ccb7114ce5620f48756"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_2x2_fp8/vectors.h",
+      "sha256": "7e8f48e09f08eab63c4a8bbbd001e5e83b2f0c4f95b3a37c152ed1861ef2ea20"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_2x2_signed/vectors.h",
+      "sha256": "d54a8a196da86a0c26a59656ceb5c5d95bdd74a914b55d0f5a5fd6762591b3cc"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_2x2_unsigned/vectors.h",
+      "sha256": "e09ad3e6bb6e11d49d07643c46dc3aace424e7e6f9db46f2c1933fb36ac1555f"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_4x4_fixed/vectors.h",
+      "sha256": "90c29a165e5a4842fef6aa1d485a549eae156b230d4bb76d0ab2235aa83eaeea"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_4x4_fp8/vectors.h",
+      "sha256": "360bcc1651af10b9e9eb51d41d3fd15fb61010c590d922e057b8938239cb7dd7"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_4x4_signed/vectors.h",
+      "sha256": "6efce477792fa383e9dedee0b12cecb0110a0f067ed17a3552e9071b6354e99e"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_4x4_unsigned/vectors.h",
+      "sha256": "513150b54c2d0865f0d907694d2d8b5760cf89924f8f6238a47851eb2ce47bb7"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_8x8_fixed/vectors.h",
+      "sha256": "296de0a503c21e7bc8aa57e0af4ee54e2906d802d4b337379e265b742cf33355"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_8x8_fp8/vectors.h",
+      "sha256": "8689c38031ac8f758fb6c15377c1820bea2c343b1c7acc8ee69e02a9601d1549"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_8x8_signed/vectors.h",
+      "sha256": "dcca226de752fb1458fd4eb7fcbae5d2a8531e1d93acea9325b78af8c01a1f53"
+    },
+    {
+      "path": "Fixtures/accelerated/four-regions_8x8_unsigned/vectors.h",
+      "sha256": "2576c2fe60230111054c3a4ec4d2eb4397b76574a9ef611bb422ed163d1b31d5"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_2x2_fixed/vectors.h",
+      "sha256": "99b736e2ba987ed967b0f1da061af49ab7f368852d5674570f17fcd912fe039a"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_2x2_fp8/vectors.h",
+      "sha256": "be729a1fdce811baabd6f428864f6787f9870bb13bbe6a3cbdc08882628883ae"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_2x2_signed/vectors.h",
+      "sha256": "23df51c8d61116f5577a1e127611028686df5eafb5aefae4cbc386ccc9ed51bd"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_2x2_unsigned/vectors.h",
+      "sha256": "226ed3ddffa28a66af00b8a3488ef7f3567dbce14c24570cb7af438b49b17c57"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_4x4_fixed/vectors.h",
+      "sha256": "5e129e0ccfeb1728e3f9d638206cd57f78b414880d1467b421bad46f92e0b9d1"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_4x4_fp8/vectors.h",
+      "sha256": "3c92f7d3339271965540c689dcdac421bbd9642ff5ca72beaa64813811adbeaf"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_4x4_signed/vectors.h",
+      "sha256": "d176120b6b9db24f3deb4c5af7915457448c65d3cd6533a29f38f790ffd0142c"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_4x4_unsigned/vectors.h",
+      "sha256": "5bf0c90bf0b2a3ec16c7fac4e7ad87a4c37828275e79be00c2d8db798b93c0e0"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_8x8_fixed/vectors.h",
+      "sha256": "c26e55020c2ad79cbcda370ffdf1a3ab5ceff355928ac2ff7bfcea0419339cc2"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_8x8_fp8/vectors.h",
+      "sha256": "bc05958207a6fd28e05838fcb8a28b395f5829fc3c45ebdb173c400980d8aa99"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_8x8_signed/vectors.h",
+      "sha256": "8cbdd5fee424a7daf53955dc62b73923cc7fa031bd7b11bd32237b159cd7a7a6"
+    },
+    {
+      "path": "Fixtures/accelerated/proposed_8x8_unsigned/vectors.h",
+      "sha256": "42ad0234ee66a79ee17c4824ff59da8da94b0809e9d1027f3ea2bbee60ff7548"
+    },
+    {
+      "path": "Fixtures/cpu/2x2_fixed8/cpu_vectors.h",
+      "sha256": "0f629c7a7ee22dcb4e94f4826c06710ac463fe45a289c9b3e47057c90030b1c2"
+    },
+    {
+      "path": "Fixtures/cpu/2x2_fp8/cpu_vectors.h",
+      "sha256": "dcbb9e93aa58df6942ddbf68fa88903c03ccc11bc4945c4effe7ad04f1c40ec1"
+    },
+    {
+      "path": "Fixtures/cpu/2x2_int8/cpu_vectors.h",
+      "sha256": "e3ea57213e33099418eb6ac31d7019a060d5f67359f98a4644e21fa73c8d1269"
+    },
+    {
+      "path": "Fixtures/cpu/2x2_uint8/cpu_vectors.h",
+      "sha256": "7aea9c55c039e8204c84ed809e1d18835f5c9de9221fc943d4bf63470ab8da03"
+    },
+    {
+      "path": "Fixtures/cpu/4x4_fixed8/cpu_vectors.h",
+      "sha256": "49ecdd625b1b60d37c64bf894727c571d0478f746b2f9d9d7f5f9ccb521f53d8"
+    },
+    {
+      "path": "Fixtures/cpu/4x4_fp8/cpu_vectors.h",
+      "sha256": "3201af933f531792e2ea67eb66692811ff133afa338d3dd25f95dd2c2d99754c"
+    },
+    {
+      "path": "Fixtures/cpu/4x4_int8/cpu_vectors.h",
+      "sha256": "dec21e0d8d4eb804df3597de00d3e31ec4951a115a4c2ad2556ae95a6db69c97"
+    },
+    {
+      "path": "Fixtures/cpu/4x4_uint8/cpu_vectors.h",
+      "sha256": "3d1592df1fa08f25c0e791274b1da487a5b3ecccffb2f75533affb30eb8eece9"
+    },
+    {
+      "path": "Fixtures/cpu/8x8_fixed8/cpu_vectors.h",
+      "sha256": "1f80770ecf5d39e6e1c2e68f480536045239ed08665754d0ebb3c32251d65702"
+    },
+    {
+      "path": "Fixtures/cpu/8x8_fp8/cpu_vectors.h",
+      "sha256": "42abfa4c6bd06286ed39b3f5f8ada9d5a5ba5e52113931c765686f5a37d5a5b7"
+    },
+    {
+      "path": "Fixtures/cpu/8x8_int8/cpu_vectors.h",
+      "sha256": "702c39fdcd6415cd85e1fe3750191d2794422874d7174ebefec4aaf8db55a79b"
+    },
+    {
+      "path": "Fixtures/cpu/8x8_uint8/cpu_vectors.h",
+      "sha256": "473f1fef694b7a500d72c4273a8e17ed8c54d2bfdb35026bbfbe20afbfb9d61b"
+    }
+  ]
+}

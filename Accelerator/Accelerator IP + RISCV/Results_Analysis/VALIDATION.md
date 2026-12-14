@@ -1,3 +1,8 @@
+> **Historical validation scope:** PicoRV32 references here describe the legacy
+> flow. The current processor coupling uses [CVA6](../CVA6/README.md); use its
+> runner and results for CVA6 measurements. Shared accelerator RTL/ABI details
+> remain applicable.
+
 # Non-FP32 RISC-V accelerator validation
 
 Unsigned INT8, signed INT8, Q4 fixed point and FP8 use the completed streaming arrays. FP32 retains its existing path and is excluded from this handoff.

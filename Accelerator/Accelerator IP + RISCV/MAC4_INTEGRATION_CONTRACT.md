@@ -1,3 +1,8 @@
+> **Historical validation scope:** PicoRV32 references here describe the legacy
+> flow. The current processor coupling uses [CVA6](CVA6/README.md); use its
+> runner and results for CVA6 measurements. Shared accelerator RTL/ABI details
+> remain applicable.
+
 # Non-FP32 streaming-array integration contract
 
 The RISC-V accelerator now consumes the completed `systolic_stream` arrays for

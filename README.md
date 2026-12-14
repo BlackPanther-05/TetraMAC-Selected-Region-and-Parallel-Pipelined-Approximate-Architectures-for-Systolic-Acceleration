@@ -1,8 +1,8 @@
-# TetraMAC: RTL, Testbenches, and ASAP7 OpenROAD Flows
+# TetraMAC: Approximate Arithmetic and CVA6 Accelerator Systems
 
 Source RTL, testbenches and reproducible flow scripts for
 approximate multipliers, MACs, systolic arrays, accelerator cores, and
-PicoRV32 + accelerator systems. The OpenROAD tool installation is **not**
+CVA6-coupled accelerator simulation systems. The OpenROAD tool installation is **not**
 included. Generated FPGA/Genus implementation outputs are excluded; FPGA scripts, board
 definitions and constraints are included.
 
@@ -24,13 +24,16 @@ testbenches and verification scripts when required.
 | `Multiplier/` | Baseline, SOTA and proposed RTL, testbenches, analysis/verification scripts and design documentation |
 | `Accelerator/MAC/` | Four implemented MAC architectures, local/external accumulation, tests |
 | `Accelerator/Systollic_Array/` | Three arithmetic architectures, three sizes each, five formats and tests |
-| `Accelerator/Accelerator IP + RISCV/` | Accelerator core, PicoRV32 integration, software, tests |
-| `OpenROAD/` | Three ASAP7 RTL-to-GDS entry points, shared implementation and tests |
+| `Accelerator/Accelerator IP + RISCV/` | Accelerator core, CVA6 integration, RV64 firmware and tests |
+| `OpenROAD/` | Legacy ASAP7 flows; CPU/SoC entries use the earlier PicoRV32 wrapper |
 
 The original project spelling `Systollic_Array` and `prallel` in some RTL
 directory names is retained because existing scripts reference those paths.
 
-## Run ASAP7 RTL-to-GDS
+## Legacy ASAP7 RTL-to-GDS
+
+The existing CPU/SoC OpenROAD configurations use the historical PicoRV32
+wrapper. They do not implement or measure the current CVA6 coupling.
 
 Separately install OpenROAD-flow-scripts (ORFS) with its populated ASAP7
 platform, OpenROAD, Yosys, KLayout, GNU Make, Python and ORFS dependencies.
@@ -80,7 +83,8 @@ python3 -m unittest discover -s OpenROAD/tests -v
 
 Full place-and-route must be run on the target machine; packaging these
 inputs does not establish that all physical configurations have passed.
-The vendored PicoRV32 code retains its upstream license and provenance.
+The vendored legacy PicoRV32 code retains its upstream license and provenance.
+It is not the current accelerator coupling; use the [CVA6 integration](Accelerator/Accelerator%20IP%20%2B%20RISCV/README.md).
 
 ## Application weights and NSGA-II
 
@@ -126,3 +130,19 @@ included in Git. See the detailed [multiplier](Multiplier/FPGA/README.md),
 [MAC](Accelerator/MAC/FPGA/README.md), and
 [systolic](Accelerator/Systollic_Array/FPGA/README.md) instructions for design,
 format, part, concurrency, constraints and activity options.
+
+## CVA6 processor coupling
+
+The processor coupled to the accelerator is **CVA6**. The current Verilator
+platform connects CVA6 AXI to the accelerator MMIO controller and uses RV64IMAC
+firmware. Follow the [system guide](Accelerator/Accelerator%20IP%20%2B%20RISCV/README.md)
+and [CVA6 guide](Accelerator/Accelerator%20IP%20%2B%20RISCV/CVA6/README.md):
+
+```bash
+python3 'Accelerator/Accelerator IP + RISCV/CVA6/setup.py'
+python3 'Accelerator/Accelerator IP + RISCV/CVA6/run.py' --design proposed --size 2 --modes int8 --jobs 1 --compile-jobs 8 --results-dir 'Accelerator/Accelerator IP + RISCV/CVA6/Results/partial_check'
+```
+
+PicoRV32 files and their older measurements remain historical references.
+CVA6 kernel cycle measurements and whole-model projection estimates have
+separate scopes; neither is a physical timing/power measurement.

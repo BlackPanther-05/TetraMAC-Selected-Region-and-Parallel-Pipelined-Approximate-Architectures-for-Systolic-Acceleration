@@ -1,3 +1,8 @@
+> **Historical validation scope:** PicoRV32 references here describe the legacy
+> flow. The current processor coupling uses [CVA6](../CVA6/README.md); use its
+> runner and results for CVA6 measurements. Shared accelerator RTL/ABI details
+> remain applicable.
+
 # Fast exploratory inference-cost study (no FP32 accelerator experiments)
 
 This workflow uses the saved LeNet, BERT, GPT-2 and HuBERT application selections
