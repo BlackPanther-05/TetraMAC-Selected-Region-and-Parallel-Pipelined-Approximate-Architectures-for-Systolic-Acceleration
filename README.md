@@ -23,8 +23,6 @@ testbenches and verification scripts when required.
 | `Accelerator/MAC/` | Four implemented MAC architectures, local/external accumulation, tests |
 | `Accelerator/Systollic_Array/` | Three arithmetic architectures, three sizes each, five formats and tests |
 | `Accelerator/Accelerator IP + RISCV/` | Accelerator core, PicoRV32 integration, software, tests |
-| `genus_cadence/multiplier/` | 50 self-contained multiplier RTL configurations with matching packaged constraints |
-| `genus_cadence/MAC/` | 40 self-contained MAC configurations with matching packaged constraints |
 | `OpenROAD/` | Three ASAP7 RTL-to-GDS entry points, shared implementation and tests |
 
 The original project spelling `Systollic_Array` and `prallel` in some RTL

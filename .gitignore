@@ -19,3 +19,6 @@ Accelerator/Accelerator IP + RISCV/CVA6/build/
 Accelerator/Accelerator IP + RISCV/CVA6/Results/native_reference.so
 Accelerator/Accelerator IP + RISCV/trace_hart_0.dasm
 Multiplier/Test_Bench/**/sim_*
+
+# Cadence implementation files remain local.
+/genus_cadence/
