@@ -3,7 +3,8 @@
 Source RTL, testbenches and reproducible flow scripts for
 approximate multipliers, MACs, systolic arrays, accelerator cores, and
 PicoRV32 + accelerator systems. The OpenROAD tool installation is **not**
-included. Generated FPGA/Genus implementation outputs are also excluded.
+included. Generated FPGA/Genus implementation outputs are excluded; FPGA scripts, board
+definitions and constraints are included.
 
 ## Download
 
@@ -80,3 +81,48 @@ python3 -m unittest discover -s OpenROAD/tests -v
 Full place-and-route must be run on the target machine; packaging these
 inputs does not establish that all physical configurations have passed.
 The vendored PicoRV32 code retains its upstream license and provenance.
+
+## Application weights and NSGA-II
+
+See [Applications/README.md](Applications/README.md) for dependencies, datasets,
+model weights, and complete NSGA-II commands. LeNet, BERT and GPT-2 adapter
+weights are included. Download and verify the large HuBERT release checkpoint:
+
+```bash
+python3 Applications/download_weights.py
+python3 Applications/run_multiplier_applications.py --prepare --jobs 4
+python3 Applications/run_multiplier_applications.py --models lenet --numeric-modes int8 --device cuda:0 --fast --out-dir Applications/results/nsga_smoke
+```
+
+The current runner calls NSGA-II from `Applications/multiplier_benchmark.py`
+when the all-layer candidate does not meet its configured early-stop threshold.
+
+## FPGA synthesis scripts
+
+Install Vivado and expose `vivado`, `xvlog`, `xelab` and `xsim` on `PATH` using
+your installation's environment setup. Install NumPy and Matplotlib for the
+Python analysis scripts. Inspect each configuration matrix without launching tools:
+
+```bash
+python3 Multiplier/run_fpga_synthesis.py --list
+python3 Accelerator/MAC/run_fpga_synthesis.py --list
+python3 Accelerator/Systollic_Array/run_fpga_synthesis.py --list
+```
+
+Generate functional activity locally, then run a single Vivado worker:
+
+```bash
+python3 Multiplier/run_testbenches.py --jobs 1
+python3 Multiplier/run_fpga_synthesis.py --boards zcu106 --jobs 1 --threads 1
+python3 Accelerator/MAC/run_mac_testbenches.py --jobs 1
+python3 Accelerator/MAC/run_fpga_synthesis.py --boards zcu106 --jobs 1 --threads 1
+python3 Accelerator/Systollic_Array/run_systolic_testbenches.py --jobs 1
+python3 Accelerator/Systollic_Array/run_fpga_synthesis.py --boards zcu106 --jobs 1 --threads 1
+```
+
+These are out-of-context timing and activity-driven power characterization
+flows, not board-programming bitstreams. VCDs are generated locally and are not
+included in Git. See the detailed [multiplier](Multiplier/FPGA/README.md),
+[MAC](Accelerator/MAC/FPGA/README.md), and
+[systolic](Accelerator/Systollic_Array/FPGA/README.md) instructions for design,
+format, part, concurrency, constraints and activity options.

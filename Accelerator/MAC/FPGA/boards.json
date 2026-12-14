@@ -1,0 +1,5 @@
+{
+  "zcu106": {"part": "xczu7ev-ffvc1156-2-e", "initial_period_ns": 5.0, "xdc": "constraints/zcu106.xdc"},
+  "artix35t": {"part": "xc7a35tcpg236-1", "initial_period_ns": 10.0, "xdc": "constraints/artix35t.xdc"},
+  "artix50t": {"part": "xc7a50tcsg324-1", "initial_period_ns": 10.0, "xdc": "constraints/artix50t.xdc"}
+}

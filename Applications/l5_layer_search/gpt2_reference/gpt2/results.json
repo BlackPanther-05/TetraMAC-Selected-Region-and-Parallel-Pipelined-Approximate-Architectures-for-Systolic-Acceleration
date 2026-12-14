@@ -7,7 +7,7 @@
     "dataset": "glue/sst2",
     "split": "validation",
     "samples": 872,
-    "checkpoint": "/home/nipun/Nipun/Research_projects/Approx_t_multiplier_distance/Applications/GPT2/gpt2_sst2_best_lora",
+    "checkpoint": "Applications/GPT2/gpt2_sst2_best_lora",
     "device": "cuda"
   }
 }

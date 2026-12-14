@@ -41,7 +41,7 @@
   "seed": 42,
   "hide_progress": false,
   "no_compile_products": false,
-  "cache": "/home/nipun/Nipun/Research_projects/Accelerator_IP_Approx_t_Multiplier/Applications/multiplier_application_cache",
+  "cache": "Applications/multiplier_application_cache",
   "out_dir": "Applications/Multiplier_Results_Smoke",
   "no_resume": false,
   "no_preload_data": false,

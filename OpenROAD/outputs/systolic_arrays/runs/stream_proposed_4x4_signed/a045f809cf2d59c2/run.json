@@ -11,9 +11,9 @@
   "signoff": "research flow; GDS creation is not foundry signoff",
   "power_basis": "RTL activity plus propagated/estimated internal activity",
   "signature": "a045f809cf2d59c2b998cf3cbf055073ffc7a87ae516c6d6d5a2be9a8cc37556",
-  "run_dir": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_4x4_signed/a045f809cf2d59c2",
+  "run_dir": "OpenROAD/outputs/systolic_arrays/runs/stream_proposed_4x4_signed/a045f809cf2d59c2",
   "status": "FAILED",
-  "config": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_4x4_signed/a045f809cf2d59c2/inputs/config.mk",
-  "error": "Exit 1; see /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_4x4_signed/a045f809cf2d59c2/netlist_validation.log",
+  "config": "OpenROAD/outputs/systolic_arrays/runs/stream_proposed_4x4_signed/a045f809cf2d59c2/inputs/config.mk",
+  "error": "Exit 1; see OpenROAD/outputs/systolic_arrays/runs/stream_proposed_4x4_signed/a045f809cf2d59c2/netlist_validation.log",
   "wall_seconds": 3.834
 }

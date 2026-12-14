@@ -1,14 +1,14 @@
-ARGV: ["make", "-C", "/OpenROAD-flow-scripts/flow", "DESIGN_CONFIG=/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/inputs/config.mk", "FLOW_HOME=/OpenROAD-flow-scripts/flow", "WORK_HOME=/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work", "FLOW_VARIANT=base", "NUM_CORES=4", "run", "RUN_SCRIPT=/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/inputs/postroute.tcl", "RUN_LOG_NAME_STEM=asap7_postroute"]
+ARGV: ["make", "-C", "/OpenROAD-flow-scripts/flow", "DESIGN_CONFIG=OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/inputs/config.mk", "FLOW_HOME=/OpenROAD-flow-scripts/flow", "WORK_HOME=OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work", "FLOW_VARIANT=base", "NUM_CORES=4", "run", "RUN_SCRIPT=OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/inputs/postroute.tcl", "RUN_LOG_NAME_STEM=asap7_postroute"]
 make: Entering directory '/OpenROAD-flow-scripts/flow'
-/opt/orfs-python/bin/python3 /OpenROAD-flow-scripts/flow/scripts/run_command.py --log /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/logs/asap7/stream_proposed_2x2_fp8/base/asap7_postroute.log --tee -- /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init -threads 4  -no_splash  /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/inputs/postroute.tcl
+/opt/orfs-python/bin/python3 /OpenROAD-flow-scripts/flow/scripts/run_command.py --log OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/logs/asap7/stream_proposed_2x2_fp8/base/asap7_postroute.log --tee -- /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init -threads 4  -no_splash  OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/inputs/postroute.tcl
 source /OpenROAD-flow-scripts/flow/platforms/asap7/liberty_suppressions.tcl
-read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_AO_RVT_TT_nldm_211120@4181747-1794015536-fbb2a041.blib
-read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122@69356-1794015536-fbb2a041.blib
-read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_OA_RVT_TT_nldm_211120@3765433-1794015536-fbb2a041.blib
-read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_SEQ_RVT_TT_nldm_220123@1512690-1794015536-fbb2a041.blib
-read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120@446864-1794015536-fbb2a041.blib
-read_db /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/results/asap7/stream_proposed_2x2_fp8/base/6_final.odb
-read_sdc /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/results/asap7/stream_proposed_2x2_fp8/base/6_final.sdc
+read_liberty OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_AO_RVT_TT_nldm_211120@4181747-1794015536-fbb2a041.blib
+read_liberty OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122@69356-1794015536-fbb2a041.blib
+read_liberty OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_OA_RVT_TT_nldm_211120@3765433-1794015536-fbb2a041.blib
+read_liberty OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_SEQ_RVT_TT_nldm_220123@1512690-1794015536-fbb2a041.blib
+read_liberty OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/objects/binary_libs/asap7/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120@446864-1794015536-fbb2a041.blib
+read_db OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/results/asap7/stream_proposed_2x2_fp8/base/6_final.odb
+read_sdc OpenROAD/outputs/systems/runs/stream_proposed_2x2_fp8/80f4922514af896f/work/results/asap7/stream_proposed_2x2_fp8/base/6_final.sdc
 source /OpenROAD-flow-scripts/flow/platforms/asap7/setRC.tcl
  time 1ps
  capacitance 1fF

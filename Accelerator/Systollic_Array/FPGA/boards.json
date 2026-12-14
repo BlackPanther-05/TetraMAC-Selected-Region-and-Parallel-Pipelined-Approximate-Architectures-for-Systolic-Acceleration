@@ -1,0 +1,3 @@
+{
+  "zcu106": {"part": "xczu7ev-ffvc1156-2-e", "initial_period_ns": 5.0, "xdc": "constraints/zcu106.xdc"}
+}

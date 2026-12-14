@@ -1,0 +1,15 @@
+numpy
+torch
+torchvision
+transformers
+peft
+datasets
+huggingface_hub
+safetensors
+matplotlib
+pandas
+scikit-learn
+scipy
+wfdb
+tqdm
+numba

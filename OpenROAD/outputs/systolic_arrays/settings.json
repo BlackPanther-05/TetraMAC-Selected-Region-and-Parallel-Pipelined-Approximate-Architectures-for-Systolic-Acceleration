@@ -1,6 +1,6 @@
 {
   "orfs": "/OpenROAD-flow-scripts",
-  "out_dir": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays",
+  "out_dir": "OpenROAD/outputs/systolic_arrays",
   "select": [
     "stream_proposed_4x4_fp32",
     "stream_proposed_8x8_fp32",
@@ -27,7 +27,7 @@
   "place_density": 0.6,
   "yosys": "yosys",
   "ram_words": 4096,
-  "activity_map": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/systolic_activity.json",
+  "activity_map": "OpenROAD/outputs/systolic_arrays/systolic_activity.json",
   "no_activity": false,
   "require_activity": true,
   "kind": [

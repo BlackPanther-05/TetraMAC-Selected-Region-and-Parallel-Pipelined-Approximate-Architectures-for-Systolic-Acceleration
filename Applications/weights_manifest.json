@@ -1,0 +1,23 @@
+[
+  {
+    "path": "Lenet_5_MNIST/lenet5_3conv_weights.pth",
+    "sha256": "4ea79d476c4d5277b16b9c8ec5b7b8f47f32c603f424d0c3fe413051ce4fc95d",
+    "size": 93545
+  },
+  {
+    "path": "bert_sst2/bert_sst2_final.pth",
+    "sha256": "10c4a09cd67be30d5c9299b6b25a794253d5a623ca6c491878d019d1ed9e66f3",
+    "size": 20760613
+  },
+  {
+    "path": "GPT2/gpt2_sst2_best_lora/adapter_model.safetensors",
+    "sha256": "4fe28d7f67b568c9a3b944954ed0531dbecee22a75a65edd43ad9ce774d0de18",
+    "size": 1188920
+  },
+  {
+    "path": "HuBert_model/hubert_ecg_ptbxl.pth",
+    "sha256": "9a19dc13ca56bfc1ea9ab135c6ab91500888ea21564893762ee0169919d82647",
+    "size": 1118735118,
+    "url": "https://github.com/BlackPanther-05/TetraMAC-Selected-Region-and-Parallel-Pipelined-Approximate-Architectures-for-Systolic-Acceleration/releases/download/model-weights-v1/hubert_ecg_ptbxl.pth"
+  }
+]

@@ -32,9 +32,9 @@
   "seed": 42,
   "max_samples": null,
   "hide_progress": false,
-  "cache": "/home/nipun/Nipun/Research_projects/Approx_t_multiplier_distance/Applications/rtl_layer_cache",
+  "cache": "Applications/rtl_layer_cache",
   "out_dir": "Applications/l5_layer_search/bert_cuda_fixed",
-  "genus_csv": "/home/nipun/Nipun/Research_projects/Approx_t_multiplier_distance/Paper_Results/ASIC_Results/genus/asic_genus_summary.csv",
+  "genus_csv": "Paper_Results/ASIC_Results/genus/asic_genus_summary.csv",
   "power_frequency_mhz": null,
   "exact_energy_pj": null
 }
