@@ -1,0 +1,18 @@
+PCTM SOTA RTL
+=============
+
+Reference:
+  "Approximate multiplier design and error estimate model based on partial
+  carry truncation", Int. J. Electron. Commun. (AEU), 2025.
+
+This folder implements the paper's partial-carry-truncation family. The core
+maps Conf_Bit_Mask levels as:
+
+  L0/L1 -> PCTM8 high-accuracy mode
+  L2    -> PCTM8-T8
+  L3    -> PCTM8-T10
+  L4    -> PCTM8-T12
+  L5    -> PCTM8-T15
+
+The design uses OR summation in the truncated low columns and exact column
+compression in the retained high columns, matching the paper's PCT strategy.

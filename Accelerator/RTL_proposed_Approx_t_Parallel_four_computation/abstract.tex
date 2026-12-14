@@ -1,0 +1,36 @@
+\begin{abstract}
+Approximate multipliers based on Taylor expansion have emerged as a
+compelling strategy for energy-efficient deep neural network (DNN)
+inference, replacing costly binary multiplication with lightweight
+shift-and-add operations around a fixed Taylor Expansion Point~(TEP).
+However, existing architectures rely on multi-level precision
+hierarchies that introduce deep multiplexer trees and, in some cases,
+secondary DSP-mapped multiplier blocks, undermining the area and power
+advantages originally gained by the approximation.
+This paper presents a monolithic, DSP-free approximate multiplier that
+replaces the conventional multi-level correction scheme with a direct,
+distance-aware bias correction mechanism.
+The proposed design computes the rectilinear distances
+$D_x = x - x_{\text{TEP}}$ and $D_y = y - y_{\text{TEP}}$ of the
+input operands from the TEP, quantises them to $K$ bits, and evaluates
+the second-order residual bias through a fully explicit shift-and-add
+Boolean tree---strictly preventing DSP macro inference during synthesis.
+Evaluated at the 45\,nm technology node using Cadence Genus and on a
+Xilinx ZCU106 FPGA, the proposed multiplier achieves a $10.5\%$
+reduction in energy per multiply over the baseline in FP32 and a
+$49.2\%$ reduction in FP8, while consuming only 57 LUTs in FP8 on the
+FPGA fabric.
+Crucially, all four state-of-the-art (SOTA) approximate multipliers
+(OPACT, ACBAM, FPLNS, scaleTRIM) suffer catastrophic algorithmic
+failure in FP8 (MAE~$>1700$), whereas the proposed design maintains an
+MAE of just $3.21$ with a relative error of $-1.40\%$.
+End-to-end inference benchmarks across LeNet-5 (MNIST), BERT (SST-2),
+and HuBERT (PTB-XL ECG) confirm that the proposed multiplier preserves
+exact-baseline accuracy ($99.28\%$, $85.21\%$, $74.39\%$ respectively
+in FP8) while being the only architecture capable of completing the
+19.9\,billion-multiply HuBERT forward pass without out-of-memory
+termination.
+These results establish the proposed design as a Pareto-optimal,
+drop-in replacement for standard multiplication in resource-constrained
+edge AI inference pipelines.
+\end{abstract}

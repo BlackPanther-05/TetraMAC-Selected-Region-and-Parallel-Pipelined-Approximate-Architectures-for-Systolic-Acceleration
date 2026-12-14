@@ -1,0 +1,362 @@
+{
+  "array_four-computation-pipeline_1x1_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_1x1_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_1x1_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_1x1_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_1x1_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_2x2_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_4x4_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_fixed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_fp32": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_fp8": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_signed": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/four-regions_8x8_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_fixed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_fixed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_fp32": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_fp32": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_fp8": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_fp8": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_signed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_signed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/proposed_2x2_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_fixed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_fixed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_fp32": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_fp32": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_fp8": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_fp8": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_signed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_signed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/proposed_4x4_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_fixed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_fixed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_fixed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_fixed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_fp32": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_fp32/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_fp32": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_fp32/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_fp8": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_fp8/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_fp8": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_fp8/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_signed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_signed/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_signed": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_signed/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_unsigned/activity.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_unsigned": {
+    "path": "Accelerator/Systollic_Array/build/proposed_8x8_unsigned/stream_activity.vcd",
+    "scope": "stream_tb/dut"
+  }
+}

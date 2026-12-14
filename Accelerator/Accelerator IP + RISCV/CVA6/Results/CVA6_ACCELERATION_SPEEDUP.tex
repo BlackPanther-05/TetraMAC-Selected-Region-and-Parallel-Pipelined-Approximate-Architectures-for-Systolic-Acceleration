@@ -1,0 +1,66 @@
+% Source: common_workload_cycles.csv
+% SHA256: aac95ed057570c52e135882ed116bffee670f87a4647fcf2f724a7ff5e7cc1a7
+% Include in the parent document; requires booktabs and amsmath.
+
+\subsection{CVA6 Platform Acceleration}
+\label{subsec:cva6-acceleration}
+
+\noindent
+Table~\ref{tab:cva6-speedup} summarizes the minimum and maximum measured
+speedup relative to the CVA6 CPU-only baseline. Every configuration executes
+the same eight $8\times8$ matrix multiplications, with a reduction length of
+8, for a total of 4,096 scalar multiply--accumulate operations. The CPU and
+accelerator share an assumed $1\,\mathrm{GHz}$ clock in RTL simulation.
+The CVA6 configuration is \texttt{cv64a6\_imafdc\_sv39}, using scalar
+RV64IMAC firmware and ideal AXI-connected memory.
+
+\begin{table}[htbp]
+\centering
+\caption{Measured speedup ranges on the CVA6 platform for an identical
+matrix workload. Speedup is the ratio of CPU-only cycles to CPU-plus-accelerator
+cycles. The extrema are taken across the evaluated cases for each configuration.}
+\label{tab:cva6-speedup}
+\small
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{llrrr}
+\toprule
+\textbf{Array family} & \textbf{Tile grid} & \textbf{Scalar PEs}
+& \textbf{Min. speedup} & \textbf{Max. speedup} \\
+\midrule
+Proposed & $2\times 2$ & 4 & $0.37\times$ & $1.51\times$ \\
+Proposed & $4\times 4$ & 16 & $1.02\times$ & $3.52\times$ \\
+Proposed & $8\times 8$ & 64 & $2.24\times$ & $6.34\times$ \\
+\midrule
+Four-region & $2\times 2$ & 4 & $0.37\times$ & $1.51\times$ \\
+Four-region & $4\times 4$ & 16 & $1.02\times$ & $3.51\times$ \\
+Four-region & $8\times 8$ & 64 & $2.24\times$ & $6.31\times$ \\
+\midrule
+Pipelined & $1\times 1$ & 4 & $0.37\times$ & $1.51\times$ \\
+Pipelined & $2\times 2$ & 16 & $1.02\times$ & $3.48\times$ \\
+Pipelined & $4\times 4$ & 64 & $2.24\times$ & $6.30\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent
+At an equal $4\times4$ tile grid, the pipelined design achieves a speedup
+range of $2.24\times$--$6.30\times$, compared with
+$1.02\times$--$3.52\times$ for the proposed design and
+$1.02\times$--$3.51\times$ for the four-region design. The pipelined design
+contains four scalar PEs per tile: its $4\times4$ tile grid therefore has
+64 scalar PEs, whereas the other $4\times4$ grids have 16.
+These results establish the advantage at equal tile-grid size; they do not
+isolate the benefit of pipelining from the larger scalar-PE count.
+
+\medskip
+\noindent
+\textit{Measurement scope.}
+Accelerator timings include software tiling, operand packing and transfers,
+launch and polling, result reads, and partial-sum merging. Boot and golden-output
+validation are excluded from the timed regions. The CPU uses exact reference
+arithmetic and the accelerator uses approximate arithmetic; each path is checked
+against its corresponding expected outputs. All 36 configurations passed,
+covering 576 final matrix checks across CPU-only and accelerated execution.
+A speedup below $1\times$ indicates a slowdown. These are matrix-kernel
+measurements, not complete inference measurements or physical clock-timing closure.

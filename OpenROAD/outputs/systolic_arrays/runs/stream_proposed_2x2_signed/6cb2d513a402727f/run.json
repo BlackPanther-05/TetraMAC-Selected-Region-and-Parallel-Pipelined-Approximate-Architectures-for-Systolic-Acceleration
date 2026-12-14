@@ -1,0 +1,19 @@
+{
+  "job": "stream_proposed_2x2_signed",
+  "kind": "stream",
+  "platform": "asap7",
+  "corner": "TC",
+  "vt": "RVT",
+  "clock_period_ns": 1.0,
+  "clock_type": "real",
+  "orfs_revision": "unversioned",
+  "ram_implementation": "not applicable",
+  "signoff": "research flow; GDS creation is not foundry signoff",
+  "power_basis": "RTL activity plus propagated/estimated internal activity",
+  "signature": "6cb2d513a402727f9d379d9cc658cbe59d13b02dbaa70ddca30e956c247500b1",
+  "run_dir": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_2x2_signed/6cb2d513a402727f",
+  "status": "FAILED",
+  "config": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_2x2_signed/6cb2d513a402727f/inputs/config.mk",
+  "error": "Exit 1; see /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_2x2_signed/6cb2d513a402727f/netlist_validation.log",
+  "wall_seconds": 0.753
+}

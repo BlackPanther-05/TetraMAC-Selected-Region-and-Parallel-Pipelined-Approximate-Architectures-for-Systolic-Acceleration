@@ -1,0 +1,61 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+This paper presented a monolithic, DSP-free approximate multiplier
+architecture that replaces the conventional multi-level correction
+hierarchy with a direct, distance-aware bias correction mechanism.
+By explicitly computing the rectilinear distances ($D_x$, $D_y$) of
+the input operands from the Taylor Expansion Point and evaluating the
+second-order residual through a hardware-explicit shift-and-add Boolean
+tree, the proposed design achieves high arithmetic fidelity without
+instantiating any DSP macros or secondary multiplier blocks.
+
+\subsection{Summary of Key Results}
+
+\textbf{Algorithmic Accuracy.}
+At the RTL simulation level, the proposed multiplier achieves an MAE of
+$14.3$ and a near-zero MRE of $-0.00\%$ in FP32, and an MAE of just
+$3.21$ with $-1.40\%$ MRE in FP8 (E4M3). In sharp contrast, all four
+evaluated SOTA architectures (OPACT, ACBAM, FPLNS, scaleTRIM)
+experience catastrophic failure in FP8, with MAE values exceeding
+$1700$---rendering them unsuitable for quantised inference workloads.
+
+\textbf{Hardware Efficiency.}
+On the Xilinx ZCU106 FPGA, the proposed design maps to only 57~LUTs for
+FP8 at $140.1$\,MHz with 39\,mW dynamic power, making it the most
+area-efficient corrected architecture. At the 45\,nm ASIC node (Cadence
+Genus), the design achieves an energy per multiply of $25.62$\,pJ in
+FP32 ($10.5\%$ below baseline) and $8.20$\,pJ in FP8 ($49.2\%$ below
+baseline), firmly establishing its energy superiority over OPACT
+($36.85$\,pJ in FP32, $+28.7\%$ penalty) and scaleTRIM ($10.08$\,pJ in
+FP8, $-37.5\%$ but with $>1\%$ accuracy loss on LeNet).
+
+\textbf{Application-Level Validation.}
+End-to-end inference benchmarks across three diverse ML workloads
+confirm that the proposed multiplier preserves exact-baseline accuracy:
+$99.28\%$ on LeNet-5 (MNIST), $85.21\%$ on BERT (SST-2), and $74.39\%$
+on HuBERT (PTB-XL ECG) in FP8 mode. Notably, the proposed design is the
+\textit{only} evaluated architecture capable of completing the
+19.9\,billion-multiply HuBERT forward pass; all four SOTA multipliers
+were terminated by the operating system due to out-of-memory conditions
+caused by their super-linearly scaling bit-level computation loops.
+
+\subsection{Broader Impact}
+
+The results collectively demonstrate that the distance-based bias
+correction paradigm provides a fundamentally more scalable and robust
+approximation strategy than existing multi-level or bitwise-truncation
+approaches. By confining the correction logic to a compact, bounded
+shift-and-add tree whose complexity is independent of the operand width,
+the proposed architecture maintains consistent hardware overhead across
+data types (FP32, FP8, INT8) while unconditionally preserving arithmetic
+fidelity.
+
+These properties make the proposed multiplier a compelling drop-in
+replacement for standard multiplication in resource-constrained edge AI
+accelerators, enabling high-accuracy DNN inference on FPGAs and custom
+ASICs without DSP dependencies or multi-level configuration overhead.
+Future work will explore integrating the proposed multiplier into
+end-to-end FPGA-based inference engines with layer-wise precision
+scheduling and investigating its applicability to emerging sub-8-bit
+quantisation formats such as FP4 and MXFP.

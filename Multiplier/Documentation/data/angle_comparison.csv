@@ -1,0 +1,3 @@
+width,distance,beam_method,coverage_status,single_tep_angle_deg,four_regions_pooled_angle_deg,four_minus_single_deg,four_computation_pooled_angle_deg,parallel_minus_single_deg
+8,euclidean,all-points,exhaustive,157.14412422941123,88.81396774754256,-68.33015648186867,88.81396774754256,-68.33015648186867
+24,euclidean,all-points,sampled,130.69256983671275,103.11050824791968,-27.582061588793067,103.11050824791968,-27.582061588793067

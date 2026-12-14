@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.vvp
+*.log
+*.jou
+*.pb
+*.lock
+OpenROAD/outputs/
+**/FPGA/
+**/genus/
+
+# Keep design and testbench sources; exclude generated waveforms.
+*.vcd
+*.VCD
+
+# Local/generated artifacts
+Accelerator/Accelerator IP + RISCV/vendor/cva6/
+Accelerator/Accelerator IP + RISCV/CVA6/build/
+Accelerator/Accelerator IP + RISCV/CVA6/Results/native_reference.so
+Accelerator/Accelerator IP + RISCV/trace_hart_0.dasm
+Multiplier/Test_Bench/**/sim_*

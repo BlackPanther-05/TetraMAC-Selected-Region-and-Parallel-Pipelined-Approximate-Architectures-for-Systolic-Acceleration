@@ -1,0 +1,18 @@
+{
+  "job": "stream_proposed_8x8_fixed",
+  "kind": "stream",
+  "platform": "asap7",
+  "corner": "TC",
+  "vt": "RVT",
+  "clock_period_ns": 1.0,
+  "clock_type": "real",
+  "orfs_revision": "unversioned",
+  "ram_implementation": "not applicable",
+  "signoff": "research flow; GDS creation is not foundry signoff",
+  "power_basis": "RTL activity plus propagated/estimated internal activity",
+  "signature": "09b653444c85bc49b7458d7f11a97bed8c9093468e442680ea6206faacd0e2fc",
+  "run_dir": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_8x8_fixed/09b653444c85bc49",
+  "status": "FAILED",
+  "error": "Exit -2; see /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_8x8_fixed/09b653444c85bc49/elaborate.log",
+  "wall_seconds": 2.564
+}

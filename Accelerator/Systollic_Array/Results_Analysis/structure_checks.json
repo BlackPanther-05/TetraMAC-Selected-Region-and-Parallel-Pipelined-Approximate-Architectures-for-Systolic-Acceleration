@@ -1,0 +1,227 @@
+[
+  {
+    "job": "proposed_2x2_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_2x2_unsigned/structure.log"
+  },
+  {
+    "job": "proposed_2x2_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_2x2_signed/structure.log"
+  },
+  {
+    "job": "proposed_2x2_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_2x2_fixed/structure.log"
+  },
+  {
+    "job": "proposed_2x2_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_2x2_fp8/structure.log"
+  },
+  {
+    "job": "proposed_2x2_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_2x2_fp32/structure.log"
+  },
+  {
+    "job": "proposed_4x4_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_4x4_unsigned/structure.log"
+  },
+  {
+    "job": "proposed_4x4_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_4x4_signed/structure.log"
+  },
+  {
+    "job": "proposed_4x4_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_4x4_fixed/structure.log"
+  },
+  {
+    "job": "proposed_4x4_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_4x4_fp8/structure.log"
+  },
+  {
+    "job": "proposed_4x4_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_4x4_fp32/structure.log"
+  },
+  {
+    "job": "proposed_8x8_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_8x8_unsigned/structure.log"
+  },
+  {
+    "job": "proposed_8x8_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_8x8_signed/structure.log"
+  },
+  {
+    "job": "proposed_8x8_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_8x8_fixed/structure.log"
+  },
+  {
+    "job": "proposed_8x8_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_8x8_fp8/structure.log"
+  },
+  {
+    "job": "proposed_8x8_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/proposed_8x8_fp32/structure.log"
+  },
+  {
+    "job": "four-regions_2x2_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_2x2_unsigned/structure.log"
+  },
+  {
+    "job": "four-regions_2x2_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_2x2_signed/structure.log"
+  },
+  {
+    "job": "four-regions_2x2_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_2x2_fixed/structure.log"
+  },
+  {
+    "job": "four-regions_2x2_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_2x2_fp8/structure.log"
+  },
+  {
+    "job": "four-regions_2x2_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_2x2_fp32/structure.log"
+  },
+  {
+    "job": "four-regions_4x4_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_4x4_unsigned/structure.log"
+  },
+  {
+    "job": "four-regions_4x4_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_4x4_signed/structure.log"
+  },
+  {
+    "job": "four-regions_4x4_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_4x4_fixed/structure.log"
+  },
+  {
+    "job": "four-regions_4x4_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_4x4_fp8/structure.log"
+  },
+  {
+    "job": "four-regions_4x4_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_4x4_fp32/structure.log"
+  },
+  {
+    "job": "four-regions_8x8_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_8x8_unsigned/structure.log"
+  },
+  {
+    "job": "four-regions_8x8_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_8x8_signed/structure.log"
+  },
+  {
+    "job": "four-regions_8x8_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_8x8_fixed/structure.log"
+  },
+  {
+    "job": "four-regions_8x8_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_8x8_fp8/structure.log"
+  },
+  {
+    "job": "four-regions_8x8_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-regions_8x8_fp32/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_unsigned/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_signed/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fixed/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fp8/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_1x1_fp32/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_unsigned/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_signed/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fixed/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fp8/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_2x2_fp32/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_unsigned",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_unsigned/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_signed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_signed/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_fixed",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fixed/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_fp8",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fp8/structure.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_fp32",
+    "status": "passed",
+    "log": "Accelerator/Systollic_Array/build/four-computation-pipeline_4x4_fp32/structure.log"
+  }
+]

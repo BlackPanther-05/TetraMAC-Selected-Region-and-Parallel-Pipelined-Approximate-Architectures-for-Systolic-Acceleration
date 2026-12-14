@@ -1,0 +1,833 @@
+{
+  "scope": "36 non-FP32 configurations; proposed and four-region sizes 2/4/8, pipelined tiles 1/2/4",
+  "formats": [
+    "unsigned",
+    "signed",
+    "fixed",
+    "fp8"
+  ],
+  "fp32": "Existing matrix-wrapper branch preserved; excluded from this handoff and validation.",
+  "full_configurations": 36,
+  "smoke_configurations": 36,
+  "core_matrix_cases": 519156,
+  "core_mac_updates": 22615776,
+  "firmware_matrix_cases": 288,
+  "structural_checks": 72,
+  "flow_unit_tests": 12,
+  "full_vcd_files": 72,
+  "smoke_vcd_files": 72,
+  "soc_vcd_activity_verified": "All 72 full/smoke SoC traces include launch, array busy, sticky completion and a positive completion count.",
+  "mmio_integer_result_bits": 24,
+  "native_integer_bits": {
+    "N2": 17,
+    "N4": 18,
+    "N8": 19
+  },
+  "integration_physical_timing_verified": false,
+  "artifacts": [
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_1x1_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "0f54f39b9d89a06646ea5d1b9aa4b26bd67f2490ba36e961d178293ca90b448e",
+        "soc.vcd": "b07342449cb978e5c56fe74c586c792138131724c76a70205028ec885364cc64"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_1x1_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "3c48e4da7fb2ccb3663fb393576f14229dca01c51daa36359849f44e948778d9",
+        "soc.vcd": "55449c9f5362c5478d85f46d750cb07495a93247e13e0d4d662a3f02ff30d0c9"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_1x1_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "531df1d2651cf20bdbda680bac5dcf8f185e90406832288ac434760e85746a50",
+        "soc.vcd": "f7fd03008a6cf975d959ddfb9df25527360aa6de9c79680134c7d31431001f1c"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_1x1_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_1x1_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "0fc39927a5d71ddb894df4ed37a93473395dc03a9ebc69a0785195d08f47f7ea",
+        "soc.vcd": "b80406f09fee87e6864f758b650b3edcd25dc9a246fd8636d73146d6e52c6962"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_2x2_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "0f28a9efcd938f2ab81e3b9525a66688327a59093c15a4725f32c467d04c5f20",
+        "soc.vcd": "201b4cf9157ed4aecc011e9ba1bcc110f4834d00f36322634b3ac9839c0e912d"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_2x2_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "e52c8bed81f59a1fce5f1d87554e8db5b2be8bf4357678e90d1b10a5ee6dcb88",
+        "soc.vcd": "4880be3d8dd6a58c9cad771414995f3836d5cefe8f57daedf8eb9f2b9bb2ff0e"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_2x2_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "292952f9f6df8b845e19a0b3f7cf30b6feab151f1c99d2306a424ee649176933",
+        "soc.vcd": "53e7f9f231aee0210d6fa05c59c6333945f06645d4e5f6ed80d40dd69b4c72dc"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_2x2_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_2x2_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "19005dab79625c47186db7d84e5ecc25505c8719c61106166c32ec5e2eb25b99",
+        "soc.vcd": "b342a7562383d4803c65965ffecc859728c6b8b5f44646358ee086085569fee1"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_4x4_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "5679970d2f9389701898d30384a44c0c0b826d5fc43fd40d0125522fdca237d2",
+        "soc.vcd": "7c3cfba0905ae15fb2adacde168030fd1e55b2f52b8bc06227afac5efca2ac65"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_4x4_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "607dd9f249e6ece7df4f6eee8c4205062c21ae137f7dae4010e02b7c62d7651c",
+        "soc.vcd": "6dbfaf35ec750db751fc9d3db663551f209bd49f86a35bd43d1f335c29b0e02f"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_4x4_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "a41ec6244c9204a6f983828f4e6097b6b16ddb644f8cc890e1beaa0f11955e42",
+        "soc.vcd": "9a6a8e139e96aeb938202c1e3d5a0dd2c39bfb0bdf1ba40d657786057e5a9b28"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-computation-pipeline_4x4_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-computation-pipeline_4x4_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "4450d524227dfc8d8c3fd39ead182a0e32260c6d3ac091e9ddf05f0da753cf9a",
+        "soc.vcd": "fc1d889cbbbdba785746ec7c295768a3d780182bd3bf2c630352c333b2b027a9"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_2x2_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "1bc5f2646ec34b854de24c87df34bf0603862e1a1b144e9b1ad7efbe16f49c0d",
+        "soc.vcd": "b356deb88f96d7946bc16ee66dfccf87b3c8b17c93ae10d653474b684c4dc2b7"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_2x2_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "ddeb3b9a0489baa3033e41096c57e7a175f4664ec77204f3847f4c75e7d7349f",
+        "soc.vcd": "dc21a41937b0a5897f655e5b568488856c2d0abac1f8f5c012c0764420d7e7e0"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_2x2_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "8f82376229d2f2b89b6131820e083cebeff3d981ef42f080135698f6f1677336",
+        "soc.vcd": "a637c0cebf9295c43cec65543d2d8e4e4ef136f920fc7a5f56f35a2983b6f17c"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_2x2_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_2x2_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "ee301ebf49d4a4c2b58b765303297578aad0792332793cace36a3b97e1925644",
+        "soc.vcd": "fed9d56ddb1fb4ec199840f6b785f2debccc15b55501c07305ee41098203a2fe"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_4x4_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "c8885008eb7226da280f04ca2a19c137ad9ed9cbac3ec111d4b76383a4ab2608",
+        "soc.vcd": "164284d36ea05ff86731ab7286fbd22fbe5ab6d328a9b34a888189b9f19d9278"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_4x4_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "1271f8d55902650766469ed9f7de2b625cc06c1cce92b04b817f82e22cbcab8c",
+        "soc.vcd": "bb037cf03032f4c1da84b4dbbeee8b00259870602ee493a722c3a86e5dbc6aa0"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_4x4_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "99a963c59e25b5495d21ae6f99eb20076bb702adc82227d3dafe6eb7c9571886",
+        "soc.vcd": "32e97139e887c1f32bcd26e4a088b22f173fe2c59754d8fe74e5fb7eace3a427"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_4x4_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_4x4_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "44ec624cbc6e0a3b3000adcf70f2a5f41487ef2a6052458bc894973854228c0f",
+        "soc.vcd": "dd0e563f002cc440e107eabf30871e522abbd2c5cfb7b1bc090be41ddedd0f04"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_8x8_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "82f8f7647e68fb97d2cffb2404c3695d5cb68119467fdf820ee4f2d67d7d214c",
+        "soc.vcd": "443a8b8d486c51ae9aa7d3029e280ca299ba626ba45f5eac3c78e114aa2b7be3"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_8x8_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "d6c85ff824b1de4cf2ed21cf48669b7a4da244ed06a0e592b8dd28db246aea67",
+        "soc.vcd": "f2f7b6bbd4a2a6808e0a850759f4c0faea342df45711b080888e78085817f052"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_8x8_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "0168a33d95ad85956097970cd4a4d25e6ba6f7e65e41811466fcd6bc38ae59a0",
+        "soc.vcd": "5c180af4c42afd1096b4c2ed1a515aa2bc12a189bdf59af9a76f9bf80d913ca0"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "four-regions_8x8_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/four-regions_8x8_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "d1dd862f3ab0526277836e65f1189c510d21ce0be84cbe82a95a4f361c5d4c22",
+        "soc.vcd": "60dbb1f1f919a4308028b3b917cdfb9899943d6727682234cb5db074fcf2356e"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_2x2_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "e89423c01aa04e92679a6c621e8339d8f7659fec94ed6d8603fd3f4f214ff541",
+        "soc.vcd": "86e02199c2a4a8eb2acf065e97ed1a7594be3a646b8c0eb8e365e415c584e495"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_2x2_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "16eeda7e25f280a4fa7e74e96f66d9e5f58fdf5039a625b1a28fab780e574126",
+        "soc.vcd": "da022c27014d843b98f852d48dc12589510c594646ae3e8fe61ce9a8288d9aa0"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_2x2_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "f6035dc87ea1abb51a3d6a9a886460a139949db812e3d165eef7048bf18ae643",
+        "soc.vcd": "21404ef120985942c83b87f77e4e832d84b9b4650d9681294edf99567347a8f7"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_2x2_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_2x2_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "4771b93b34931627d9d14314cf20993c2993e19757267ed34b9431984dafc217",
+        "soc.vcd": "4df9193138c78953e0f3c459b717f35bea190a12adfcd0fda5ac808834b4455a"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_4x4_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "c6665d411c5e83e7941ac7df89802fbd0ceec7e1cc4abcfae7ea72c90cad7259",
+        "soc.vcd": "b3745c62cee4638f977a9f03d50556f127f13c9c9862b197e90e2c60e312cb17"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_4x4_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "28c4d9db42b86cdcfb8acf36ecadba6e509c348ae509b1006e56bf3d8f23bfc5",
+        "soc.vcd": "02b6f44076e568dd52b735ec3d31b16a65125b25a45199446b3c59f6a1b3392a"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_4x4_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "f98aa4e324fe15c54c0a76ce97a1ecb7d9fc5c39d799c6b44aee0aff6ade0b26",
+        "soc.vcd": "5862b41944987688a1ef02b03d8e4bbb8b070d15e7bb248992312c3175d58dca"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_4x4_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_4x4_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "ece11147650664ffed80b07e6684508d644d2209a1fdef17ce06d257a647a95e",
+        "soc.vcd": "0446cec76cd2385e505d61ce3a1da288adbedae728e27e98cf54dfe625f1d917"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_8x8_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "30d3ea0bebb593d6c044647334116cc1c059b59dba3ec39d4408c6390b4f3d66",
+        "soc.vcd": "ea42e97101eadf4915c8422d3b13fc202971c8a6358afdf2acea05c98296267d"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_8x8_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "94a7d34f8e8108b65fee69185278acf8b272879cae4a207feb157663b22a8cd0",
+        "soc.vcd": "ad326914257f4585e57b809a91e51d43a549325e71014d208d6608857560e9b2"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_8x8_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "24cb7bb116d3eb6a0addcd8feb88d6d1c5cc97e08499cf0bd69ed50a753c49fe",
+        "soc.vcd": "4815b7ddd40fef818faddf04c99c05d9bccda06384049df369896284cc5053dc"
+      }
+    },
+    {
+      "mode": "smoke",
+      "job": "proposed_8x8_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/smoke/proposed_8x8_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "5cebad8531ff9091682ee4fc60dea73f32d8a5a8abeafe406b10c742c63096d7",
+        "soc.vcd": "69ab4510254cffd7c7166ce66e26a372881170e84fc83f5df3e831de0ebb0c53"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_1x1_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "62ec0784a7a8c4ab6455d5a4f73c00aeecefd7495ad5b88d3b9192110418a164",
+        "soc.vcd": "df69cba1fb5bc9c6f46907a2629c51d39f2d1b0911cbfd1b72567c2664536073"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_1x1_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "9fb7f069cb91faff7f270ee9871d3518ef94b58ffbbe30ea0b9a5dceb056a516",
+        "soc.vcd": "ef275d9541961813aee2c61fdc55369f940ac36b0cbf30da2014b5561a85eb57"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_1x1_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "053bd5da39f7cb85f69008d48f0dbcb144d7f3b8ab5c5949b77d5ee8d1224574",
+        "soc.vcd": "7e19dd4d974e56982e8dc6aa49880bb2a8eb2ebe1f3f0423b890d1e2a002393d"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_1x1_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_1x1_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "d4c320ccc4e307b3e85dc1bb9668e7356700bc3ae39e48176d9e6649e65d678a",
+        "soc.vcd": "41d150516301712104960fd04926811a1988d57161cdcca385a040de9573fe1e"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_2x2_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "532e3c3a335a6f0eb4ed1e34df30566a68d11f8baa974709d1c25be2cf8399a2",
+        "soc.vcd": "dc468dde619a3241988f05ff410403ae2d09f7e2ad14c45d1f5ebddbf49e459d"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_2x2_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "dc482318ee7056486ade7dd1b2ae5b28bd30e1ecace33e4fa3778b49eab450dc",
+        "soc.vcd": "4c06328bd5029e568384e48daca1129c823870bbe2a09a0200cea00b81efe63a"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_2x2_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "f87b4c420e8ad6ea9a88dd25615b8146c9297de1df46f1ca122708591ceb0544",
+        "soc.vcd": "e5d5ae51f2f96bb240850d716e516ea7b53b9a53d8ac7781fc476ac7237806e1"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_2x2_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_2x2_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "12b929493093b0cd03e7106c7bf437b8c32f7aac92417bb72154eee0ab8af856",
+        "soc.vcd": "f11bd02f48a4c0d69f6f5aca862b9035789cc427ec026d3f03e3167046e0137a"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_4x4_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "31fe666a1a48536d04f72fef2f8d3dfeed321b490a75ffa91aa88521c50f71e8",
+        "soc.vcd": "532108e2c9a131ecf6d6c47ec257784406300fa96dd67801710d89d80e0c9044"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_4x4_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "5ed04734edc0744dad025bef822cd75d1a46adc80fe1f958539c3ff8a1c77b49",
+        "soc.vcd": "1f92966aee3f85d688755105c1ba22d7fcd4291dbd0c1d4149f6312db248e4f5"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_4x4_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "bd9feca9c7a68d320e83ee62702e84141e004cee016e2600d228a6a895b60912",
+        "soc.vcd": "80af2fa70c0081dba600c66c502ce80a4c328d43facb1b0b10a8721199c214c5"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-computation-pipeline_4x4_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-computation-pipeline_4x4_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "58cff0b45d480a5522026226011c6b996cdda917b062582a9cc418302c7a002f",
+        "soc.vcd": "6fe0f1855afa5bf7e66548a6d55bf9b392064c6c71e26c1485ccccbbe4a24dd9"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_2x2_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "68586c785a515e71ae2c3559d0480810e37d221baa432c90f8ff9fa0ccb77a98",
+        "soc.vcd": "3e8cbc21f7c13dd5b992cc529f221819ea7851000353e3891ecd50dbd55dda97"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_2x2_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "0a3d1982405002a761a4fd2ff5607a2b0a787f8969c8a1114062f8cbfc1672f3",
+        "soc.vcd": "c3c38808eb08dfa936a20f0d4a77da65fc5d712fae7612de721d7b187681e89c"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_2x2_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "fd7ce4a4e996abfd5c6e4f1d68759f58b12d02abd201cbe12b7fec4b18e04bec",
+        "soc.vcd": "144d8835759d3a4af681084909842e30f5e920d299e62cd521a28ef63c4ab132"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_2x2_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_2x2_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "c2f2b230c90cea680e1f41f47b0ce3b6a6468d288ef5bcce8c2ef3b4e2af5aa5",
+        "soc.vcd": "7c758cf761ad0dd12b9517f2097bc183410d27ae3224af78239d6b1afb96dd1e"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_4x4_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "e64124c471b2663988c79d0356958ecff5e3a527bf6165981c2315edb98517dd",
+        "soc.vcd": "0ec1cd47d66603e1736b612c9208ed8ae6d38733887c2bccce8c79140ff1d7f9"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_4x4_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "537a8a9346e7e907465e840fe4280da7d3ca5fa8202b588c3a50a35f38dc5f4e",
+        "soc.vcd": "653752a8b6fb5b05bba106ee35e2f0aea3702bc73eb234a590cd8468a77930f2"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_4x4_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "424e82e3475eafcfbcdab3d690a8b6ad86c0ea2b431059c392beb1202ae3ed70",
+        "soc.vcd": "daf57b0678e4b5a8940a6ca3525e074d24f520028f8fa2dabf3a503e1b2492e5"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_4x4_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_4x4_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "d8498bfb86419901307535bf95cb6e3aea23db2f3fa3154964d9df9dd8c3af48",
+        "soc.vcd": "6cc7bd1d08a7c723fcb7fbb2aa3d17f4a2e5fe71a05e419228c0a6d12ac8cd4c"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_8x8_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "5c6cdc12d8bcc574be264b54390a389459bfa6765e5341cf51da71b26860e421",
+        "soc.vcd": "45f0361551397e3647b0a8dfbd5c56adf8fdf46e59708f76bcdf96ebc91b7782"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_8x8_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "0ab5ed1a60d862aca6e431eca2af753908383cb5de913c5fb4027aa6199a82b4",
+        "soc.vcd": "9f24b40d3c11b312ebc478919dcd2afb34c137d379c9f28a86a3cbb0b3f5ef6d"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_8x8_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "d5eb7de21eacdbca436b669ba1cb6de78c881f97dcd58b9bb533d4009e57d5eb",
+        "soc.vcd": "f67e6dc2c9fc0cc3101ce924bb0aab16f7057ac017831ab26bdfaf2f21be4e16"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "four-regions_8x8_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/four-regions_8x8_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "87d6ba05967264acbc2e82cd062b7d0338b694f071ce2d4e4497f0ad60601f1f",
+        "soc.vcd": "0ce3241eef4c13cb8787941650a22b9ed4d570d0fc49f50f748998ff5bad969d"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_2x2_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "abaf820fbbd7d4387dbb4ebfc89425a8803965dd4e32bc824551ff6f5aba5716",
+        "soc.vcd": "339325560ce298214acf319fcaea55be4152cb5ff9cc7e86c9a7446d43153b9b"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_2x2_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "4f2fe5063a3c5da10ee2d08cc6b3be0ce21cdb9b1aafd084304ba302abda1329",
+        "soc.vcd": "560be444c05fc00381d6d756c6561f227abfcdf62aaabc1ae7527024cc12b688"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_2x2_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "76ed69f86b264df400137a52d94f3edeb6ea294a1b5681556358a7e39d5f4d6e",
+        "soc.vcd": "9216b2b88288df7cdde98e7ab630ea15033396847e626aeacce42c4662485c82"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_2x2_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_2x2_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "4bb5381ab80c2487f4593a8fb4016f34331760298e3744865b4abac39a2e5436",
+        "soc.vcd": "6563f2d05c664ae6b4967a6533fda8fafa842355a323cd306d38c84b00835e45"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_4x4_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "2f27332b0588e9c2e9ef8f98cfe074f0fb5922a80af5a849542fd50f7b3579cc",
+        "soc.vcd": "3be4b2618b1b8b510a8d1919593199e062bb158c9fb18a0d476139501431b9a6"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_4x4_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "f7e0ebdc8032e9ec30e2746f0e92f5ea60dcfe7de89e598c584ee2534f387e78",
+        "soc.vcd": "8c9c98ece032dcdf43f22be63b8ac9f0616ff018ed79a25202351696215ed084"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_4x4_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "9e917f005ea1f5c7b914d06ff378581abd06c688332d15fb4987d7d74044a8d7",
+        "soc.vcd": "ff3c00593c8a3aef0b739709b2cf9e4a722f33fc637d26ec92b4c6478716a3c9"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_4x4_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_4x4_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "1d0be4420f6cb0870340694ccc2604da00f10cb6de9ad54e4ee261312e3dd27a",
+        "soc.vcd": "5d23ad34d2c1242583ad8d7277087f02378c88a7024aeafd19841ce0a882c3dc"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_8x8_fixed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_fixed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_fixed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_fixed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "2ae03fea393e8194d439bda0605e79bd0473560b2d3471f16d21f5c51d9c64eb",
+        "soc.vcd": "eb99a137360738e7db196df6ad69b19f7850462ebd8fcd9c6eb2e632934f60ae"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_8x8_fp8",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_fp8/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_fp8/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_fp8/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "d04b6ea25459b6a682c3189705c720dd004067259762509c9aa8b3ba1bfc2850",
+        "soc.vcd": "3683ce3e201fb0e8f667872dac46871086b143d1a289a23426f9cf01235796e7"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_8x8_signed",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_signed/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_signed/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_signed/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "0dbd4eb634a2b9a26d2cedc2bb20e762806d8fb6f460c3f63598a4e874d74ce1",
+        "soc.vcd": "1020fe0d3df66cf8b6c7cb852afc878d612ae7f134432905e907b42a9f7f4987"
+      }
+    },
+    {
+      "mode": "full",
+      "job": "proposed_8x8_unsigned",
+      "manifest": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_unsigned/manifest.json",
+      "core_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_unsigned/core.vcd",
+      "soc_vcd": "Accelerator/Accelerator IP + RISCV/build/full/proposed_8x8_unsigned/soc.vcd",
+      "vcd_sha256": {
+        "core.vcd": "6c6bdde1836c07b9960096035de57c77427b8fab67724063e67548aecffcec03",
+        "soc.vcd": "12428006c4f7aa03b91476e011b42a2a65b80fdc89b404f9918d0b4d37137fca"
+      }
+    }
+  ],
+  "source_sha256": {
+    "Accelerator/Accelerator IP + RISCV/RTL/accelerator_core.v": "bcf689de41d1add2442ded71f0f5ff3c57d4304619f688844d3b0c8599e59335",
+    "Accelerator/Accelerator IP + RISCV/RTL/accelerator_picorv32.v": "42e2aef6543ea19e77a62070dd2ebdb05020f83913b517e4331c00784e30eff6",
+    "Accelerator/Accelerator IP + RISCV/RTL/accelerator_stream_array.v": "d0158316d4e1e50b8ac8afc0c6c90a0e304a2efce01873e9b4d53ab0c90b3b67",
+    "Accelerator/Accelerator IP + RISCV/Test_Bench/accelerator_tb.sv": "f3aeb2d63904c2248fc67ec10ac4d9556b71b4718995d9ea78ae2fa949ae46ae",
+    "Accelerator/Accelerator IP + RISCV/Test_Bench/control_boundary_tb.sv": "9671282fda3059ca2d2fea9e8cd7e9b33ffb1c6f0a0eb613f35eda5ab1c1e302",
+    "Accelerator/Accelerator IP + RISCV/Test_Bench/soc_tb.sv": "61760dcf92b9034a2184938d99ca30841b03e7f7be2fde046fb15193b12aca40",
+    "Accelerator/Accelerator IP + RISCV/run_tests.py": "75766a267b0905da3b63cb230b883bbb247a3be2bf81cc539d5b0193242798d4",
+    "Accelerator/Accelerator IP + RISCV/check_structure.py": "ed61f0c2e623214a1e8c2d95511a76de1685e178a26f5c31c0271b16ad73bb74",
+    "OpenROAD/asap7_flow.py": "d0bbefb29f7599ed8f3a33a15b7ad6dff3f409361e053bd0051a169537e39859",
+    "OpenROAD/tests/test_asap7_flow.py": "dc78cecd6627ff6805ade91ba62050ca8a16ca8c2372e46082650fa5401a1e63"
+  }
+}

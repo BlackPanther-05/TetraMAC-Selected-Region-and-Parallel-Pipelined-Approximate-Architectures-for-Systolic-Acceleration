@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "arithmetic_operand_pairs_checked_per_format": 65536,
+  "total_reference_product_checks": 262144,
+  "kernel_configurations": 36,
+  "validated_matrices": 576,
+  "builds": 9,
+  "unique_cpu_baselines": 12,
+  "inference_estimate_rows": 369,
+  "native_multiply_instructions_verified": true,
+  "all_build_sources_and_firmware_hashes_verified": true,
+  "source_sha256": {
+    "CVA6/run.py": "861c0787d59779c9c68803cdc3dd7a0c8c0a5e7fbba50c10679fbc664f729cc7",
+    "CVA6/project_inference.py": "545477c065447dc88766094f069d3bc02e1f51ad91dc00159933b1ecef4e87e8",
+    "CVA6/verify.py": "3f8bffa0944c1eca8fcdb844f905fe8fd8e509c6d8b0c867901bdef793229ea0",
+    "CVA6/Software/benchmark.c": "64e1e2cbeccbafa710d573ce1bc74eea64cebea6508452d2e1c34058cb38b473",
+    "CVA6/Software/link.ld": "86a240366f5cda33d54049d2eb8f99de20dda6049a6aec76e3a1e61fba84caa3",
+    "CVA6/Software/software_mac.c": "4cd5601ae13ef9c665887f82bb084aa430f64961ef1f03410d2c1bcea503b7b5",
+    "CVA6/Software/start.S": "c8f6f154649603349b3e8f97e591eb9f7b5427bfb76e623343e786aed30173ef"
+  },
+  "artifact_sha256": {
+    "kernel_cycles.csv": "de9da87843631fda36c237f0f4e2ddc6339c005e22cd0896aafd25bfa5f5f68a",
+    "inference_estimates.csv": "79ea580a569434b8eb54ce009f2bad93f2f8b9d30fb2cc2abbe1afeb32b3b70d",
+    "methodology.json": "cf9571c2fd9c81bdeb478af5c9386aca141136790549652a3f602b3a6dacff0a"
+  }
+}

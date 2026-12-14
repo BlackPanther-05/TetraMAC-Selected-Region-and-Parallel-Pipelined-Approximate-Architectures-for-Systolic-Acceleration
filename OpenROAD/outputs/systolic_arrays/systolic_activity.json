@@ -1,0 +1,362 @@
+{
+  "array_four-computation-pipeline_1x1_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_1x1_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_1x1_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_1x1_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_1x1_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_1x1_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_1x1_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_1x1_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_1x1_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_1x1_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_1x1_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_1x1_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_1x1_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_1x1_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_1x1_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_1x1_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_2x2_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_2x2_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_2x2_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_2x2_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_2x2_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_2x2_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_2x2_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_2x2_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_2x2_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_2x2_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_2x2_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_2x2_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_4x4_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_4x4_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_4x4_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_4x4_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_4x4_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_4x4_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_4x4_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_4x4_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-computation-pipeline_4x4_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-computation-pipeline_4x4_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-computation-pipeline_4x4_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-computation-pipeline_4x4_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_2x2_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_2x2_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_2x2_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_2x2_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_2x2_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_2x2_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_2x2_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_2x2_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_2x2_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_2x2_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_2x2_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_2x2_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_4x4_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_4x4_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_4x4_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_4x4_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_4x4_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_4x4_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_4x4_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_4x4_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_4x4_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_4x4_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_4x4_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_4x4_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_8x8_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_8x8_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_8x8_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_8x8_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_8x8_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_8x8_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_8x8_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_8x8_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_four-regions_8x8_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_four-regions_8x8_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_four-regions_8x8_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_four-regions_8x8_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_2x2_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_2x2_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_2x2_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_2x2_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_2x2_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_2x2_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_2x2_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_2x2_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_2x2_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_2x2_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_2x2_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_2x2_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_4x4_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_4x4_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_4x4_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_4x4_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_4x4_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_4x4_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_4x4_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_4x4_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_4x4_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_4x4_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_4x4_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_4x4_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_8x8_fixed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_fixed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_8x8_fixed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_8x8_fp32.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_fp32": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_8x8_fp32.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_8x8_fp8.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_fp8": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_8x8_fp8.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_8x8_signed.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_signed": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_8x8_signed.vcd",
+    "scope": "stream_tb/dut"
+  },
+  "array_proposed_8x8_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/array_proposed_8x8_unsigned.vcd",
+    "scope": "matrix_tb/dut"
+  },
+  "stream_proposed_8x8_unsigned": {
+    "path": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/activity/stream_proposed_8x8_unsigned.vcd",
+    "scope": "stream_tb/dut"
+  }
+}

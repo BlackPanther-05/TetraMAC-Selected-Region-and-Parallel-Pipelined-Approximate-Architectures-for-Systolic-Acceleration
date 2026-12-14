@@ -1,0 +1,1350 @@
+{
+  "bundles": [
+    {
+      "family": "RTL_base",
+      "format": "Unsigned_int",
+      "top_module": "RTL_base_Unsigned_int",
+      "rtl_file": "rtl/RTL_base_Unsigned_int/RTL_base_Unsigned_int.v",
+      "source_top": "unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_base/unsigned_int_mul.v": "bb6e1ed7715c81708df6d9aae69caf2331a36c07e3f4de49ee4f9a70031ce58f",
+        "Multiplier/RTL_base/approx_t.v": "5ea3c9a38f2355a3155d142e8435bcc0a1531bf56cb19be4848c5ad614ade1d5",
+        "Multiplier/RTL_base/bit_mask_sel.v": "48505af703dd97caae1939c32c0d6172cafe5216228aa2d6a0819a75558774f4",
+        "Multiplier/RTL_base/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "unsigned_int_mul": "RTL_base_Unsigned_int",
+        "approx_t": "RTL_base_Unsigned_int__approx_t",
+        "bit_mask_sel": "RTL_base_Unsigned_int__bit_mask_sel",
+        "leading_one_detector": "RTL_base_Unsigned_int__leading_one_detector"
+      },
+      "rtl_sha256": "e15fbf2f0a6e07bd6fad2e9a7b69333a7286aa996a1ec317253bf672acb9686c",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_base",
+      "format": "Signed_int",
+      "top_module": "RTL_base_Signed_int",
+      "rtl_file": "rtl/RTL_base_Signed_int/RTL_base_Signed_int.v",
+      "source_top": "signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_base/signed_int_mul.v": "98aef350bb8c7afca12b43ac58ae766de4c78d2a44a14bb3e32c267eda9df750",
+        "Multiplier/RTL_base/unsigned_int_mul.v": "bb6e1ed7715c81708df6d9aae69caf2331a36c07e3f4de49ee4f9a70031ce58f",
+        "Multiplier/RTL_base/approx_t.v": "5ea3c9a38f2355a3155d142e8435bcc0a1531bf56cb19be4848c5ad614ade1d5",
+        "Multiplier/RTL_base/bit_mask_sel.v": "48505af703dd97caae1939c32c0d6172cafe5216228aa2d6a0819a75558774f4",
+        "Multiplier/RTL_base/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "signed_int_mul": "RTL_base_Signed_int",
+        "unsigned_int_mul": "RTL_base_Signed_int__unsigned_int_mul",
+        "approx_t": "RTL_base_Signed_int__approx_t",
+        "bit_mask_sel": "RTL_base_Signed_int__bit_mask_sel",
+        "leading_one_detector": "RTL_base_Signed_int__leading_one_detector"
+      },
+      "rtl_sha256": "3f78d181742db3479cff2f79cb5de2e0b0d04908d4d4073f2181ff30cd3d0776",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_base",
+      "format": "Fixed_point",
+      "top_module": "RTL_base_Fixed_point",
+      "rtl_file": "rtl/RTL_base_Fixed_point/RTL_base_Fixed_point.v",
+      "source_top": "fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_base/fixed_point_mul.v": "c5a1d13b59dbcdb31752e301a293267eee89f3549d07249d5cd78bd08d147493",
+        "Multiplier/RTL_base/unsigned_int_mul.v": "bb6e1ed7715c81708df6d9aae69caf2331a36c07e3f4de49ee4f9a70031ce58f",
+        "Multiplier/RTL_base/approx_t.v": "5ea3c9a38f2355a3155d142e8435bcc0a1531bf56cb19be4848c5ad614ade1d5",
+        "Multiplier/RTL_base/bit_mask_sel.v": "48505af703dd97caae1939c32c0d6172cafe5216228aa2d6a0819a75558774f4",
+        "Multiplier/RTL_base/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "fixed_point_mul": "RTL_base_Fixed_point",
+        "unsigned_int_mul": "RTL_base_Fixed_point__unsigned_int_mul",
+        "approx_t": "RTL_base_Fixed_point__approx_t",
+        "bit_mask_sel": "RTL_base_Fixed_point__bit_mask_sel",
+        "leading_one_detector": "RTL_base_Fixed_point__leading_one_detector"
+      },
+      "rtl_sha256": "c90ebc78c1ab9b68bc9e40daec8b09414772dc742fadcdb10fe7f089a2dd811a",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_base",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_base_FP8_E4M3",
+      "rtl_file": "rtl/RTL_base_FP8_E4M3/RTL_base_FP8_E4M3.v",
+      "source_top": "fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/RTL_base/fp8_e4m3_mul.v": "3d7f6b60f29aebb52c56c0bf471c6c6085cee9db33cf2543f541685dd909c93e",
+        "Multiplier/RTL_base/approx_t.v": "5ea3c9a38f2355a3155d142e8435bcc0a1531bf56cb19be4848c5ad614ade1d5",
+        "Multiplier/RTL_base/bit_mask_sel.v": "48505af703dd97caae1939c32c0d6172cafe5216228aa2d6a0819a75558774f4"
+      },
+      "module_names": {
+        "fp8_e4m3_mul": "RTL_base_FP8_E4M3",
+        "approx_t": "RTL_base_FP8_E4M3__approx_t",
+        "bit_mask_sel": "RTL_base_FP8_E4M3__bit_mask_sel"
+      },
+      "rtl_sha256": "01a3b25c1150ea52e64afa6b5a31ce12eb15562e8b450e49859a395d809f5f83",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_base",
+      "format": "Floating_point",
+      "top_module": "RTL_base_Floating_point",
+      "rtl_file": "rtl/RTL_base_Floating_point/RTL_base_Floating_point.v",
+      "source_top": "floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_base/floating_point_mul.v": "c9407ce253f4f9b3265d194f9d755230be9f0acc80852343e57ed40aebf0e3ad",
+        "Multiplier/RTL_base/approx_t.v": "5ea3c9a38f2355a3155d142e8435bcc0a1531bf56cb19be4848c5ad614ade1d5",
+        "Multiplier/RTL_base/bit_mask_sel.v": "48505af703dd97caae1939c32c0d6172cafe5216228aa2d6a0819a75558774f4"
+      },
+      "module_names": {
+        "floating_point_mul": "RTL_base_Floating_point",
+        "approx_t": "RTL_base_Floating_point__approx_t",
+        "bit_mask_sel": "RTL_base_Floating_point__bit_mask_sel"
+      },
+      "rtl_sha256": "394f8b952a4a2180a7457757ec0ec556bd91b8af31e4719796b24256eb47c010",
+      "default_input_width": 32,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_AMPPS",
+      "format": "Unsigned_int",
+      "top_module": "RTL_SOTA_AMPPS_Unsigned_int",
+      "rtl_file": "rtl/RTL_SOTA_AMPPS_Unsigned_int/RTL_SOTA_AMPPS_Unsigned_int.v",
+      "source_top": "ampps_unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/AMPPS/ampps_unsigned_int_mul.v": "80cd63fd92819591ab367fc6af81bbe315b607d71a9a7e951dc10fab0d7b26ab",
+        "Multiplier/RTL_SOTA/AMPPS/ampps_core.v": "c626077b579d34a3d78336f1c718ed8d9bb481be08a89118a714587d5ec329b4"
+      },
+      "module_names": {
+        "ampps_unsigned_int_mul": "RTL_SOTA_AMPPS_Unsigned_int",
+        "ampps_core": "RTL_SOTA_AMPPS_Unsigned_int__ampps_core"
+      },
+      "rtl_sha256": "06ef0878f82fa688b14a49bb1df515f122ad7c19ab7b5f1487a205bb4f28f03a",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_AMPPS",
+      "format": "Signed_int",
+      "top_module": "RTL_SOTA_AMPPS_Signed_int",
+      "rtl_file": "rtl/RTL_SOTA_AMPPS_Signed_int/RTL_SOTA_AMPPS_Signed_int.v",
+      "source_top": "ampps_signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/AMPPS/ampps_signed_int_mul.v": "c13ac557487dd9024f579159adbd151dd077c7ac2fe483d724f6d640679c071c",
+        "Multiplier/RTL_SOTA/AMPPS/ampps_unsigned_int_mul.v": "80cd63fd92819591ab367fc6af81bbe315b607d71a9a7e951dc10fab0d7b26ab",
+        "Multiplier/RTL_SOTA/AMPPS/ampps_core.v": "c626077b579d34a3d78336f1c718ed8d9bb481be08a89118a714587d5ec329b4"
+      },
+      "module_names": {
+        "ampps_signed_int_mul": "RTL_SOTA_AMPPS_Signed_int",
+        "ampps_unsigned_int_mul": "RTL_SOTA_AMPPS_Signed_int__ampps_unsigned_int_mul",
+        "ampps_core": "RTL_SOTA_AMPPS_Signed_int__ampps_core"
+      },
+      "rtl_sha256": "00cc40ff79fb8c191640d76283d648f7f5bd103b0d05d7638014f7f7489bf172",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_AMPPS",
+      "format": "Fixed_point",
+      "top_module": "RTL_SOTA_AMPPS_Fixed_point",
+      "rtl_file": "rtl/RTL_SOTA_AMPPS_Fixed_point/RTL_SOTA_AMPPS_Fixed_point.v",
+      "source_top": "ampps_fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/AMPPS/ampps_fixed_point_mul.v": "74b1b063516e375696c971a7afa7dd3a61c76560a2412005fd341a35671b4e03",
+        "Multiplier/RTL_SOTA/AMPPS/ampps_signed_int_mul.v": "c13ac557487dd9024f579159adbd151dd077c7ac2fe483d724f6d640679c071c",
+        "Multiplier/RTL_SOTA/AMPPS/ampps_unsigned_int_mul.v": "80cd63fd92819591ab367fc6af81bbe315b607d71a9a7e951dc10fab0d7b26ab",
+        "Multiplier/RTL_SOTA/AMPPS/ampps_core.v": "c626077b579d34a3d78336f1c718ed8d9bb481be08a89118a714587d5ec329b4"
+      },
+      "module_names": {
+        "ampps_fixed_point_mul": "RTL_SOTA_AMPPS_Fixed_point",
+        "ampps_signed_int_mul": "RTL_SOTA_AMPPS_Fixed_point__ampps_signed_int_mul",
+        "ampps_unsigned_int_mul": "RTL_SOTA_AMPPS_Fixed_point__ampps_unsigned_int_mul",
+        "ampps_core": "RTL_SOTA_AMPPS_Fixed_point__ampps_core"
+      },
+      "rtl_sha256": "c18b0d889b2d90f9abfe91c9078102c3da19f8e019bd70bd186f99b692a75416",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_AMPPS",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_SOTA_AMPPS_FP8_E4M3",
+      "rtl_file": "rtl/RTL_SOTA_AMPPS_FP8_E4M3/RTL_SOTA_AMPPS_FP8_E4M3.v",
+      "source_top": "ampps_fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/Test_Bench/SOTA/common/sota_fp8_e4m3_wrappers.v": "ea4425eff329301512a1eb20f4de273ea917bd1f78176f679746035d0007e7c7",
+        "Multiplier/RTL_SOTA/AMPPS/ampps_core.v": "c626077b579d34a3d78336f1c718ed8d9bb481be08a89118a714587d5ec329b4"
+      },
+      "module_names": {
+        "ampps_fp8_e4m3_mul": "RTL_SOTA_AMPPS_FP8_E4M3",
+        "ampps_core": "RTL_SOTA_AMPPS_FP8_E4M3__ampps_core"
+      },
+      "rtl_sha256": "3f279f57ede147e268570e76e8a6a1470b6ff2d7a56cee88e3ea2fde51c63269",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_AMPPS",
+      "format": "Floating_point",
+      "top_module": "RTL_SOTA_AMPPS_Floating_point",
+      "rtl_file": "rtl/RTL_SOTA_AMPPS_Floating_point/RTL_SOTA_AMPPS_Floating_point.v",
+      "source_top": "ampps_floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/AMPPS/ampps_floating_point_mul.v": "36010ede34d9b224b41a43224655fca4e634cdd8141013553a8132a009ca8c8b",
+        "Multiplier/RTL_SOTA/AMPPS/ampps_core.v": "c626077b579d34a3d78336f1c718ed8d9bb481be08a89118a714587d5ec329b4"
+      },
+      "module_names": {
+        "ampps_floating_point_mul": "RTL_SOTA_AMPPS_Floating_point",
+        "ampps_core": "RTL_SOTA_AMPPS_Floating_point__ampps_core"
+      },
+      "rtl_sha256": "c6ccdf2646e8d9d702eb5804e14cf84468c0ec7f90aeea579d53dba4a268a49f",
+      "default_input_width": 32,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_OPACT",
+      "format": "Unsigned_int",
+      "top_module": "RTL_SOTA_OPACT_Unsigned_int",
+      "rtl_file": "rtl/RTL_SOTA_OPACT_Unsigned_int/RTL_SOTA_OPACT_Unsigned_int.v",
+      "source_top": "opact_unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/OPACT/opact_unsigned_int_mul.v": "411dfc09f3ba8f27b54eebd52b426f51cee3600906fc07b27aadbd9f4e32b55b",
+        "Multiplier/RTL_SOTA/OPACT/opact_mul_core.v": "f44081cc67bee44b3225aa344cc1293abdb587bf4a69f5fa293f42dcf0eb5166"
+      },
+      "module_names": {
+        "opact_unsigned_int_mul": "RTL_SOTA_OPACT_Unsigned_int",
+        "opact_mul_core": "RTL_SOTA_OPACT_Unsigned_int__opact_mul_core"
+      },
+      "rtl_sha256": "947f5d0e9c817c7d42a5d6a3e554c360a72f1123f5204abe0f56735aa1a0eed5",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_OPACT",
+      "format": "Signed_int",
+      "top_module": "RTL_SOTA_OPACT_Signed_int",
+      "rtl_file": "rtl/RTL_SOTA_OPACT_Signed_int/RTL_SOTA_OPACT_Signed_int.v",
+      "source_top": "opact_signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/OPACT/opact_signed_int_mul.v": "a4e38bef66f1fa2bee93e6bc6c4dc5795402524eeb91d903e51eb4d941c6f121",
+        "Multiplier/RTL_SOTA/OPACT/opact_unsigned_int_mul.v": "411dfc09f3ba8f27b54eebd52b426f51cee3600906fc07b27aadbd9f4e32b55b",
+        "Multiplier/RTL_SOTA/OPACT/opact_mul_core.v": "f44081cc67bee44b3225aa344cc1293abdb587bf4a69f5fa293f42dcf0eb5166"
+      },
+      "module_names": {
+        "opact_signed_int_mul": "RTL_SOTA_OPACT_Signed_int",
+        "opact_unsigned_int_mul": "RTL_SOTA_OPACT_Signed_int__opact_unsigned_int_mul",
+        "opact_mul_core": "RTL_SOTA_OPACT_Signed_int__opact_mul_core"
+      },
+      "rtl_sha256": "9e7e649ada833de7a8503e624b1c98a0cdabea753e119145b99acb7f65db75ae",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_OPACT",
+      "format": "Fixed_point",
+      "top_module": "RTL_SOTA_OPACT_Fixed_point",
+      "rtl_file": "rtl/RTL_SOTA_OPACT_Fixed_point/RTL_SOTA_OPACT_Fixed_point.v",
+      "source_top": "opact_fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/OPACT/opact_fixed_point_mul.v": "86fa3caac7d85458cd8fb16911c1bc0479835f27f664ba1eef3c28759fc266c4",
+        "Multiplier/RTL_SOTA/OPACT/opact_unsigned_int_mul.v": "411dfc09f3ba8f27b54eebd52b426f51cee3600906fc07b27aadbd9f4e32b55b",
+        "Multiplier/RTL_SOTA/OPACT/opact_mul_core.v": "f44081cc67bee44b3225aa344cc1293abdb587bf4a69f5fa293f42dcf0eb5166"
+      },
+      "module_names": {
+        "opact_fixed_point_mul": "RTL_SOTA_OPACT_Fixed_point",
+        "opact_unsigned_int_mul": "RTL_SOTA_OPACT_Fixed_point__opact_unsigned_int_mul",
+        "opact_mul_core": "RTL_SOTA_OPACT_Fixed_point__opact_mul_core"
+      },
+      "rtl_sha256": "d7858ad06c5733e8edc72806d1ad7504d053c8a398f8e1cd758be9db07ec8ce6",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_OPACT",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_SOTA_OPACT_FP8_E4M3",
+      "rtl_file": "rtl/RTL_SOTA_OPACT_FP8_E4M3/RTL_SOTA_OPACT_FP8_E4M3.v",
+      "source_top": "opact_fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/Test_Bench/SOTA/common/sota_fp8_e4m3_wrappers.v": "ea4425eff329301512a1eb20f4de273ea917bd1f78176f679746035d0007e7c7",
+        "Multiplier/RTL_SOTA/OPACT/opact_mul_core.v": "f44081cc67bee44b3225aa344cc1293abdb587bf4a69f5fa293f42dcf0eb5166"
+      },
+      "module_names": {
+        "opact_fp8_e4m3_mul": "RTL_SOTA_OPACT_FP8_E4M3",
+        "opact_mul_core": "RTL_SOTA_OPACT_FP8_E4M3__opact_mul_core"
+      },
+      "rtl_sha256": "42b5892f72612afce8498594f818c253f466a1c7fbc5832afcba905cbc0cd5f7",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_OPACT",
+      "format": "Floating_point",
+      "top_module": "RTL_SOTA_OPACT_Floating_point",
+      "rtl_file": "rtl/RTL_SOTA_OPACT_Floating_point/RTL_SOTA_OPACT_Floating_point.v",
+      "source_top": "opact_floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/OPACT/opact_floating_point_mul.v": "43b45190c5cceec7101a116547b7b50103ef6b99c1dd87eb35791cfbef15e8cb",
+        "Multiplier/RTL_SOTA/OPACT/opact_mul_core.v": "f44081cc67bee44b3225aa344cc1293abdb587bf4a69f5fa293f42dcf0eb5166"
+      },
+      "module_names": {
+        "opact_floating_point_mul": "RTL_SOTA_OPACT_Floating_point",
+        "opact_mul_core": "RTL_SOTA_OPACT_Floating_point__opact_mul_core"
+      },
+      "rtl_sha256": "b034f20e48965611c381359bff221cb16a2e9519165fd3a37b626c1b3415db66",
+      "default_input_width": 32,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_PCTM",
+      "format": "Unsigned_int",
+      "top_module": "RTL_SOTA_PCTM_Unsigned_int",
+      "rtl_file": "rtl/RTL_SOTA_PCTM_Unsigned_int/RTL_SOTA_PCTM_Unsigned_int.v",
+      "source_top": "pctm_unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/PCTM/pctm_unsigned_int_mul.v": "2e875e671b16b1c4a3da78392cb49a2ea3e52a26ee3a2795351f188774899a0f",
+        "Multiplier/RTL_SOTA/PCTM/pctm_core.v": "8ba2b7b93781dc5d5cd69d886bc070741ab397f6fd1441476e49623589fe0269"
+      },
+      "module_names": {
+        "pctm_unsigned_int_mul": "RTL_SOTA_PCTM_Unsigned_int",
+        "pctm_core": "RTL_SOTA_PCTM_Unsigned_int__pctm_core"
+      },
+      "rtl_sha256": "67aeeb6e7337dd58d486dfdbf88f6df3941698abe1b839bbf4698cdfefd779b9",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_PCTM",
+      "format": "Signed_int",
+      "top_module": "RTL_SOTA_PCTM_Signed_int",
+      "rtl_file": "rtl/RTL_SOTA_PCTM_Signed_int/RTL_SOTA_PCTM_Signed_int.v",
+      "source_top": "pctm_signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/PCTM/pctm_signed_int_mul.v": "d306aad861ac4f915134f25e8f904098695cb03ea0769869d73c4a3f617735be",
+        "Multiplier/RTL_SOTA/PCTM/pctm_unsigned_int_mul.v": "2e875e671b16b1c4a3da78392cb49a2ea3e52a26ee3a2795351f188774899a0f",
+        "Multiplier/RTL_SOTA/PCTM/pctm_core.v": "8ba2b7b93781dc5d5cd69d886bc070741ab397f6fd1441476e49623589fe0269"
+      },
+      "module_names": {
+        "pctm_signed_int_mul": "RTL_SOTA_PCTM_Signed_int",
+        "pctm_unsigned_int_mul": "RTL_SOTA_PCTM_Signed_int__pctm_unsigned_int_mul",
+        "pctm_core": "RTL_SOTA_PCTM_Signed_int__pctm_core"
+      },
+      "rtl_sha256": "8395fc962f8ef3f92cc1d6428cc019c8e333bd9cd4c633a7c1e659d0070a54e6",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_PCTM",
+      "format": "Fixed_point",
+      "top_module": "RTL_SOTA_PCTM_Fixed_point",
+      "rtl_file": "rtl/RTL_SOTA_PCTM_Fixed_point/RTL_SOTA_PCTM_Fixed_point.v",
+      "source_top": "pctm_fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/PCTM/pctm_fixed_point_mul.v": "8afeb5bdefda9ab0e9ba2989de1f51a3609b28cf9717ad01ae80a0251aaaa4b7",
+        "Multiplier/RTL_SOTA/PCTM/pctm_signed_int_mul.v": "d306aad861ac4f915134f25e8f904098695cb03ea0769869d73c4a3f617735be",
+        "Multiplier/RTL_SOTA/PCTM/pctm_unsigned_int_mul.v": "2e875e671b16b1c4a3da78392cb49a2ea3e52a26ee3a2795351f188774899a0f",
+        "Multiplier/RTL_SOTA/PCTM/pctm_core.v": "8ba2b7b93781dc5d5cd69d886bc070741ab397f6fd1441476e49623589fe0269"
+      },
+      "module_names": {
+        "pctm_fixed_point_mul": "RTL_SOTA_PCTM_Fixed_point",
+        "pctm_signed_int_mul": "RTL_SOTA_PCTM_Fixed_point__pctm_signed_int_mul",
+        "pctm_unsigned_int_mul": "RTL_SOTA_PCTM_Fixed_point__pctm_unsigned_int_mul",
+        "pctm_core": "RTL_SOTA_PCTM_Fixed_point__pctm_core"
+      },
+      "rtl_sha256": "578a6a9cc9e50c1bb67cf762e9cb0e22525a21eb687dd6c431cf8ed939866238",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_PCTM",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_SOTA_PCTM_FP8_E4M3",
+      "rtl_file": "rtl/RTL_SOTA_PCTM_FP8_E4M3/RTL_SOTA_PCTM_FP8_E4M3.v",
+      "source_top": "pctm_fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/Test_Bench/SOTA/common/sota_fp8_e4m3_wrappers.v": "ea4425eff329301512a1eb20f4de273ea917bd1f78176f679746035d0007e7c7",
+        "Multiplier/RTL_SOTA/PCTM/pctm_core.v": "8ba2b7b93781dc5d5cd69d886bc070741ab397f6fd1441476e49623589fe0269"
+      },
+      "module_names": {
+        "pctm_fp8_e4m3_mul": "RTL_SOTA_PCTM_FP8_E4M3",
+        "pctm_core": "RTL_SOTA_PCTM_FP8_E4M3__pctm_core"
+      },
+      "rtl_sha256": "28b1f94a048c412818c474ae743d8a4bdcf10cd50fa05bf842f1d974db69ab59",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_PCTM",
+      "format": "Floating_point",
+      "top_module": "RTL_SOTA_PCTM_Floating_point",
+      "rtl_file": "rtl/RTL_SOTA_PCTM_Floating_point/RTL_SOTA_PCTM_Floating_point.v",
+      "source_top": "pctm_floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/PCTM/pctm_floating_point_mul.v": "c1345cfd388406c00107987c4d0f48e31da508a0b07de64793ffe7002b5e8eed",
+        "Multiplier/RTL_SOTA/PCTM/pctm_core.v": "8ba2b7b93781dc5d5cd69d886bc070741ab397f6fd1441476e49623589fe0269"
+      },
+      "module_names": {
+        "pctm_floating_point_mul": "RTL_SOTA_PCTM_Floating_point",
+        "pctm_core": "RTL_SOTA_PCTM_Floating_point__pctm_core"
+      },
+      "rtl_sha256": "9c277942cf70b5a0e3a0d80ee72ecc13214aff0aa6b2585cf8c922a208eda981",
+      "default_input_width": 32,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_scaleTRIM",
+      "format": "Unsigned_int",
+      "top_module": "RTL_SOTA_scaleTRIM_Unsigned_int",
+      "rtl_file": "rtl/RTL_SOTA_scaleTRIM_Unsigned_int/RTL_SOTA_scaleTRIM_Unsigned_int.v",
+      "source_top": "scaletrim_unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_unsigned_int_mul.v": "d7c4b4a24bffaf7dfddf89ccf5134eb2093476c4f72dd2b6db82fb00fa9cbbb8",
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_core.v": "882abaedea5a2cd0cce56bd9c1608301eaa706efaedb921f66e586ab2877ae23"
+      },
+      "module_names": {
+        "scaletrim_unsigned_int_mul": "RTL_SOTA_scaleTRIM_Unsigned_int",
+        "scaletrim_core": "RTL_SOTA_scaleTRIM_Unsigned_int__scaletrim_core"
+      },
+      "rtl_sha256": "9684f4d606d7a46965a0f652fde7b0a0f68a4ff23018d8f34ef5aa9e7a55c49a",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_scaleTRIM",
+      "format": "Signed_int",
+      "top_module": "RTL_SOTA_scaleTRIM_Signed_int",
+      "rtl_file": "rtl/RTL_SOTA_scaleTRIM_Signed_int/RTL_SOTA_scaleTRIM_Signed_int.v",
+      "source_top": "scaletrim_signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_signed_int_mul.v": "31b6c6686b9385651ecaabe260467fefa52716bed3943f4b443097db7514b0a4",
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_unsigned_int_mul.v": "d7c4b4a24bffaf7dfddf89ccf5134eb2093476c4f72dd2b6db82fb00fa9cbbb8",
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_core.v": "882abaedea5a2cd0cce56bd9c1608301eaa706efaedb921f66e586ab2877ae23"
+      },
+      "module_names": {
+        "scaletrim_signed_int_mul": "RTL_SOTA_scaleTRIM_Signed_int",
+        "scaletrim_unsigned_int_mul": "RTL_SOTA_scaleTRIM_Signed_int__scaletrim_unsigned_int_mul",
+        "scaletrim_core": "RTL_SOTA_scaleTRIM_Signed_int__scaletrim_core"
+      },
+      "rtl_sha256": "6248fb6db9d66974d37873954f52d897dc94008211874da8207a2cd7c65df9b1",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_scaleTRIM",
+      "format": "Fixed_point",
+      "top_module": "RTL_SOTA_scaleTRIM_Fixed_point",
+      "rtl_file": "rtl/RTL_SOTA_scaleTRIM_Fixed_point/RTL_SOTA_scaleTRIM_Fixed_point.v",
+      "source_top": "scaletrim_fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_fixed_point_mul.v": "df4ece91e415d53f0b1b11059014c43d0b11ed1fba2eef84af05be395e470922",
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_unsigned_int_mul.v": "d7c4b4a24bffaf7dfddf89ccf5134eb2093476c4f72dd2b6db82fb00fa9cbbb8",
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_core.v": "882abaedea5a2cd0cce56bd9c1608301eaa706efaedb921f66e586ab2877ae23"
+      },
+      "module_names": {
+        "scaletrim_fixed_point_mul": "RTL_SOTA_scaleTRIM_Fixed_point",
+        "scaletrim_unsigned_int_mul": "RTL_SOTA_scaleTRIM_Fixed_point__scaletrim_unsigned_int_mul",
+        "scaletrim_core": "RTL_SOTA_scaleTRIM_Fixed_point__scaletrim_core"
+      },
+      "rtl_sha256": "9fe1011fa04c183c6df770fcac83cbc7476ef95bed059d365fb36eba531608a5",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_scaleTRIM",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_SOTA_scaleTRIM_FP8_E4M3",
+      "rtl_file": "rtl/RTL_SOTA_scaleTRIM_FP8_E4M3/RTL_SOTA_scaleTRIM_FP8_E4M3.v",
+      "source_top": "scaletrim_fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/Test_Bench/SOTA/common/sota_fp8_e4m3_wrappers.v": "ea4425eff329301512a1eb20f4de273ea917bd1f78176f679746035d0007e7c7",
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_core.v": "882abaedea5a2cd0cce56bd9c1608301eaa706efaedb921f66e586ab2877ae23"
+      },
+      "module_names": {
+        "scaletrim_fp8_e4m3_mul": "RTL_SOTA_scaleTRIM_FP8_E4M3",
+        "scaletrim_core": "RTL_SOTA_scaleTRIM_FP8_E4M3__scaletrim_core"
+      },
+      "rtl_sha256": "9a905683d767f492edd611a46124f4747e92c83d118c48579a144e1bb281fcbb",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_SOTA_scaleTRIM",
+      "format": "Floating_point",
+      "top_module": "RTL_SOTA_scaleTRIM_Floating_point",
+      "rtl_file": "rtl/RTL_SOTA_scaleTRIM_Floating_point/RTL_SOTA_scaleTRIM_Floating_point.v",
+      "source_top": "scaletrim_floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_floating_point_mul.v": "abf268e6a5651702b60d359c9a54815839e471d95be3108fcfc1bac7da0580fd",
+        "Multiplier/RTL_SOTA/scaleTRIM/scaletrim_core.v": "882abaedea5a2cd0cce56bd9c1608301eaa706efaedb921f66e586ab2877ae23"
+      },
+      "module_names": {
+        "scaletrim_floating_point_mul": "RTL_SOTA_scaleTRIM_Floating_point",
+        "scaletrim_core": "RTL_SOTA_scaleTRIM_Floating_point__scaletrim_core"
+      },
+      "rtl_sha256": "cafc327e75a0284a8922a7f759459aa2a6794475e0ed2cc97507e2407fd6af39",
+      "default_input_width": 32,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t",
+      "format": "Unsigned_int",
+      "top_module": "RTL_proposed_Approx_t_Unsigned_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Unsigned_int/RTL_proposed_Approx_t_Unsigned_int.v",
+      "source_top": "unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t/unsigned_int_mul.v": "bc874f0161d18db428060c0a84b47527b8116c9170f686f685c0a90825b36894",
+        "Multiplier/RTL_proposed_Approx_t/approx_t.v": "75cf9c63c330106eeade392cc05a04114f9c6967bfca1187a692dde7cf7a86be",
+        "Multiplier/RTL_proposed_Approx_t/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "unsigned_int_mul": "RTL_proposed_Approx_t_Unsigned_int",
+        "approx_t": "RTL_proposed_Approx_t_Unsigned_int__approx_t",
+        "leading_one_detector": "RTL_proposed_Approx_t_Unsigned_int__leading_one_detector"
+      },
+      "rtl_sha256": "c64db835dc448e3f981281bcac3a184b10a3b39556be6d6faef4ed6a7ee00bef",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t",
+      "format": "Signed_int",
+      "top_module": "RTL_proposed_Approx_t_Signed_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Signed_int/RTL_proposed_Approx_t_Signed_int.v",
+      "source_top": "signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t/signed_int_mul.v": "1db64b04845bcaa876763e0a4e87e0c84d87e0bf260059a53571f1fa041bae0f",
+        "Multiplier/RTL_proposed_Approx_t/unsigned_int_mul.v": "bc874f0161d18db428060c0a84b47527b8116c9170f686f685c0a90825b36894",
+        "Multiplier/RTL_proposed_Approx_t/approx_t.v": "75cf9c63c330106eeade392cc05a04114f9c6967bfca1187a692dde7cf7a86be",
+        "Multiplier/RTL_proposed_Approx_t/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "signed_int_mul": "RTL_proposed_Approx_t_Signed_int",
+        "unsigned_int_mul": "RTL_proposed_Approx_t_Signed_int__unsigned_int_mul",
+        "approx_t": "RTL_proposed_Approx_t_Signed_int__approx_t",
+        "leading_one_detector": "RTL_proposed_Approx_t_Signed_int__leading_one_detector"
+      },
+      "rtl_sha256": "8ccda368880fa8d2f173caedecee5c54590a6768e756cd00f618e5a5cf8f2c19",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t",
+      "format": "Fixed_point",
+      "top_module": "RTL_proposed_Approx_t_Fixed_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Fixed_point/RTL_proposed_Approx_t_Fixed_point.v",
+      "source_top": "fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t/fixed_point_mul.v": "34b3b06f0523777fa2c00e4dbf78bc84e416bc5a99ee21d2a6e85241aea11837",
+        "Multiplier/RTL_proposed_Approx_t/unsigned_int_mul.v": "bc874f0161d18db428060c0a84b47527b8116c9170f686f685c0a90825b36894",
+        "Multiplier/RTL_proposed_Approx_t/approx_t.v": "75cf9c63c330106eeade392cc05a04114f9c6967bfca1187a692dde7cf7a86be",
+        "Multiplier/RTL_proposed_Approx_t/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "fixed_point_mul": "RTL_proposed_Approx_t_Fixed_point",
+        "unsigned_int_mul": "RTL_proposed_Approx_t_Fixed_point__unsigned_int_mul",
+        "approx_t": "RTL_proposed_Approx_t_Fixed_point__approx_t",
+        "leading_one_detector": "RTL_proposed_Approx_t_Fixed_point__leading_one_detector"
+      },
+      "rtl_sha256": "540d6e5b21065e9abcb6bd5774ab0616adc00467f04b558f5d35af5fa2812a8b",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_proposed_Approx_t_FP8_E4M3",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_FP8_E4M3/RTL_proposed_Approx_t_FP8_E4M3.v",
+      "source_top": "fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t/fp8_e4m3_mul.v": "6ef8ecf8d6b24b5e1a7cabb55753b36f0467f1ea437efa40052ea79a99dc35e0",
+        "Multiplier/RTL_proposed_Approx_t/approx_t.v": "75cf9c63c330106eeade392cc05a04114f9c6967bfca1187a692dde7cf7a86be"
+      },
+      "module_names": {
+        "fp8_e4m3_mul": "RTL_proposed_Approx_t_FP8_E4M3",
+        "approx_t": "RTL_proposed_Approx_t_FP8_E4M3__approx_t"
+      },
+      "rtl_sha256": "a8a87a20ccf810e46324064aada66043cffa294656dd71a4ba7d34802c8e5e52",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t",
+      "format": "Floating_point",
+      "top_module": "RTL_proposed_Approx_t_Floating_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Floating_point/RTL_proposed_Approx_t_Floating_point.v",
+      "source_top": "floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t/floating_point_mul.v": "42750c8b47979ab417da8af025dd3d4257bb693e17c5f376a020290f33c446be",
+        "Multiplier/RTL_proposed_Approx_t/approx_t.v": "75cf9c63c330106eeade392cc05a04114f9c6967bfca1187a692dde7cf7a86be"
+      },
+      "module_names": {
+        "floating_point_mul": "RTL_proposed_Approx_t_Floating_point",
+        "approx_t": "RTL_proposed_Approx_t_Floating_point__approx_t"
+      },
+      "rtl_sha256": "b359d92c14762337c8595b35bbb221f6eee3a2bc5f6d03eb6aa70269abe4875d",
+      "default_input_width": 32,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_regions",
+      "format": "Unsigned_int",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int.v",
+      "source_top": "unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/unsigned_int_mul.v": "6dbd84d1e6de0fa75f3beee797b4af3f80bedaecc207f0caa391468bb0625ce2",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/approx_t_guarded.v": "193043accb075d3324368b823030db585c68522c7a520bfefc991c1430994b4c",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "unsigned_int_mul": "RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int__approx_t_guarded",
+        "approx_t_previous_precision_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int__approx_t_previous_precision_guarded",
+        "approx_t_region_adaptive_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int__approx_t_region_adaptive_guarded",
+        "approx_t_integer_product": "RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int__approx_t_integer_product",
+        "leading_one_detector": "RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int__leading_one_detector"
+      },
+      "rtl_sha256": "3df6c2d953c69875beb666c8aac839c19b2c65cc66f7fced9907fb86e4804cba",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_regions",
+      "format": "Signed_int",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int.v",
+      "source_top": "signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/signed_int_mul.v": "a0036f4e7b13991a5032a88cd1c5e0274ea95569461450f03b6d08711664bcc1",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/unsigned_int_mul.v": "6dbd84d1e6de0fa75f3beee797b4af3f80bedaecc207f0caa391468bb0625ce2",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/approx_t_guarded.v": "193043accb075d3324368b823030db585c68522c7a520bfefc991c1430994b4c",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "signed_int_mul": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int",
+        "unsigned_int_mul": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int__unsigned_int_mul",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int__approx_t_guarded",
+        "approx_t_previous_precision_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int__approx_t_previous_precision_guarded",
+        "approx_t_region_adaptive_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int__approx_t_region_adaptive_guarded",
+        "approx_t_integer_product": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int__approx_t_integer_product",
+        "leading_one_detector": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int__leading_one_detector"
+      },
+      "rtl_sha256": "ee5dcb1982912d0f47a637ecfcd7b5683006fddaa2fa68584810556372025031",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_regions",
+      "format": "Fixed_point",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point.v",
+      "source_top": "fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/fixed_point_mul.v": "bac3881a0e7c1cc93b1a537fa058ea96adbfdbc2966a23e0728c90eefb12265b",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/unsigned_int_mul.v": "6dbd84d1e6de0fa75f3beee797b4af3f80bedaecc207f0caa391468bb0625ce2",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/approx_t_guarded.v": "193043accb075d3324368b823030db585c68522c7a520bfefc991c1430994b4c",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "fixed_point_mul": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point",
+        "unsigned_int_mul": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point__unsigned_int_mul",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point__approx_t_guarded",
+        "approx_t_previous_precision_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point__approx_t_previous_precision_guarded",
+        "approx_t_region_adaptive_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point__approx_t_region_adaptive_guarded",
+        "approx_t_integer_product": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point__approx_t_integer_product",
+        "leading_one_detector": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point__leading_one_detector"
+      },
+      "rtl_sha256": "733f15e259395bed5f85b56b907875ab13f8b70eab1a62f33d64d977b3696408",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_regions",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v",
+      "source_top": "fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/fp8_e4m3_mul.v": "49ac7029a3ceb65359d1b8a81cccafca57959d7f3bc488a73a3b5285c8fa5c4d",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/four_region_float_mul.v": "d3c894697f2da0e7c1d864b96d0e2a626e187d20cce2d0735b211fe74722da94",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/approx_t.v": "1f98f69915d4726abe0ec77ccea971967a6e02a302f7065066e84a007fad53be",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/approx_t_guarded.v": "193043accb075d3324368b823030db585c68522c7a520bfefc991c1430994b4c",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/four_region_normalize.v": "ff0c11dc7157303873953388b6b418d0b9d063cbd0a620abdb2b0581fe75684a"
+      },
+      "module_names": {
+        "fp8_e4m3_mul": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3",
+        "four_region_float_mul": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3__four_region_float_mul",
+        "approx_t": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3__approx_t",
+        "approx_t_previous_precision": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3__approx_t_previous_precision",
+        "approx_t_region_adaptive": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3__approx_t_region_adaptive",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3__approx_t_guarded",
+        "approx_t_previous_precision_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3__approx_t_previous_precision_guarded",
+        "approx_t_region_adaptive_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3__approx_t_region_adaptive_guarded",
+        "four_region_normalize": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3__four_region_normalize"
+      },
+      "rtl_sha256": "5b4d3cd100136772064665fc7113c1ceb0e55f579efd3846cfb242a562527c80",
+      "default_input_width": 8,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_regions",
+      "format": "Floating_point",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v",
+      "source_top": "floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/floating_point_mul.v": "f2f2066ae6b66d3355f2cfb4030320758f16acd6d95131b8be950ba6d0c48166",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/four_region_float_mul.v": "d3c894697f2da0e7c1d864b96d0e2a626e187d20cce2d0735b211fe74722da94",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/approx_t.v": "1f98f69915d4726abe0ec77ccea971967a6e02a302f7065066e84a007fad53be",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/approx_t_guarded.v": "193043accb075d3324368b823030db585c68522c7a520bfefc991c1430994b4c",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_regions/four_region_normalize.v": "ff0c11dc7157303873953388b6b418d0b9d063cbd0a620abdb2b0581fe75684a"
+      },
+      "module_names": {
+        "floating_point_mul": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point",
+        "four_region_float_mul": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point__four_region_float_mul",
+        "approx_t": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point__approx_t",
+        "approx_t_previous_precision": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point__approx_t_previous_precision",
+        "approx_t_region_adaptive": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point__approx_t_region_adaptive",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point__approx_t_guarded",
+        "approx_t_previous_precision_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point__approx_t_previous_precision_guarded",
+        "approx_t_region_adaptive_guarded": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point__approx_t_region_adaptive_guarded",
+        "four_region_normalize": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point__four_region_normalize"
+      },
+      "rtl_sha256": "f8a5e84e5240c58e2043587e88c860212d34b81ba67e69e1650b17c4398bbad0",
+      "default_input_width": 32,
+      "interface": "one operand pair"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_computation",
+      "format": "Unsigned_int",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int.v",
+      "source_top": "unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/unsigned_int_mul.v": "0eb2b78355ccdc2f6d813e6013b455b2199fa5796bb15ad06b9a2fbf06e1529c",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/approx_t_guarded.v": "09748bd013ef273f64eecc63f4b9931be6731a627484d29614af9e82953d2e0b",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "unsigned_int_mul": "RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int",
+        "unsigned_int_mul_lane": "RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int__unsigned_int_mul_lane",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int__approx_t_guarded",
+        "approx_t_integer_product": "RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int__approx_t_integer_product",
+        "leading_one_detector": "RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int__leading_one_detector"
+      },
+      "rtl_sha256": "d204c9a78060bd9f719ae79de2dd462793ef5abf878a26efa506528ea01ad502",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_computation",
+      "format": "Signed_int",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_Signed_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int.v",
+      "source_top": "signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/signed_int_mul.v": "91da6c80231e761b62234e0f1ed76586909319961ccdbc5399179b7a80abac6f",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/unsigned_int_mul.v": "0eb2b78355ccdc2f6d813e6013b455b2199fa5796bb15ad06b9a2fbf06e1529c",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/approx_t_guarded.v": "09748bd013ef273f64eecc63f4b9931be6731a627484d29614af9e82953d2e0b",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "signed_int_mul": "RTL_proposed_Approx_t_Parallel_four_computation_Signed_int",
+        "signed_int_mul_lane": "RTL_proposed_Approx_t_Parallel_four_computation_Signed_int__signed_int_mul_lane",
+        "unsigned_int_mul_lane": "RTL_proposed_Approx_t_Parallel_four_computation_Signed_int__unsigned_int_mul_lane",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_computation_Signed_int__approx_t_guarded",
+        "approx_t_integer_product": "RTL_proposed_Approx_t_Parallel_four_computation_Signed_int__approx_t_integer_product",
+        "leading_one_detector": "RTL_proposed_Approx_t_Parallel_four_computation_Signed_int__leading_one_detector"
+      },
+      "rtl_sha256": "48496283000ac597a8a09d7b386061a73848d561bb95e3d78155c8b0c3bd6b85",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_computation",
+      "format": "Fixed_point",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point.v",
+      "source_top": "fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/fixed_point_mul.v": "32cd721795596c207a3b0fc227f73841b1c4e30cfebc22158fbcb659fe6f70f8",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/unsigned_int_mul.v": "0eb2b78355ccdc2f6d813e6013b455b2199fa5796bb15ad06b9a2fbf06e1529c",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/approx_t_guarded.v": "09748bd013ef273f64eecc63f4b9931be6731a627484d29614af9e82953d2e0b",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652"
+      },
+      "module_names": {
+        "fixed_point_mul": "RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point",
+        "fixed_point_mul_lane": "RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point__fixed_point_mul_lane",
+        "unsigned_int_mul_lane": "RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point__unsigned_int_mul_lane",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point__approx_t_guarded",
+        "approx_t_integer_product": "RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point__approx_t_integer_product",
+        "leading_one_detector": "RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point__leading_one_detector"
+      },
+      "rtl_sha256": "94bc2547bb3263273e9218dde33263599f0ba520abd94f05846bdb3b68c18b8d",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_computation",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3.v",
+      "source_top": "fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/fp8_e4m3_mul.v": "3ab8350b5d220e570576f9febef9230240974182efabaa8898fe9c9e51c84e6d",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/four_region_float_mul.v": "ed62a4510c0dffd8ae2b2622cdd366602995fcc34f261fe6131a717293985879",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/approx_t_guarded.v": "09748bd013ef273f64eecc63f4b9931be6731a627484d29614af9e82953d2e0b",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/approx_t.v": "6c3a815dc447a11c1150d10860968157e74506361c29205423229f4102298f30",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/four_region_normalize.v": "ff0c11dc7157303873953388b6b418d0b9d063cbd0a620abdb2b0581fe75684a"
+      },
+      "module_names": {
+        "fp8_e4m3_mul": "RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3",
+        "fp8_e4m3_mul_lane": "RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3__fp8_e4m3_mul_lane",
+        "four_region_float_mul": "RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3__four_region_float_mul",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3__approx_t_guarded",
+        "approx_t_lane": "RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3__approx_t_lane",
+        "four_region_normalize": "RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3__four_region_normalize"
+      },
+      "rtl_sha256": "e4fd538abeca76fc5a448d2fcfe8362813b4931af42445cb299ee2ba9098ce20",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_Parallel_four_computation",
+      "format": "Floating_point",
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_Floating_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_Parallel_four_computation_Floating_point/RTL_proposed_Approx_t_Parallel_four_computation_Floating_point.v",
+      "source_top": "floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/floating_point_mul.v": "066337a37c91eebf5ce24bc9a86ceae96e0ac74314ef89c8aa98da6f64bccaef",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/four_region_float_mul.v": "ed62a4510c0dffd8ae2b2622cdd366602995fcc34f261fe6131a717293985879",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/approx_t_guarded.v": "09748bd013ef273f64eecc63f4b9931be6731a627484d29614af9e82953d2e0b",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/approx_t.v": "6c3a815dc447a11c1150d10860968157e74506361c29205423229f4102298f30",
+        "Multiplier/RTL_proposed_Approx_t_Parallel_four_computation/four_region_normalize.v": "ff0c11dc7157303873953388b6b418d0b9d063cbd0a620abdb2b0581fe75684a"
+      },
+      "module_names": {
+        "floating_point_mul": "RTL_proposed_Approx_t_Parallel_four_computation_Floating_point",
+        "floating_point_mul_lane": "RTL_proposed_Approx_t_Parallel_four_computation_Floating_point__floating_point_mul_lane",
+        "four_region_float_mul": "RTL_proposed_Approx_t_Parallel_four_computation_Floating_point__four_region_float_mul",
+        "approx_t_guarded": "RTL_proposed_Approx_t_Parallel_four_computation_Floating_point__approx_t_guarded",
+        "approx_t_lane": "RTL_proposed_Approx_t_Parallel_four_computation_Floating_point__approx_t_lane",
+        "four_region_normalize": "RTL_proposed_Approx_t_Parallel_four_computation_Floating_point__four_region_normalize"
+      },
+      "rtl_sha256": "a228c6d21fc97c6a7a72f3f6bfd1079c660e56e2ac90ae5d401118f151a00520",
+      "default_input_width": 32,
+      "interface": "four independent operand pairs"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_prallel_four_computation_pipeline",
+      "format": "Unsigned_int",
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int.v",
+      "source_top": "unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/unsigned_int_mul.v": "9775b748df1f686cf4906bf40a8433d30fc6b32edf744dae186ed27b542f313c",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_lane.v": "18387f6b4b931c87b1a17ffedc93c88d08fa5a25114f0c4820521a66e02bed72",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_kernel.v": "0a76634c54c9776d41324626d4324ecef4e198ef652dc3f079cf8d9f60dc6185"
+      },
+      "module_names": {
+        "unsigned_int_mul": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int",
+        "pipeline_lane": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int__pipeline_kernel"
+      },
+      "rtl_sha256": "d3a0740de960679f14f0aa8ff714a30785320a08b2c5f3eba84bf76b460a15d4",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs; clock/reset and per-lane valid"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_prallel_four_computation_pipeline",
+      "format": "Signed_int",
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int.v",
+      "source_top": "signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/signed_int_mul.v": "3a30e0da0cecfeff7fb212535ea70b67a42b4105701f2473276b788111ece7e7",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_lane.v": "18387f6b4b931c87b1a17ffedc93c88d08fa5a25114f0c4820521a66e02bed72",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_kernel.v": "0a76634c54c9776d41324626d4324ecef4e198ef652dc3f079cf8d9f60dc6185"
+      },
+      "module_names": {
+        "signed_int_mul": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int",
+        "pipeline_lane": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int__pipeline_kernel"
+      },
+      "rtl_sha256": "3111615567387458ebcaaf48e2cf16ba7e25ca2cbfeb8f1fa4dc053aba79a58e",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs; clock/reset and per-lane valid"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_prallel_four_computation_pipeline",
+      "format": "Fixed_point",
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point.v",
+      "source_top": "fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/fixed_point_mul.v": "638af47af7b0cdcddcabe8180fe3dca3fc0e04fa1d92f3b6a4b210599f46b0b3",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_lane.v": "18387f6b4b931c87b1a17ffedc93c88d08fa5a25114f0c4820521a66e02bed72",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_kernel.v": "0a76634c54c9776d41324626d4324ecef4e198ef652dc3f079cf8d9f60dc6185"
+      },
+      "module_names": {
+        "fixed_point_mul": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point",
+        "pipeline_lane": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point__pipeline_kernel"
+      },
+      "rtl_sha256": "705f87954f06036e01356bcbec348a8ec08582cebdb836a516b6a032b9186402",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs; clock/reset and per-lane valid"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_prallel_four_computation_pipeline",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3/RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3.v",
+      "source_top": "fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/fp8_e4m3_mul.v": "6ec0ca5b04a81b297ddfb87b96807a533428f7150d0b9ea2f4e0ad6293a8e477",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_lane.v": "18387f6b4b931c87b1a17ffedc93c88d08fa5a25114f0c4820521a66e02bed72",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_kernel.v": "0a76634c54c9776d41324626d4324ecef4e198ef652dc3f079cf8d9f60dc6185"
+      },
+      "module_names": {
+        "fp8_e4m3_mul": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3",
+        "pipeline_lane": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3__pipeline_kernel"
+      },
+      "rtl_sha256": "34e882196eee89f0885acdf4a77ef2a9c7f8c412293ceb8d5d89ad717d87cfc6",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs; clock/reset and per-lane valid"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_prallel_four_computation_pipeline",
+      "format": "Floating_point",
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point.v",
+      "source_top": "floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/floating_point_mul.v": "d1cb6dc49cacdaebd28fa434a8c1f6e1359798e5d137c44b6bfa8fb0134686fc",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_lane.v": "18387f6b4b931c87b1a17ffedc93c88d08fa5a25114f0c4820521a66e02bed72",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_kernel.v": "0a76634c54c9776d41324626d4324ecef4e198ef652dc3f079cf8d9f60dc6185"
+      },
+      "module_names": {
+        "floating_point_mul": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point",
+        "pipeline_lane": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point__pipeline_kernel"
+      },
+      "rtl_sha256": "bdb83bf24d1e82822366385714ef0693dcb653eb5fea761315fdef067b7e2917",
+      "default_input_width": 32,
+      "interface": "four independent operand pairs; clock/reset and per-lane valid"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes",
+      "format": "Unsigned_int",
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int.v",
+      "source_top": "unsigned_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/unsigned_int_mul.v": "0979cc4eeb1066f0828f595eebd156d35bd33d2773dc2a0a4fe5403d96736368",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_lane.v": "bbcd0034f6c685972fe98f3302e9951cf3789c1b1270147ef225f78e4c16d23d",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_kernel.v": "76dfe439c1ee94be95e9559b8debdc5540a563e4630a7b9ebdcdf5defb4c8fe1",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/power_mode_control.v": "195102fcde226131bb3533e8906efcf02e55703c11d90ba8a8a9a971bc9c7407"
+      },
+      "module_names": {
+        "unsigned_int_mul": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int",
+        "pipeline_lane": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int__pipeline_kernel",
+        "power_mode_control": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int__power_mode_control"
+      },
+      "rtl_sha256": "eae8305b09046047ce1dc499c538150bb19d29ebd0eefb680638914c72058c59",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs; clock/reset, per-lane valid/ready and runtime mode"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes",
+      "format": "Signed_int",
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int.v",
+      "source_top": "signed_int_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/signed_int_mul.v": "38292725aed0f0463e5a03d68812cc5c0d0685c4bbfa9553c6e85b143b56fda3",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_lane.v": "bbcd0034f6c685972fe98f3302e9951cf3789c1b1270147ef225f78e4c16d23d",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_kernel.v": "76dfe439c1ee94be95e9559b8debdc5540a563e4630a7b9ebdcdf5defb4c8fe1",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/power_mode_control.v": "195102fcde226131bb3533e8906efcf02e55703c11d90ba8a8a9a971bc9c7407"
+      },
+      "module_names": {
+        "signed_int_mul": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int",
+        "pipeline_lane": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int__pipeline_kernel",
+        "power_mode_control": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int__power_mode_control"
+      },
+      "rtl_sha256": "dc52203ccb2d8d28b715141f3db7255dd501f7d6701db59cd7d71e2cb1abc9a1",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs; clock/reset, per-lane valid/ready and runtime mode"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes",
+      "format": "Fixed_point",
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point.v",
+      "source_top": "fixed_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/fixed_point_mul.v": "5a840712bc40bd6b682e1a93e036eae534c39a6d26d659b0f3e32330b8ee6304",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_lane.v": "bbcd0034f6c685972fe98f3302e9951cf3789c1b1270147ef225f78e4c16d23d",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_kernel.v": "76dfe439c1ee94be95e9559b8debdc5540a563e4630a7b9ebdcdf5defb4c8fe1",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/power_mode_control.v": "195102fcde226131bb3533e8906efcf02e55703c11d90ba8a8a9a971bc9c7407"
+      },
+      "module_names": {
+        "fixed_point_mul": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point",
+        "pipeline_lane": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point__pipeline_kernel",
+        "power_mode_control": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point__power_mode_control"
+      },
+      "rtl_sha256": "edfee19de8d7089484428fda8b2ab812bc4c7418e2c6c42121ab3557226096c1",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs; clock/reset, per-lane valid/ready and runtime mode"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes",
+      "format": "FP8_E4M3",
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3.v",
+      "source_top": "fp8_e4m3_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/fp8_e4m3_mul.v": "aebfc827b34a3ded1a01ad4f3de404d4eac5ee652070f589a0a9ec649b392c4b",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_lane.v": "bbcd0034f6c685972fe98f3302e9951cf3789c1b1270147ef225f78e4c16d23d",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_kernel.v": "76dfe439c1ee94be95e9559b8debdc5540a563e4630a7b9ebdcdf5defb4c8fe1",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/power_mode_control.v": "195102fcde226131bb3533e8906efcf02e55703c11d90ba8a8a9a971bc9c7407"
+      },
+      "module_names": {
+        "fp8_e4m3_mul": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3",
+        "pipeline_lane": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3__pipeline_kernel",
+        "power_mode_control": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3__power_mode_control"
+      },
+      "rtl_sha256": "089ff9e7c858b056ba90184c344d98cc0f1bb1768555f1dff426584e6e8701c1",
+      "default_input_width": 8,
+      "interface": "four independent operand pairs; clock/reset, per-lane valid/ready and runtime mode"
+    },
+    {
+      "family": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes",
+      "format": "Floating_point",
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point",
+      "rtl_file": "rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point.v",
+      "source_top": "floating_point_mul",
+      "source_files": {
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/floating_point_mul.v": "13c25d0c65834f123cb4ebcc896131ac666c6dd6d9587797061dd9eee22cfb0b",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_lane.v": "bbcd0034f6c685972fe98f3302e9951cf3789c1b1270147ef225f78e4c16d23d",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_float_codec.v": "1ffcd71f746e03ca9a29c573d58c25de9b6dae90547b44bfbc2f6f6e5f73065f",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/pipeline_kernel.v": "76dfe439c1ee94be95e9559b8debdc5540a563e4630a7b9ebdcdf5defb4c8fe1",
+        "Multiplier/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes/power_mode_control.v": "195102fcde226131bb3533e8906efcf02e55703c11d90ba8a8a9a971bc9c7407"
+      },
+      "module_names": {
+        "floating_point_mul": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point",
+        "pipeline_lane": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point__pipeline_lane",
+        "pipeline_float_codec": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point__pipeline_float_codec",
+        "four_region_normalize": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point__four_region_normalize",
+        "pipeline_kernel": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point__pipeline_kernel",
+        "power_mode_control": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point__power_mode_control"
+      },
+      "rtl_sha256": "67b61727d43d4edba003396f85a58559ad02eecd8770953f9ce68405cc9b8d71",
+      "default_input_width": 32,
+      "interface": "four independent operand pairs; clock/reset, per-lane valid/ready and runtime mode"
+    }
+  ],
+  "validation": [
+    {
+      "top_module": "RTL_base_Unsigned_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_base_Signed_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_base_Fixed_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_base_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_base_Floating_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_AMPPS_Unsigned_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_AMPPS_Signed_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_AMPPS_Fixed_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_AMPPS_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_AMPPS_Floating_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_OPACT_Unsigned_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_OPACT_Signed_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_OPACT_Fixed_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_OPACT_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_OPACT_Floating_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_PCTM_Unsigned_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_PCTM_Signed_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_PCTM_Fixed_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_PCTM_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_PCTM_Floating_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_scaleTRIM_Unsigned_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_scaleTRIM_Signed_int",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_scaleTRIM_Fixed_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_scaleTRIM_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_SOTA_scaleTRIM_Floating_point",
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Unsigned_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Unsigned_int/RTL_proposed_Approx_t_Unsigned_int.v:87: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Signed_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Signed_int/RTL_proposed_Approx_t_Signed_int.v:114: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Fixed_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Fixed_point/RTL_proposed_Approx_t_Fixed_point.v:118: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_FP8_E4M3/RTL_proposed_Approx_t_FP8_E4M3.v:163: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Floating_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Floating_point/RTL_proposed_Approx_t_Floating_point.v:108: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int.v:89: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int.v:176: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int.v:219: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_Signed_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int.v:102: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int.v:189: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int.v:232: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point.v:112: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point.v:199: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point.v:242: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v:188: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v:274: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v:363: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v:450: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_regions_Floating_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v:188: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v:274: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v:363: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v:450: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int.v:73: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int.v:92: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_Signed_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int.v:86: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int.v:105: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point.v:96: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point.v:115: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3.v:174: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_Parallel_four_computation_Floating_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Floating_point/RTL_proposed_Approx_t_Parallel_four_computation_Floating_point.v:174: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3/RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    },
+    {
+      "top_module": "all_50_bundles_together",
+      "status": "passed",
+      "diagnostics": "../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Unsigned_int/RTL_proposed_Approx_t_Unsigned_int.v:87: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Signed_int/RTL_proposed_Approx_t_Signed_int.v:114: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Fixed_point/RTL_proposed_Approx_t_Fixed_point.v:118: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_FP8_E4M3/RTL_proposed_Approx_t_FP8_E4M3.v:163: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Floating_point/RTL_proposed_Approx_t_Floating_point.v:108: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int.v:89: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int.v:176: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_regions_Unsigned_int.v:219: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int.v:102: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int.v:189: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int/RTL_proposed_Approx_t_Parallel_four_regions_Signed_int.v:232: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point.v:112: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point.v:199: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point/RTL_proposed_Approx_t_Parallel_four_regions_Fixed_point.v:242: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v:188: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v:274: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v:363: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_regions_FP8_E4M3.v:450: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v:188: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v:274: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v:363: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point/RTL_proposed_Approx_t_Parallel_four_regions_Floating_point.v:450: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int.v:73: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int/RTL_proposed_Approx_t_Parallel_four_computation_Unsigned_int.v:92: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int.v:86: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int/RTL_proposed_Approx_t_Parallel_four_computation_Signed_int.v:105: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point.v:96: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point/RTL_proposed_Approx_t_Parallel_four_computation_Fixed_point.v:115: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3/RTL_proposed_Approx_t_Parallel_four_computation_FP8_E4M3.v:174: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_Parallel_four_computation_Floating_point/RTL_proposed_Approx_t_Parallel_four_computation_Floating_point.v:174: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Unsigned_int.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Signed_int.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Fixed_point.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3/RTL_proposed_Approx_t_prallel_four_computation_pipeline_FP8_E4M3.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point/RTL_proposed_Approx_t_prallel_four_computation_pipeline_Floating_point.v:237: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Unsigned_int.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Signed_int.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Fixed_point.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_FP8_E4M3.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n../genus_cadence/multiplier/rtl/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point/RTL_proposed_Approx_t_parallel_four_computation_pipeline_power_modes_Floating_point.v:248: warning: Attributes are not supported on net declaration assignments and will be discarded.\n"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+design,format,tested_pairs,model_mismatches,rounded_exact_mismatches,rounded_exact_mismatch_pct,special_pairs,special_mismatches,normal_fp32_pairs,normal_fp32_mape_pct,passed,first_errors
+four-computation,Unsigned_int,262144,0,0,0.0,0,0,0,,True,[]
+four-computation,Signed_int,262144,0,0,0.0,0,0,0,,True,[]
+four-computation,Fixed_point,262144,0,0,0.0,0,0,0,,True,[]
+four-computation,FP8_E4M3,262144,0,0,0.0,8128,0,0,,True,[]
+four-computation,Floating_point,262144,0,171632,65.472412109375,15860,0,197084,0.025945415406175773,True,[]

@@ -1,0 +1,6 @@
+format,tested_pairs,model_mismatches,rounded_exact_mismatches,rounded_exact_mismatch_pct,special_pairs,special_mismatches,normal_fp32_pairs,normal_fp32_mape_pct,passed,first_errors
+Unsigned_int,65536,0,0,0.0,0,0,0,,True,[]
+Signed_int,65536,0,0,0.0,0,0,0,,True,[]
+Fixed_point,65536,0,0,0.0,0,0,0,,True,[]
+FP8_E4M3,65536,0,0,0.0,2032,0,0,,True,[]
+Floating_point,65536,0,39272,59.92431640625,3965,0,49271,0.009680199595854134,True,[]

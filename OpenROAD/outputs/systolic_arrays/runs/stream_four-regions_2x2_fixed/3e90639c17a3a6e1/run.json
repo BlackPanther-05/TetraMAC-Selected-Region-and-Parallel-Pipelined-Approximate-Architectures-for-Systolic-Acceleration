@@ -1,0 +1,19 @@
+{
+  "job": "stream_four-regions_2x2_fixed",
+  "kind": "stream",
+  "platform": "asap7",
+  "corner": "TC",
+  "vt": "RVT",
+  "clock_period_ns": 1.0,
+  "clock_type": "real",
+  "orfs_revision": "unversioned",
+  "ram_implementation": "not applicable",
+  "signoff": "research flow; GDS creation is not foundry signoff",
+  "power_basis": "RTL activity plus propagated/estimated internal activity",
+  "signature": "3e90639c17a3a6e16b3a31315d38e71f6ec5d22ef3f80031888ed6489dfc5a45",
+  "run_dir": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_four-regions_2x2_fixed/3e90639c17a3a6e1",
+  "status": "FAILED",
+  "config": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_four-regions_2x2_fixed/3e90639c17a3a6e1/inputs/config.mk",
+  "error": "Exit 1; see /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_four-regions_2x2_fixed/3e90639c17a3a6e1/netlist_validation.log",
+  "wall_seconds": 0.594
+}

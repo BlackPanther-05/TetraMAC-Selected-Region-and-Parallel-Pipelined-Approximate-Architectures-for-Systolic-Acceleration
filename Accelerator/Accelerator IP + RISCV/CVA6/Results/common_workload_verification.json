@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "configurations": 36,
+  "final_matrices_checked": 576,
+  "hardware_jobs_observed": 7008,
+  "same_cpu_workload_across_all_arrays": true,
+  "all_final_outputs_checked": true,
+  "all_native_launches_completions_busy_cycles_checked": true,
+  "wall_seconds": 123.58843392699782,
+  "source_sha256": {
+    "common_workload.py": "bb98af1ad7cd9ebbbd7531466c3fd7dc3a244926a6e3d1076d973c872d83ff94",
+    "common_workload.c": "6b09136a62b7fea2f7025968f078d19ddc70950d9c2fa730dc291b51c4b66b04"
+  },
+  "csv_sha256": "aac95ed057570c52e135882ed116bffee670f87a4647fcf2f724a7ff5e7cc1a7"
+}

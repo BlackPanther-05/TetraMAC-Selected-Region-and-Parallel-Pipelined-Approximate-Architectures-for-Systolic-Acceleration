@@ -1,0 +1,6 @@
+module,lut6_before,lut6_after,change_pct,within_old_budget,lut6_parallel_total,lut6_parallel_per_lane,parallel_lanes
+unsigned_int_mul,242,166,-31.404958677685947,True,811,202.75,4
+signed_int_mul,249,173,-30.522088353413658,True,877,219.25,4
+fixed_point_mul,229,197,-13.973799126637553,True,862,215.5,4
+fp8_e4m3_mul,28,129,360.71428571428567,False,591,147.75,4
+floating_point_mul,427,946,121.54566744730677,False,3767,941.75,4

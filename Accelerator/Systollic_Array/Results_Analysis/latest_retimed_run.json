@@ -1,0 +1,33 @@
+[
+  {
+    "job": "proposed_2x2_fp32_array",
+    "design": "proposed",
+    "tile_rows": 2,
+    "tile_cols": 2,
+    "scalar_rows": 2,
+    "scalar_cols": 2,
+    "processing_elements": 4,
+    "format": "fp32",
+    "status": "passed",
+    "matrices": 400,
+    "mac_updates": 3200,
+    "unique_operand_pairs": 633,
+    "exhaustive_pairs_per_region": "[0]",
+    "coverage": "smoke",
+    "reference": "isolated matching RTL multiplier + independent exact-integer RNE accumulation model",
+    "clock_period_ns": 1,
+    "frame_cycles_after_start": 19,
+    "vcd_cases": 8,
+    "vcd_scope": "boundary of systolic_matmul",
+    "vcd_file": "Accelerator/Systollic_Array/build_retimed/proposed_2x2_fp32_array/activity.vcd",
+    "seconds": 9.619,
+    "seed": 20261110,
+    "stream_status": "passed",
+    "stream_frame_interval_cycles": 2,
+    "stream_accumulator_contexts": 5,
+    "stream_peak_mac_per_cycle": 4,
+    "stream_peak_gmac_s_at_1ghz": 4,
+    "stream_measured_mac_per_cycle": 3.9408866995073892,
+    "arithmetic_policy": "operand-selected FP32 TEP in parallel arrays; small-format exact products unchanged"
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "scope": "Explanation of equal timings and projection ratios; no actual model inference",
+  "all_original_cycles_instructions_and_firmware_preserved": true,
+  "examples": [
+    {
+      "design": "four-computation-pipeline",
+      "format": "fp8",
+      "native_busy_cycles_per_matrix": 33,
+      "timed_path_cycles": 13622,
+      "status_reads": 31,
+      "busy_status_reads": 23,
+      "native_busy_fraction_of_timed_path": 0.019380414036118045
+    },
+    {
+      "design": "four-computation-pipeline",
+      "format": "int8",
+      "native_busy_cycles_per_matrix": 30,
+      "timed_path_cycles": 13524,
+      "status_reads": 24,
+      "busy_status_reads": 16,
+      "native_busy_fraction_of_timed_path": 0.01774622892635315
+    },
+    {
+      "design": "four-regions",
+      "format": "fp8",
+      "native_busy_cycles_per_matrix": 29,
+      "timed_path_cycles": 13524,
+      "status_reads": 24,
+      "busy_status_reads": 16,
+      "native_busy_fraction_of_timed_path": 0.01715468796214138
+    },
+    {
+      "design": "four-regions",
+      "format": "int8",
+      "native_busy_cycles_per_matrix": 26,
+      "timed_path_cycles": 13524,
+      "status_reads": 24,
+      "busy_status_reads": 16,
+      "native_busy_fraction_of_timed_path": 0.015380065069506064
+    },
+    {
+      "design": "proposed",
+      "format": "fp8",
+      "native_busy_cycles_per_matrix": 29,
+      "timed_path_cycles": 13524,
+      "status_reads": 24,
+      "busy_status_reads": 16,
+      "native_busy_fraction_of_timed_path": 0.01715468796214138
+    },
+    {
+      "design": "proposed",
+      "format": "int8",
+      "native_busy_cycles_per_matrix": 26,
+      "timed_path_cycles": 13524,
+      "status_reads": 24,
+      "busy_status_reads": 16,
+      "native_busy_fraction_of_timed_path": 0.015380065069506064
+    }
+  ],
+  "reference_full_offload_int8_ratio_at_other_fraction_025": 2.389424794569489,
+  "source_sha256": "1e7eadd5d1bc0a6230617c69104af5db50272b2a1449860a6b403bbc485a0206"
+}

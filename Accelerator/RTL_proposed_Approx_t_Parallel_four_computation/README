@@ -1,0 +1,32 @@
+Four-region complete-format implementation
+==========================================
+Default approx_t.v retains its previously qualified normalized four-TEP logic.
+The companion approx_t_guarded.v retains fractional results and provides the
+small-format exact Taylor specialization. All arithmetic remains combinational.
+
+Public formats:
+- unsigned/signed 8-bit: exact full 16-bit product using the four-region identity;
+- fixed Q4.4 inputs -> Q12.4 output: one final round-to-nearest-even;
+- FP8 E4M3FN: signed zero, subnormals, RNE, saturation to 448, canonical NaN;
+- FP32: zero/subnormal/Inf/NaN handling, gradual underflow, overflow to Inf,
+  RNE applied to the approximate four-region mantissa product.
+FP32 finite results remain approximate; this is not an exact IEEE multiplier.
+
+The integer specialization maps raw A to X=1+A/256 and applies the same centers
+1.25/1.75 to (X-1)*(Y-1). This eliminates the lossy normalize/shift-back path.
+The residual is a 6x6 distance product plus endpoint shifts, not a full 8x8 RTL
+multiplier. FP32 also retains the small distance multiplier, not a 24x24 product.
+
+Default approx_t standalone synthesis cost is unchanged. The corrected floating
+wrappers cost more than the prior incomplete versions; the no-increase budget
+is not satisfied for those complete wrappers. Consult the actual cost report.
+
+Full explanation/results: Multiplier/Results_Analysis/format_fix/README.md
+Run from project root:
+  python3 Multiplier/run_testbenches.py --jobs 18
+  python3 Multiplier/validate_four_core_formats.py --jobs 18
+  python3 Multiplier/plot_error_distance.py --jobs 18
+  python3 Multiplier/report_four_core_area.py --jobs 18
+
+Other designs' RTL is unchanged. Copied .tex files and older reports remain
+historical and do not describe these final-format fixes.

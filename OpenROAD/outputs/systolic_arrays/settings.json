@@ -1,0 +1,46 @@
+{
+  "orfs": "/OpenROAD-flow-scripts",
+  "out_dir": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays",
+  "select": [
+    "stream_proposed_4x4_fp32",
+    "stream_proposed_8x8_fp32",
+    "stream_four-regions_4x4_fp32",
+    "stream_four-regions_8x8_fp32",
+    "stream_four-computation-pipeline_2x2_fp32",
+    "stream_four-computation-pipeline_4x4_fp32"
+  ],
+  "list": false,
+  "prepare_only": false,
+  "rerun": false,
+  "jobs": 2,
+  "threads": 8,
+  "clock_period_ns": 1.0,
+  "io_delay_fraction": 0.02,
+  "setup_uncertainty_ns": 0.02,
+  "hold_uncertainty_ns": 0.02,
+  "setup_margin_ns": 0.02,
+  "hold_margin_ns": 0.01,
+  "retime": true,
+  "skip_netlist_validation": false,
+  "corner": "TC",
+  "utilization": 35,
+  "place_density": 0.6,
+  "yosys": "yosys",
+  "ram_words": 4096,
+  "activity_map": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/systolic_activity.json",
+  "no_activity": false,
+  "require_activity": true,
+  "kind": [
+    "stream"
+  ],
+  "flow_hashes": {
+    "flow/Makefile": "3294edefc34d7c0519925eea82f53a2963aedbcf73c64acdb4f6fa70baf43e5f",
+    "flow/platforms/asap7/config.mk": "2b3874dca3845bc02a9a323d61a08aa11db669c6fc76a3ef146b79e4e7b6818c",
+    "flow/scripts/load.tcl": "5e4fb7eada46f8309e0bb3135584c1ce572b66939bb2445a7c6ea63ebb69114f",
+    "flow/scripts/final_report.tcl": "8121c0507695d1a71b12302f89bf2f70305299783794aca9efdc5a0a730e59d8",
+    "flow/scripts/synth.tcl": "3e55d3a8411af778227e3fa5dfe2df433abe39b882b2eef517934385d18cf2f5",
+    "flow/scripts/variables.yaml": "460a34bd4e348b1062d72de46ddacaa56db83511b4238e2c3749f51ee6e71b66",
+    "flow/scripts/read_liberty.tcl": "2514cdd1dbc8088eb9af57ef35436642211e690c5a3de378338d6a14e4aa94a7",
+    "flow/scripts/report_metrics.tcl": "a1f1ae305e099b8b652b9aa77666955bc94ab8cb3998cb3948a6b6950eb54f91"
+  }
+}

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="648pt" viewBox="0 0 864 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-02T14:17:34.209922</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 864 648 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 322.56 508.68 
+L 609.84 508.68 
+L 609.84 90.072 
+L 322.56 90.072 
+z
+" clip-path="url(#pdb3799a143)" style="fill: #f5f5f5; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 242.481401 160.866 
+Q 281.521184 160.866 319.33113 160.866 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 314.53113 158.466 
+L 319.33113 160.866 
+L 314.53113 163.266 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 242.481401 191.646 
+Q 281.521184 191.646 319.33113 191.646 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 314.53113 189.246 
+L 319.33113 191.646 
+L 314.53113 194.046 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 611.83994 176.256 
+Q 654.30127 176.256 695.420959 176.256 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 690.620959 173.856 
+L 695.420959 176.256 
+L 690.620959 178.656 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 242.481401 253.206 
+Q 281.521184 253.206 319.33113 253.206 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 314.53113 250.806 
+L 319.33113 253.206 
+L 314.53113 255.606 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 242.481401 283.986 
+Q 281.521184 283.986 319.33113 283.986 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 314.53113 281.586 
+L 319.33113 283.986 
+L 314.53113 286.386 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 611.83994 268.596 
+Q 654.30127 268.596 695.420959 268.596 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 690.620959 266.196 
+L 695.420959 268.596 
+L 690.620959 270.996 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 242.481401 345.546 
+Q 281.521184 345.546 319.33113 345.546 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 314.53113 343.146 
+L 319.33113 345.546 
+L 314.53113 347.946 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 242.481401 376.326 
+Q 281.521184 376.326 319.33113 376.326 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 314.53113 373.926 
+L 319.33113 376.326 
+L 314.53113 378.726 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 611.83994 360.936 
+Q 654.30127 360.936 695.420959 360.936 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 690.620959 358.536 
+L 695.420959 360.936 
+L 690.620959 363.336 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 242.481401 437.886 
+Q 281.521184 437.886 319.33113 437.886 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 314.53113 435.486 
+L 319.33113 437.886 
+L 314.53113 440.286 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 242.481401 468.666 
+Q 281.521184 468.666 319.33113 468.666 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 314.53113 466.266 
+L 319.33113 468.666 
+L 314.53113 471.066 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 611.83994 453.276 
+Q 654.30127 453.276 695.420959 453.276 
+" clip-path="url(#pdb3799a143)" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 690.620959 450.876 
+L 695.420959 453.276 
+L 690.620959 455.676 
+z
+" clip-path="url(#pdb3799a143)" style="stroke: #000000; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle" x="432" y="34.668" transform="rotate(-0 432 34.668)">Four-computation Approx-T multiplier</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="432" y="59.292" transform="rotate(-0 432 59.292)">Four independent operand pairs → four independent results</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="111.618" transform="rotate(-0 466.2 111.618)">approx_t  #(WIDTH = W)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="28.44" y="163.763344" transform="rotate(-0 28.44 163.763344)">x0 [W−2:0]</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="28.44" y="194.543344" transform="rotate(-0 28.44 194.543344)">y0 [W−2:0]</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="168.2532" transform="rotate(-0 466.2 168.2532)">Channel 0</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="192.2616" transform="rotate(-0 466.2 192.2616)">Fixed TEP (1.25, 1.25)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="712.44" y="179.291313" transform="rotate(-0 712.44 179.291313)">f0 [2W−1:0]</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="28.44" y="256.103344" transform="rotate(-0 28.44 256.103344)">x1 [W−2:0]</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="28.44" y="286.883344" transform="rotate(-0 28.44 286.883344)">y1 [W−2:0]</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="260.5932" transform="rotate(-0 466.2 260.5932)">Channel 1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="284.6016" transform="rotate(-0 466.2 284.6016)">Fixed TEP (1.25, 1.75)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="712.44" y="271.631313" transform="rotate(-0 712.44 271.631313)">f1 [2W−1:0]</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="28.44" y="348.443344" transform="rotate(-0 28.44 348.443344)">x2 [W−2:0]</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="28.44" y="379.223344" transform="rotate(-0 28.44 379.223344)">y2 [W−2:0]</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="352.9332" transform="rotate(-0 466.2 352.9332)">Channel 2</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="376.9416" transform="rotate(-0 466.2 376.9416)">Fixed TEP (1.75, 1.25)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="712.44" y="363.971313" transform="rotate(-0 712.44 363.971313)">f2 [2W−1:0]</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="28.44" y="440.783344" transform="rotate(-0 28.44 440.783344)">x3 [W−2:0]</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="28.44" y="471.563344" transform="rotate(-0 28.44 471.563344)">y3 [W−2:0]</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="445.2732" transform="rotate(-0 466.2 445.2732)">Channel 3</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="466.2" y="469.2816" transform="rotate(-0 466.2 469.2816)">Fixed TEP (1.75, 1.75)</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="712.44" y="456.311312" transform="rotate(-0 712.44 456.311312)">f3 [2W−1:0]</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="432" y="539.46" transform="rotate(-0 432 539.46)">Channel mapping: (x0, y0) → f0;  (x1, y1) → f1;  (x2, y2) → f2;  (x3, y3) → f3</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="432" y="565.9308" transform="rotate(-0 432 565.9308)">Normalized inputs: Xᵢ = 1 + xᵢ/S,  Yᵢ = 1 + yᵢ/S;   S = 2^(W−1)</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="432" y="590.5548" transform="rotate(-0 432 590.5548)">Decode each output as fᵢ/S ≈ Xᵢ × Yᵢ. All channels evaluate simultaneously.</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="432" y="615.1788" transform="rotate(-0 432 615.1788)">Combinational core: no configuration, clock, reset or valid ports; allow settling time.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdb3799a143">
+   <rect x="21.6" y="16.2" width="820.8" height="615.6"/>
+  </clipPath>
+ </defs>
+</svg>

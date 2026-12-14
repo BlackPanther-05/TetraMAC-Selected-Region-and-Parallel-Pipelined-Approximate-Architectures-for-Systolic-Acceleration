@@ -1,0 +1,24 @@
+{
+  "job": "four-computation_signed_local",
+  "seed": 20261107,
+  "fp32_samples": 65536,
+  "clock_period_ns": 1.0,
+  "stimulus_clock_mhz": 1000,
+  "vcd_sha256": "0d9ddefe6d6367844fe967c5e69872eec16870ef8985f3bebb32dab2a011fb05",
+  "sources": {
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/approx_t.v": "6c3a815dc447a11c1150d10860968157e74506361c29205423229f4102298f30",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/approx_t_guarded.v": "206c6890f8dcb10ac8ed875e98fc8c6cd0c426464ba8ca4a9dd9688183bef828",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/fixed_point_mul.v": "32cd721795596c207a3b0fc227f73841b1c4e30cfebc22158fbcb659fe6f70f8",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/floating_point_mul.v": "066337a37c91eebf5ce24bc9a86ceae96e0ac74314ef89c8aa98da6f64bccaef",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/four_region_float_mul.v": "eef3ba33b32b6f98a8e73061ef224b03628c5d1d0f615d62c2eebc6ae3892bc9",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/four_region_normalize.v": "ea24a03777e519e97a30feff7c045d99c3af14bd2b5bf31e569268c2241d33d2",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/fp8_e4m3_mul.v": "3ab8350b5d220e570576f9febef9230240974182efabaa8898fe9c9e51c84e6d",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/signed_int_mul.v": "91da6c80231e761b62234e0f1ed76586909319961ccdbc5399179b7a80abac6f",
+    "../Accelerator/RTL_proposed_Approx_t_Parallel_four_computation/unsigned_int_mul.v": "0eb2b78355ccdc2f6d813e6013b455b2199fa5796bb15ad06b9a2fbf06e1529c",
+    "../Accelerator/MAC/RTL/accelerator_mac.v": "b61fbffc1bbbb5e26ee85ca6d918c27da79b59d1dd5968e7d35ec72fff0b8f72",
+    "../Accelerator/MAC/RTL/mac_accumulator.v": "ed57af89499f8e53f6d2eb5d929270a71ca5a2815cce7403a306e7d4fd46e3b0",
+    "../Accelerator/MAC/RTL/mac_fp32_add.v": "cd359fdbe3d4f95dff3e45c7de3813796617774166f6bcf019f56add9a61de70",
+    "../Accelerator/MAC/Test_Bench/mac_tb.sv": "f16d022d606a859e8835d5a1c403b4230209cf83b2a881b8a8a8c59824f2674d"
+  }
+}

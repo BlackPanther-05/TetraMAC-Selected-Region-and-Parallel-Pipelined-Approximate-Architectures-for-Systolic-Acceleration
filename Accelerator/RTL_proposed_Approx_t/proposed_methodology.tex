@@ -1,0 +1,44 @@
+\section{Proposed Methodology: Hardware-Friendly Region-Aware Approximation}
+\label{sec:methodology}
+
+% \subsection{Overview of the Baseline Approximation}
+The baseline Approx-T multiplier architecture simplifies the costly multiplication operation by expanding the product around a fixed Taylor Expansion Point (TEP), typically chosen as $(1.5, 1.5)$ in the mantissa domain. For a normalized mantissa input $x, y \in [1, 2)$, the first-order approximation, denoted as $f^{(0)}(x, y)$, requires only simple shifts and additions:
+\begin{equation}
+    f^{(0)}(x, y) \approx x + y + \frac{x+y}{2} - 1.5
+\end{equation}
+While this level-zero approximation significantly reduces hardware complexity by eliminating full Wallace tree reductions, it suffers from a fundamental limitation: the approximation error grows quadratically as the operands diverge from the TEP. To maintain acceptable inference accuracy in modern Deep Neural Networks (DNNs), a second-order residual bias must be introduced to correct for this divergence.
+
+% \subsection{Challenges in Distance-Based Bias Correction}
+The magnitude of the required bias correction is inherently proportional to the product of the distances of the operands from the TEP: $D_x \times D_y$, where $D_x = x - 1.5$ and $D_y = y - 1.5$. In previous implementations, calculating this second-order distance bias required instantiating a secondary hardware multiplier. When synthesized, standard RTL multiplication operators (e.g., the Verilog \texttt{*} operator) often force standard cell compilers to instantiate bulky, generalized multiplier IP or map the logic to DSP slices. This secondary multiplication severely undermines the area and power savings initially gained by the Taylor approximation.
+
+\subsection{Explicit Shift-and-Add TEP Distance Correction}
+To achieve high arithmetic precision without forfeiting the hardware efficiency of the approximate multiplier, we propose a lightweight, DSP-free distance bias correction architecture. The proposed methodology replaces generalized residual multiplication with an explicit combinatorial shift-and-add structure that aggressively quantizes the distance vectors, as shown in the following steps.
+
+\subsubsection{Distance Extraction and Quantization}
+First, the signed distances $D_x$ and $D_y$ are calculated from the TEP and converted to absolute magnitudes $|D_x|$ and $|D_y|$. Instead of performing a full $W \times W$ bit multiplication on these distance vectors, our proposed architecture selectively extracts only the most significant bits of the error magnitude. 
+
+Specifically, we introduce a parameter $K$ (e.g., $K=6$) that defines the number of TEP correction bits. The absolute distances are rounded and arithmetically shifted right to extract a $K$-bit quantized representation, $q_{Dx}$ and $q_{Dy}$:
+\begin{equation}
+    q_{Dx} = \left( |D_x| + R \right) \gg S_{\text{corr}}
+\end{equation}
+where $R$ is a constant rounding bias and $S_{\text{corr}} = W - 1 - K$ is the dynamic shift amount necessary to isolate the top $K$ bits. This aggressive truncation restricts the subsequent logic to a minimal $K \times K$ footprint, irrespective of the underlying operand width $W$.
+
+\subsubsection{Hardware-Explicit Shift-and-Add Multiplier}
+To strictly prevent the synthesis tool from inferring heavy DSP macros or generating a full generic array multiplier for $q_{Dx} \times q_{Dy}$, the proposed architecture calculates the quantized product ($q_{prod}$) using a fully unrolled, explicit shift-and-add Boolean tree. 
+
+For $K=6$, the $q_{Dx}$ vector is extended and conditionally shifted by $0$ to $5$ positions, multiplexed directly by the individual bits of $q_{Dy}$:
+\begin{equation}
+    q_{prod} = \sum_{i=0}^{K-1} \left( q_{Dy}[i] \: ? \: (q_{Dx} \ll i) : 0 \right)
+\end{equation}
+This explicitly coded routing ensures that standard cell synthesizers optimize the accumulation into a shallow, area-efficient tree of half and full adders, tightly integrated with the rest of the combinational logic.
+
+\subsubsection{Sign Restoration and Level-Zero Integration}
+Following the shift-and-add accumulation, the $2K$-bit product $q_{prod}$ must be realigned with the bit-weighting of the primary datapath. The product is shifted back by an output compensation factor $S_{\text{out}} = 2S_{\text{corr}} - (W - 1)$ to form the unsigned bias magnitude. 
+
+The original sign of the correction is restored by XORing the sign bits of the initial distance vectors:
+\begin{equation}
+    \text{Sign}_{\text{err}} = \text{sgn}(D_x) \oplus \text{sgn}(D_y)
+\end{equation}
+Finally, this properly signed, explicitly computed hardware bias ($HW_{bias}$) is directly summed with the level-zero approximation $f^{(0)}(x, y)$. 
+
+By directly fusing this explicit shift-and-add correction at the base level, the proposed architecture eliminates the deep configuration multiplexer trees used in previous multi-level scalable designs. The result is a monolithic, highly accurate approximation that operates entirely without DSP slices, achieving both optimal area efficiency and the high throughput required for matrix-heavy machine learning inference tasks.

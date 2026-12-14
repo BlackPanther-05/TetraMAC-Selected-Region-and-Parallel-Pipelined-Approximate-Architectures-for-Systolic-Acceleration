@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="522pt" height="460.8pt" viewBox="0 0 522 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-02T11:43:29.670443</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 522 460.8 
+L 522 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.8934 127.251692 
+L 119.2248 127.251692 
+L 119.2248 68.765538 
+L 12.8934 68.765538 
+z
+" clip-path="url(#pb75df24150)" style="fill: #f2f2f2; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 179.9856 127.251692 
+L 342.0144 127.251692 
+L 342.0144 68.765538 
+L 179.9856 68.765538 
+z
+" clip-path="url(#pb75df24150)" style="fill: #f2f2f2; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 402.7752 127.251692 
+L 509.1066 127.251692 
+L 509.1066 68.765538 
+L 402.7752 68.765538 
+z
+" clip-path="url(#pb75df24150)" style="fill: #f2f2f2; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 121.223706 98.008615 
+Q 149.605801 98.008615 177.037568 98.008615 
+" clip-path="url(#pb75df24150)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 173.437568 96.208615 
+L 177.037568 98.008615 
+L 173.437568 99.808615 
+z
+" clip-path="url(#pb75df24150)" style="stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 344.013306 98.008615 
+Q 372.395401 98.008615 399.827168 98.008615 
+" clip-path="url(#pb75df24150)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 396.227168 96.208615 
+L 399.827168 98.008615 
+L 396.227168 99.808615 
+z
+" clip-path="url(#pb75df24150)" style="stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 48.3372 270.808615 
+L 473.6628 270.808615 
+L 473.6628 222.956308 
+L 48.3372 222.956308 
+z
+" clip-path="url(#pb75df24150)" style="fill: #f2f2f2; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 261 272.81025 
+Q 261 276.125306 261 278.490033 
+" clip-path="url(#pb75df24150)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 262.8 274.890033 
+L 261 278.490033 
+L 259.2 274.890033 
+z
+" clip-path="url(#pb75df24150)" style="stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 48.3372 329.294769 
+L 473.6628 329.294769 
+L 473.6628 281.442462 
+L 48.3372 281.442462 
+z
+" clip-path="url(#pb75df24150)" style="fill: #f2f2f2; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 261 331.296404 
+Q 261 334.61146 261 336.976187 
+" clip-path="url(#pb75df24150)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 262.8 333.376187 
+L 261 336.976187 
+L 259.2 333.376187 
+z
+" clip-path="url(#pb75df24150)" style="stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 48.3372 387.780923 
+L 473.6628 387.780923 
+L 473.6628 339.928615 
+L 48.3372 339.928615 
+z
+" clip-path="url(#pb75df24150)" style="fill: #f2f2f2; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 261 389.782558 
+Q 261 393.097614 261 395.46234 
+" clip-path="url(#pb75df24150)" style="fill: none; stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 262.8 391.86234 
+L 261 395.46234 
+L 259.2 391.86234 
+z
+" clip-path="url(#pb75df24150)" style="stroke: #000000; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 48.3372 446.267077 
+L 473.6628 446.267077 
+L 473.6628 398.414769 
+L 48.3372 398.414769 
+z
+" clip-path="url(#pb75df24150)" style="fill: #f2f2f2; stroke: #000000; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 66.0591 148.519385 
+L 455.9409 148.519385 
+" clip-path="url(#pb75df24150)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 66.0591 148.519385 
+L 66.0591 127.251692 
+" clip-path="url(#pb75df24150)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 455.9409 148.519385 
+L 455.9409 127.251692 
+" clip-path="url(#pb75df24150)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="12.8934" y="31.547077" transform="rotate(-0 12.8934 31.547077)">(a) Registered out-of-context timing benchmark</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="66.0591" y="100.492053" transform="rotate(-0 66.0591 100.492053)">Input registers</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(217.44 94.769178)">Combinational DUT</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(213.582656 106.214928)">1 or 4 products/cycle</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="455.9409" y="100.492053" transform="rotate(-0 455.9409 100.492053)">Output registers</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="261" y="169.787077" transform="rotate(-0 261 169.787077)">Shared constrained clock; DUT itself is combinational</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="12.8934" y="201.688615" transform="rotate(-0 12.8934 201.688615)">(b) Implement, validate activity, persist evidence, then clean</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(183.475352 243.822993)">DSP-free synthesize → place → route</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(139.762773 254.632868)">Bounded clock-period search; setup / hold / pulse checks</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(174.195078 302.309147)">Post-route netlist + maximum-delay SDF</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(140.163203 313.119022)">Replay known-state source-VCD inputs at achieved clock</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(189.516328 360.7953)">Gate VCD → SAIF → Vivado power</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(132.393672 371.605175)">Validate coverage ≥95%; unknown physical-net time ≤0.1%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(165.471953 419.281454)">Retain reports + physical maps; commit CSV</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(159.367227 430.091329)">Delete transient workspace; release worker slot</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb75df24150">
+   <rect x="7.83" y="9.216" width="506.34" height="442.368"/>
+  </clipPath>
+ </defs>
+</svg>

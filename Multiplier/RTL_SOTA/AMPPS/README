@@ -1,0 +1,19 @@
+AMPPS SOTA RTL
+==============
+
+Reference:
+  "A Configurable Approximate Multiplier for CNNs using Partial Product
+  Speculation", DATE 2024.
+
+This folder implements the paper's partial-product-speculation multiplier.
+The core maps the repository's Conf_Bit_Mask levels to the AMPPS shift
+configurations:
+
+  L0/L1 -> AMPPS S2
+  L2    -> AMPPS S3
+  L3/L4 -> AMPPS S4
+  L5    -> AMPPS S6
+
+The paper's detailed PPS datapath is defined for 8x8 unsigned multiplication.
+For wider mantissa use in the existing FP32 wrapper, the same pre-processing
+and low-column PPS/truncation policy is scaled conservatively.

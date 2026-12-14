@@ -1,0 +1,94 @@
+{
+  "source_sha256": {
+    "Accelerator/Systollic_Array/RTL/systolic_matmul.v": "1cfcb8c9d5a49c3a660639f5cf238d4d49a42fed3087ad1b490a4a7803f3dea4",
+    "Accelerator/Systollic_Array/run_systolic_testbenches.py": "a3dfd8f84d50f6126e5da2388ee16559f8bd8c1565d1229e2a09af5fe36a1a2b",
+    "Accelerator/Systollic_Array/test_context_reset.py": "c4059f03820080d714f13777463053707a0b042d46882841e1bb0cbd0bfc62d1",
+    "Accelerator/Systollic_Array/verify_retimed_subset.py": "b7c274af3c6792b120b455ef1b909ded709d804739c59351a965fce413fa7aa9",
+    "Accelerator/Systollic_Array/Test_Bench/matrix_tb.sv": "05d20f8d6937985123fe2e9d6ffa68be0c9b2515caeace1e6f5cef1aff6066a2",
+    "Accelerator/Systollic_Array/Test_Bench/stream_tb.sv": "a3abfcc1809a7c72913bd526cacfd88c0b2fd3aed5675d23855f6072d896fc56",
+    "Accelerator/Systollic_Array/Test_Bench/context_reset_tb.sv": "35c6e8ab562127f50fb64657f1af6b67e849338f9ccf6bc124c6376ccc5939c6",
+    "Accelerator/MAC/run_mac_testbenches.py": "c62ea47ea19c5ca67ad2d8e63b38c44266965f2302dfa742396eb051285a319c",
+    "OpenROAD/asap7_flow.py": "df53483eb866f9d547c2e72de8ea4305441e2029f7023004c498d7ae239808dd"
+  },
+  "full_rtl_configurations": 45,
+  "smoke_rtl_configurations": 45,
+  "full_matrix_cases": 550500,
+  "reported_mac_updates": 23850336,
+  "rtl_hot_reset_configurations": 18,
+  "structural_configurations": 45,
+  "flow_unit_tests": 11,
+  "rtl_vcd_files": 198,
+  "retimed_netlist_replays": [
+    {
+      "job": "proposed_2x2_fp32_stream",
+      "status": "passed",
+      "matrices": 400,
+      "coverage": "smoke",
+      "netlist_sha256": "39c97732d1d83c8d4659fbc352652637532249e79b5f060b43e2ae4a2c1bbd9a"
+    },
+    {
+      "job": "proposed_2x2_fp32_array",
+      "status": "passed",
+      "matrices": 400,
+      "coverage": "smoke",
+      "netlist_sha256": "0c3967a7fe6c0d350194f3572c26d79cd1e8c483b50e39f8b0ac74db2d04cc70"
+    },
+    {
+      "job": "four-regions_4x4_fp32_stream",
+      "status": "passed",
+      "matrices": 384,
+      "coverage": "smoke",
+      "netlist_sha256": "a82e9734a85281f0f64c7dfadbd2d259b4c80203ecea92f390a2faea57f7c063"
+    },
+    {
+      "job": "four-computation-pipeline_1x1_fp32_stream",
+      "status": "passed",
+      "matrices": 400,
+      "coverage": "smoke",
+      "netlist_sha256": "eeac4220dc9fb2d54fc5fedbe0b0ef9d8ac6018d598bb5da0bad09b7b89c8b04"
+    },
+    {
+      "job": "proposed_8x8_fp32_stream",
+      "status": "passed",
+      "matrices": 32,
+      "coverage": "bounded retimed mesh regression",
+      "netlist_sha256": "b46e2a586b731f0a244af3821dd1bf34346241fd957d7cbae8ed3bd97baecca5"
+    },
+    {
+      "job": "four-regions_8x8_fp8_stream",
+      "status": "passed",
+      "matrices": 32,
+      "coverage": "bounded retimed mesh regression",
+      "netlist_sha256": "981b3596ae78fe41d44eadfed940b0119cf329c9c4aa34f7dd77b709bfed07b7"
+    },
+    {
+      "job": "four-computation-pipeline_4x4_fp8_stream",
+      "status": "passed",
+      "matrices": 32,
+      "coverage": "bounded retimed mesh regression",
+      "netlist_sha256": "18dffa769043b517076d5d57d7f410dc71f17a69ca850a7f9a8f6af2d34c6869"
+    }
+  ],
+  "retimed_hot_reset_configurations": [
+    "proposed_2x2_fp32",
+    "proposed_8x8_fp32",
+    "four-regions_4x4_fp32",
+    "four-computation-pipeline_1x1_fp32"
+  ],
+  "fp32_contexts": 5,
+  "fp32_context_bits": 3,
+  "scalar_update_latency": {
+    "integer_fixed": 3,
+    "fp8": 6,
+    "fp32": 10
+  },
+  "quad_update_latency": {
+    "integer_fixed": 7,
+    "fp8": 10,
+    "fp32": 14
+  },
+  "target_clock_period_ns": 1,
+  "physical_timing_reverified": false,
+  "physical_runs": "Stopped at user request; no OpenROAD implementation run performed for this correction.",
+  "external_proposed_8x8_fp32_issue": "Newer saved run passed netlist verification, then make exited 2. Detailed failing flow.log is unavailable; the separate P&R failure cause is unconfirmed."
+}

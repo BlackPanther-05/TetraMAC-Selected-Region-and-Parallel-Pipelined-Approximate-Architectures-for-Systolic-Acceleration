@@ -1,0 +1,121 @@
+\subsection{Energy Efficiency Analysis}
+
+Energy consumption is a first-order design metric for edge AI accelerators.
+We derive the energy per multiply operation from the Cadence Genus synthesis
+reports obtained at the 45\,nm predictive technology node. The energy per
+multiply is computed as:
+\begin{equation}
+E_{\text{mul}} = \frac{P_{\text{total}}}{f_{\max}} \quad [\text{pJ}]
+\label{eq:energy_per_mul}
+\end{equation}
+where $P_{\text{total}}$ is the total dynamic power (internal + switching +
+leakage, in mW) and $f_{\max} = 1 / T_{\text{crit}}$ is the maximum
+operating frequency (in GHz) derived from the critical path delay
+$T_{\text{crit}}$ (in ps). The total energy per inference for a given model
+is then:
+\begin{equation}
+E_{\text{inf}} = E_{\text{mul}} \times N_{\text{mul}}
+\label{eq:energy_per_inf}
+\end{equation}
+where $N_{\text{mul}}$ denotes the total number of scalar multiply
+operations in a single forward pass. Table~\ref{tab:energy_full} reports
+$E_{\text{mul}}$ and $E_{\text{inf}}$ for both FP32 and FP8 formats
+across LeNet-5 ($N_{\text{mul}} = 273.2\text{K}$),
+BERT ($N_{\text{mul}} = 81.8\text{M}$), and
+HuBERT ($N_{\text{mul}} = 19.9\text{B}$).
+
+\begin{table*}[t]
+\centering
+\caption{Energy Analysis: Energy per Multiply and Energy per Inference (FP32 and FP8)}
+\label{tab:energy_full}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{l | c c c | c c c | c c c | c c c}
+\toprule
+\multirow{2}{*}{\textbf{Design}}
+  & \multicolumn{3}{c|}{\textbf{$E_{\text{mul}}$ (pJ)}}
+  & \multicolumn{3}{c|}{\textbf{LeNet $E_{\text{inf}}$ ($\mu$J)}}
+  & \multicolumn{3}{c|}{\textbf{BERT $E_{\text{inf}}$ (mJ)}}
+  & \multicolumn{3}{c}{\textbf{HuBERT $E_{\text{inf}}$ (mJ)}} \\
+\cmidrule{2-13}
+  & \textbf{FP32} & \textbf{FP8} & \textbf{$\Delta$\,(\%)}
+  & \textbf{FP32} & \textbf{FP8} & \textbf{$\Delta$\,(\%)}
+  & \textbf{FP32} & \textbf{FP8} & \textbf{$\Delta$\,(\%)}
+  & \textbf{FP32} & \textbf{FP8} & \textbf{$\Delta$\,(\%)} \\
+\midrule
+Baseline
+  & 28.63 & 16.13 & --
+  & 7.82  & 4.41  & --
+  & 2.34  & 1.32  & --
+  & 570.5 & 321.3 & -- \\
+OPACT~\cite{opact}
+  & 36.85 & 8.52  & $+28.7$/$-47.2$
+  & 10.07 & 2.33  & $+28.7$/$-47.2$
+  & 3.01  & 0.70  & $+28.7$/$-47.2$
+  & 734.5 & 169.6 & $+28.7$/$-47.2$ \\
+scaleTRIM~\cite{scaletrim}
+  & 10.59 & 10.08 & $-63.0$/$-37.5$
+  & 2.89  & 2.75  & $-63.0$/$-37.5$
+  & 0.87  & 0.82  & $-63.0$/$-37.5$
+  & 211.0 & 200.9 & $-63.0$/$-37.5$ \\
+ACBAM~\cite{acbam}
+  & 26.67 & 10.83 & $-6.8$/$-32.8$
+  & 7.29  & 2.96  & $-6.8$/$-32.8$
+  & 2.18  & 0.89  & $-6.8$/$-32.8$
+  & 531.5 & 215.9 & $-6.8$/$-32.8$ \\
+FPLNS~\cite{fplns}
+  & 26.60 & 4.89  & $-7.1$/$-69.7$
+  & 7.27  & 1.34  & $-7.1$/$-69.7$
+  & 2.18  & 0.40  & $-7.1$/$-69.7$
+  & 530.0 & 97.4  & $-7.1$/$-69.7$ \\
+\textbf{Proposed\_2}
+  & \textbf{25.62} & \textbf{8.20} & $\mathbf{-10.5}$/$\mathbf{-49.2}$
+  & \textbf{7.00}  & \textbf{2.24} & $\mathbf{-10.5}$/$\mathbf{-49.2}$
+  & \textbf{2.10}  & \textbf{0.67} & $\mathbf{-10.5}$/$\mathbf{-49.2}$
+  & \textbf{510.5} & \textbf{163.4} & $\mathbf{-10.5}$/$\mathbf{-49.2}$ \\
+\bottomrule
+\multicolumn{13}{l}{\scriptsize $\Delta$\,(\%) = percentage change in $E_{\text{mul}}$ relative to Baseline (FP32\,/\,FP8). Negative values indicate energy savings.} \\
+\multicolumn{13}{l}{\scriptsize All values derived from Cadence Genus synthesis at 45\,nm predictive technology node ($T_{\text{crit}}$ = critical path delay).}
+\end{tabular}
+}
+\end{table*}
+
+\subsubsection{Discussion}
+The energy analysis reveals two complementary advantages of \textit{proposed\_2}:
+
+\textbf{(1)~FP32 Domain.}
+In the high-precision regime, \textit{proposed\_2} consumes only $25.62$\,pJ
+per multiply, achieving a $10.5\%$ energy reduction over the baseline
+($28.63$\,pJ). Critically, OPACT---the closest SOTA competitor in terms of
+algorithmic accuracy---incurs a severe $28.7\%$ energy \textit{penalty}
+($36.85$\,pJ) due to the overhead of its nested partial-product accumulation
+logic. For a single HuBERT inference pass, this translates to OPACT consuming
+$734.5$\,mJ versus only $510.5$\,mJ for \textit{proposed\_2}, a saving of
+$224$\,mJ per inference. While scaleTRIM and FPLNS exhibit lower raw
+$E_{\text{mul}}$ values, this comes at the cost of catastrophic accuracy
+degradation (scaleTRIM: $97.90\%$ on LeNet, $-1.38\%$ drop) and algorithmic
+failure in FP8 (MAE $> 1700$ for all four SOTA designs as shown in
+Table~\ref{tab:error_metrics}).
+
+\textbf{(2)~FP8 Domain.}
+In the quantized FP8 regime targeted at edge deployment,
+\textit{proposed\_2} achieves $8.20$\,pJ per multiply---a $49.2\%$
+reduction compared to the baseline ($16.13$\,pJ) and competitive with
+OPACT ($8.52$\,pJ). This is particularly significant because OPACT,
+ACBAM, scaleTRIM, and FPLNS all produce \textit{mathematically invalid}
+outputs in FP8 (MAE $> 1700$, Table~\ref{tab:error_metrics}), rendering
+their lower energy figures meaningless for practical deployment.
+\textit{Proposed\_2} is the \textbf{only} architecture that simultaneously
+achieves sub-$10$\,pJ energy per multiply in FP8 \textit{and} maintains
+exact-baseline algorithmic accuracy ($99.28\%$ on LeNet, $85.21\%$ on BERT,
+$74.39\%$ on HuBERT).
+
+\textbf{Verdict.}
+When accuracy-validity is factored in, \textit{proposed\_2} is the
+Pareto-optimal design across both precision domains: it is the most
+energy-efficient architecture in FP32 among those that preserve baseline
+accuracy, and the only design that delivers both low energy and correct
+outputs in FP8. The distance-based bias correction mechanism
+(Eq.~\ref{eq:distance}) ensures that this efficiency is achieved without
+sacrificing arithmetic fidelity, solidifying the proposed multiplier as a
+drop-in, DSP-free replacement for standard multiplication in edge AI
+inference pipelines.

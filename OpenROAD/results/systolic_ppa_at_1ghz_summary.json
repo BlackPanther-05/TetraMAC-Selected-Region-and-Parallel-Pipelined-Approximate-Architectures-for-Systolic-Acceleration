@@ -1,0 +1,9 @@
+{
+  "source_commit": "e9a146c6ec6182d427af2a93daa8366008f43de9",
+  "source_csv_sha256": "ac4150e2b90157d6af6c588db90a6fa2a0f24ae7b666182130df8cef66e8d2b7",
+  "configurations": 45,
+  "completed": 45,
+  "timing_pass": 42,
+  "fp32_timing_pass": 6,
+  "maximum_frequency_used": false
+}

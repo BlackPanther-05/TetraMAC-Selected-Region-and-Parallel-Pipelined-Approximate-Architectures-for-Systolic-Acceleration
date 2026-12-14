@@ -1,0 +1,434 @@
+[
+  {
+    "job": "proposed_2x2_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_2x2_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "proposed_2x2_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_2x2_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_2x2_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_2x2_signed/accelerator_core.log"
+  },
+  {
+    "job": "proposed_2x2_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_2x2_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_2x2_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_2x2_fixed/accelerator_core.log"
+  },
+  {
+    "job": "proposed_2x2_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_2x2_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_2x2_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_2x2_fp8/accelerator_core.log"
+  },
+  {
+    "job": "proposed_2x2_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_2x2_fp8/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_4x4_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_4x4_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "proposed_4x4_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_4x4_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_4x4_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_4x4_signed/accelerator_core.log"
+  },
+  {
+    "job": "proposed_4x4_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_4x4_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_4x4_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_4x4_fixed/accelerator_core.log"
+  },
+  {
+    "job": "proposed_4x4_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_4x4_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_4x4_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_4x4_fp8/accelerator_core.log"
+  },
+  {
+    "job": "proposed_4x4_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_4x4_fp8/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_8x8_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_8x8_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "proposed_8x8_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_8x8_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_8x8_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_8x8_signed/accelerator_core.log"
+  },
+  {
+    "job": "proposed_8x8_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_8x8_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_8x8_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_8x8_fixed/accelerator_core.log"
+  },
+  {
+    "job": "proposed_8x8_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_8x8_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "proposed_8x8_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_8x8_fp8/accelerator_core.log"
+  },
+  {
+    "job": "proposed_8x8_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/proposed_8x8_fp8/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_2x2_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_2x2_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_2x2_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_2x2_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_2x2_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_2x2_signed/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_2x2_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_2x2_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_2x2_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_2x2_fixed/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_2x2_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_2x2_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_2x2_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_2x2_fp8/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_2x2_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_2x2_fp8/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_4x4_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_4x4_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_4x4_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_4x4_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_4x4_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_4x4_signed/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_4x4_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_4x4_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_4x4_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_4x4_fixed/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_4x4_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_4x4_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_4x4_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_4x4_fp8/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_4x4_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_4x4_fp8/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_8x8_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_8x8_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_8x8_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_8x8_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_8x8_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_8x8_signed/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_8x8_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_8x8_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_8x8_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_8x8_fixed/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_8x8_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_8x8_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-regions_8x8_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_8x8_fp8/accelerator_core.log"
+  },
+  {
+    "job": "four-regions_8x8_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-regions_8x8_fp8/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_1x1_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_1x1_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_1x1_signed/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_1x1_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_1x1_fixed/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_1x1_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_1x1_fp8/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_1x1_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_1x1_fp8/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_2x2_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_2x2_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_2x2_signed/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_2x2_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_2x2_fixed/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_2x2_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_2x2_fp8/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_2x2_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_2x2_fp8/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_unsigned",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_4x4_unsigned/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_unsigned",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_4x4_unsigned/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_signed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_4x4_signed/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_signed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_4x4_signed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_fixed",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_4x4_fixed/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_fixed",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_4x4_fixed/accelerator_picorv32.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_fp8",
+    "top": "accelerator_core",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_4x4_fp8/accelerator_core.log"
+  },
+  {
+    "job": "four-computation-pipeline_4x4_fp8",
+    "top": "accelerator_picorv32",
+    "status": "passed",
+    "log": "Accelerator/Accelerator IP + RISCV/build/structure/four-computation-pipeline_4x4_fp8/accelerator_picorv32.log"
+  }
+]

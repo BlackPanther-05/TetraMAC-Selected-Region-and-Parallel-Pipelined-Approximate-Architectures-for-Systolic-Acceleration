@@ -1,0 +1,21 @@
+{
+  "job": "proposed_fp32_external",
+  "seed": 20261107,
+  "fp32_samples": 65536,
+  "clock_period_ns": 1.0,
+  "stimulus_clock_mhz": 1000,
+  "vcd_sha256": "147e1c09ef75cbe19757892153bee8e7f03a4a0bbacda368330bc43ed82b3c01",
+  "sources": {
+    "../Accelerator/RTL_proposed_Approx_t/approx_t.v": "75cf9c63c330106eeade392cc05a04114f9c6967bfca1187a692dde7cf7a86be",
+    "../Accelerator/RTL_proposed_Approx_t/fixed_point_mul.v": "34b3b06f0523777fa2c00e4dbf78bc84e416bc5a99ee21d2a6e85241aea11837",
+    "../Accelerator/RTL_proposed_Approx_t/floating_point_mul.v": "42750c8b47979ab417da8af025dd3d4257bb693e17c5f376a020290f33c446be",
+    "../Accelerator/RTL_proposed_Approx_t/fp8_e4m3_mul.v": "6ef8ecf8d6b24b5e1a7cabb55753b36f0467f1ea437efa40052ea79a99dc35e0",
+    "../Accelerator/RTL_proposed_Approx_t/leading_one_detector.v": "0d13460de55f6643d6682e5dad7e62c9280191b07dd1b6541452f63e05805652",
+    "../Accelerator/RTL_proposed_Approx_t/signed_int_mul.v": "1db64b04845bcaa876763e0a4e87e0c84d87e0bf260059a53571f1fa041bae0f",
+    "../Accelerator/RTL_proposed_Approx_t/unsigned_int_mul.v": "bc874f0161d18db428060c0a84b47527b8116c9170f686f685c0a90825b36894",
+    "../Accelerator/MAC/RTL/accelerator_mac.v": "b61fbffc1bbbb5e26ee85ca6d918c27da79b59d1dd5968e7d35ec72fff0b8f72",
+    "../Accelerator/MAC/RTL/mac_accumulator.v": "ed57af89499f8e53f6d2eb5d929270a71ca5a2815cce7403a306e7d4fd46e3b0",
+    "../Accelerator/MAC/RTL/mac_fp32_add.v": "cd359fdbe3d4f95dff3e45c7de3813796617774166f6bcf019f56add9a61de70",
+    "../Accelerator/MAC/Test_Bench/mac_tb.sv": "f16d022d606a859e8835d5a1c403b4230209cf83b2a881b8a8a8c59824f2674d"
+  }
+}

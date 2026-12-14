@@ -1,0 +1,36 @@
+{
+  "documentation_date": "2026-11-03",
+  "current_rows": 577,
+  "archived_rows": 732,
+  "distinct_numerical_jobs": 190,
+  "full_format_numerical_jobs": 170,
+  "fpga_rows": 570,
+  "full_format_fpga_rows": 510,
+  "joined_fpga_rows": 570,
+  "families": [
+    "base",
+    "AMPPS",
+    "OPACT",
+    "PCTM",
+    "scaleTRIM",
+    "proposed",
+    "four-regions",
+    "four-computation",
+    "four-computation-pipeline"
+  ],
+  "boards": [
+    "artix35t",
+    "artix50t",
+    "zcu106"
+  ],
+  "selected_rows": 670,
+  "source_sha256": {
+    "Results_Analysis/comparison.csv": "411b5652ff39fb57d5da30abf0608e551a9746794e69f46a607a957024563bbd",
+    "Documentation/data/archive_2026-11-02/comparison_snapshot.csv": "35fa95ed87dde2c119b9a398d8a4a793eaaa2c8cd967e2046918b3664be1d7ad"
+  },
+  "selection_csv_sha256": "7b75a8b7596d417dd75f7a3cf0d988175c6776acf6ef90f7264ed35bb9b58fe1",
+  "fpga_status": {
+    "failed": 314,
+    "passed": 256
+  }
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "name": "stream_proposed_4x4_fp32",
+    "kind": "stream",
+    "top": "systolic_stream",
+    "sources": [
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/approx_t.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/fixed_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/floating_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/fp8_e4m3_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/leading_one_detector.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/signed_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/unsigned_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/accelerator_mac.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_accumulator.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_fp32_add.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/Systollic_Array/RTL/systolic_matmul.v"
+    ],
+    "parameters": {
+      "FORMAT": 4,
+      "SIZE": 4,
+      "TILE": 1
+    },
+    "defines": [],
+    "clocked": true,
+    "vcd": ""
+  },
+  {
+    "name": "stream_proposed_8x8_fp32",
+    "kind": "stream",
+    "top": "systolic_stream",
+    "sources": [
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/approx_t.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/fixed_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/floating_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/fp8_e4m3_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/leading_one_detector.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/signed_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t/unsigned_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/accelerator_mac.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_accumulator.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_fp32_add.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/Systollic_Array/RTL/systolic_matmul.v"
+    ],
+    "parameters": {
+      "FORMAT": 4,
+      "SIZE": 8,
+      "TILE": 1
+    },
+    "defines": [],
+    "clocked": true,
+    "vcd": ""
+  },
+  {
+    "name": "stream_four-regions_4x4_fp32",
+    "kind": "stream",
+    "top": "systolic_stream",
+    "sources": [
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/approx_t.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/approx_t_guarded.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/fixed_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/floating_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/four_region_float_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/four_region_normalize.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/fp8_e4m3_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/leading_one_detector.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/signed_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/unsigned_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/accelerator_mac.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_accumulator.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_fp32_add.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/Systollic_Array/RTL/systolic_matmul.v"
+    ],
+    "parameters": {
+      "FORMAT": 4,
+      "SIZE": 4,
+      "TILE": 1
+    },
+    "defines": [],
+    "clocked": true,
+    "vcd": ""
+  },
+  {
+    "name": "stream_four-regions_8x8_fp32",
+    "kind": "stream",
+    "top": "systolic_stream",
+    "sources": [
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/approx_t.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/approx_t_guarded.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/fixed_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/floating_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/four_region_float_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/four_region_normalize.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/fp8_e4m3_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/leading_one_detector.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/signed_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_Parallel_four_regions/unsigned_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/accelerator_mac.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_accumulator.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_fp32_add.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/Systollic_Array/RTL/systolic_matmul.v"
+    ],
+    "parameters": {
+      "FORMAT": 4,
+      "SIZE": 8,
+      "TILE": 1
+    },
+    "defines": [],
+    "clocked": true,
+    "vcd": ""
+  },
+  {
+    "name": "stream_four-computation-pipeline_2x2_fp32",
+    "kind": "stream",
+    "top": "systolic_stream",
+    "sources": [
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/approx_t.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/fixed_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/floating_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/four_region_normalize.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/fp8_e4m3_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_float_codec.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_kernel.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_lane.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_local_fp32.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/signed_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/unsigned_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/accelerator_mac.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_accumulator.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_fp32_add.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/Systollic_Array/RTL/systolic_matmul.v"
+    ],
+    "parameters": {
+      "FORMAT": 4,
+      "SIZE": 2,
+      "TILE": 2
+    },
+    "defines": [
+      "MAC_QUAD",
+      "MAC_PIPE"
+    ],
+    "clocked": true,
+    "vcd": ""
+  },
+  {
+    "name": "stream_four-computation-pipeline_4x4_fp32",
+    "kind": "stream",
+    "top": "systolic_stream",
+    "sources": [
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/approx_t.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/fixed_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/floating_point_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/four_region_normalize.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/fp8_e4m3_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_float_codec.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_kernel.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_lane.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/pipeline_local_fp32.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/signed_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/RTL_proposed_Approx_t_prallel_four_computation_pipeline/unsigned_int_mul.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/accelerator_mac.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_accumulator.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/MAC/RTL/mac_fp32_add.v",
+      "/home/ihs12/TetraMAC_OpenROAD/Accelerator/Systollic_Array/RTL/systolic_matmul.v"
+    ],
+    "parameters": {
+      "FORMAT": 4,
+      "SIZE": 4,
+      "TILE": 2
+    },
+    "defines": [
+      "MAC_QUAD",
+      "MAC_PIPE"
+    ],
+    "clocked": true,
+    "vcd": ""
+  }
+]

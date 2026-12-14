@@ -1,0 +1,22 @@
+{
+  "job": "stream_proposed_8x8_fp32",
+  "kind": "stream",
+  "platform": "asap7",
+  "corner": "TC",
+  "vt": "RVT",
+  "clock_period_ns": 1.0,
+  "clock_type": "real",
+  "orfs_revision": "unversioned",
+  "ram_implementation": "not applicable",
+  "signoff": "research flow; GDS creation is not foundry signoff",
+  "power_basis": "RTL activity plus propagated/estimated internal activity",
+  "signature": "7f7300a9ddaf40023b2a937d2a6ad3705014e4ad7435ab92d891544b38d8df90",
+  "run_dir": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_8x8_fp32/7f7300a9ddaf4002",
+  "status": "FAILED",
+  "config": "/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_8x8_fp32/7f7300a9ddaf4002/inputs/config.mk",
+  "retimed_netlist_verified": true,
+  "retimed_netlist_sha256": "8686733b0c78d9ad68bb1dc1a3861b71aee148afad28757a287663b5c8e91a1f",
+  "command": "[\"make\", \"-C\", \"/OpenROAD-flow-scripts/flow\", \"DESIGN_CONFIG=/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_8x8_fp32/7f7300a9ddaf4002/inputs/config.mk\", \"FLOW_HOME=/OpenROAD-flow-scripts/flow\", \"WORK_HOME=/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_8x8_fp32/7f7300a9ddaf4002/work\", \"FLOW_VARIANT=base\", \"NUM_CORES=8\", \"all\"]",
+  "error": "Exit 2; see /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systolic_arrays/runs/stream_proposed_8x8_fp32/7f7300a9ddaf4002/flow.log",
+  "wall_seconds": 2667.087
+}

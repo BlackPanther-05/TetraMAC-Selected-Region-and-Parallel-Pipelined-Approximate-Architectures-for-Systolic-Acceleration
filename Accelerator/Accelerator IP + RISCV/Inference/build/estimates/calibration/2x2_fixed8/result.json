@@ -1,0 +1,26 @@
+{
+  "signature": "40bc34dd23b8ebd3620c2691e4df2087fbfee47ce2df8ec8a52d4adc1c3236f9",
+  "identity": {
+    "runner_sha256": "0ac3fb3dab6da0befaeef9430f28881e380e037f41ad74225dd68f08eb35d366",
+    "toolchain_prefix": "riscv64-unknown-elf-",
+    "compiler_version": "riscv64-unknown-elf-gcc () 16.1.0",
+    "source_sha256": {
+      "Accelerator/Accelerator IP + RISCV/Inference/Software/software_mac.c": "115842c0996e8848df2c5b70482b5742cb9efe6ff02314202b884c9e145dc398",
+      "Accelerator/Accelerator IP + RISCV/Inference/Software/calibrate.c": "e06a4fb6dd7f40c0d0f4a8fe9d0f87edf2dd1d7b7a2d1718732d234562d43f01",
+      "Accelerator/Accelerator IP + RISCV/Software/start.S": "367d370ea86ad01c53dff57add88a4f2c0e840e2f53bc4ede7b07349de05f922",
+      "Accelerator/Accelerator IP + RISCV/Software/link.ld": "f571829e77aed640bdd4d1edc59a78629747d3eab05240eab03b16e34d64d547",
+      "Accelerator/Accelerator IP + RISCV/Inference/Test_Bench/cpu_reference_tb.sv": "a63e044bc75b0077f1def8a923bd389415efc2e9667c5827e50789bd43265138",
+      "Accelerator/Accelerator IP + RISCV/vendor/picorv32/picorv32.v": "0836050971b3c6cdd28ac3b1e5719a67fb645161912bef1e472e63995ceb0622"
+    },
+    "fixture_sha256": "99b736e2ba987ed967b0f1da061af49ab7f368852d5674570f17fcd912fe039a",
+    "mode": "fixed8",
+    "n": 2
+  },
+  "n": 2,
+  "mode": "fixed8",
+  "cases": 8,
+  "cycles": 26062,
+  "cycles_per_matrix": 3257.75,
+  "cycles_per_mac": 407.21875,
+  "scope": "Actual RV32I software exact non-FP32 matrix kernels, including setup/result checks; not whole model inference"
+}

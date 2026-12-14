@@ -1,0 +1,9 @@
+{
+  "scope": "CVA6 RTL matrix kernels, not whole model inference or physical timing closure",
+  "core_commit": "742dc82a0c706e0a3bfb98b709fd3ee06d50d12a",
+  "configuration": "cv64a6_imafdc_sv39; firmware RV64IMAC; F/D hardware present but unused",
+  "cpu_clock_ghz_assumed": 1,
+  "accelerator_shared_clock_ghz_assumed": 1,
+  "wall_seconds": 191.96514695200312,
+  "rows": 36
+}

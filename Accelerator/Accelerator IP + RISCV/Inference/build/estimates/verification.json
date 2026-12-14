@@ -1,0 +1,21 @@
+{
+  "scope": "Exploratory estimates only; no whole-model RISC-V inference or physical clock validation",
+  "product_variants_exhaustively_checked": 12,
+  "operand_pairs_per_variant": 65536,
+  "cpu_reference_calibrations": 12,
+  "cpu_reference_matrices": 96,
+  "matched_hardware_kernel_configurations": 36,
+  "projection_unit_tests": 4,
+  "projection_rows": 369,
+  "accepted_application_selections": 41,
+  "skipped_application_selections": 7,
+  "cached_repeat_wall_seconds": 0.277,
+  "sources": {
+    "Accelerator/Accelerator IP + RISCV/Inference/prepare_plan.py": "622aa942c2e8d2ac3843f3fe54b9503f2f0bc49e3e45e6fff19b997e04ae31ff",
+    "Accelerator/Accelerator IP + RISCV/Inference/run_estimates.py": "0ac3fb3dab6da0befaeef9430f28881e380e037f41ad74225dd68f08eb35d366",
+    "Accelerator/Accelerator IP + RISCV/Inference/Software/software_mac.c": "115842c0996e8848df2c5b70482b5742cb9efe6ff02314202b884c9e145dc398",
+    "Accelerator/Accelerator IP + RISCV/Inference/Software/calibrate.c": "e06a4fb6dd7f40c0d0f4a8fe9d0f87edf2dd1d7b7a2d1718732d234562d43f01",
+    "Accelerator/Accelerator IP + RISCV/Inference/Test_Bench/cpu_reference_tb.sv": "a63e044bc75b0077f1def8a923bd389415efc2e9667c5827e50789bd43265138",
+    "Accelerator/Accelerator IP + RISCV/Inference/test_estimates.py": "99f07a6923f1bb92d5360ee28561059a137b6098d0ce3af1e1a45a1ea44ddab8"
+  }
+}

@@ -1,0 +1,24 @@
+ARGV: ["make", "-C", "/OpenROAD-flow-scripts/flow", "DESIGN_CONFIG=/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/inputs/config.mk", "FLOW_HOME=/OpenROAD-flow-scripts/flow", "WORK_HOME=/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work", "FLOW_VARIANT=base", "NUM_CORES=4", "run", "RUN_SCRIPT=/home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/inputs/postroute.tcl", "RUN_LOG_NAME_STEM=asap7_postroute"]
+make: Entering directory '/OpenROAD-flow-scripts/flow'
+/opt/orfs-python/bin/python3 /OpenROAD-flow-scripts/flow/scripts/run_command.py --log /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work/logs/asap7/stream_proposed_8x8_unsigned/base/asap7_postroute.log --tee -- /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init -threads 4  -no_splash  /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/inputs/postroute.tcl
+source /OpenROAD-flow-scripts/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work/objects/binary_libs/asap7/asap7sc7p5t_AO_RVT_TT_nldm_211120@4181747-1794015536-fbb2a041.blib
+read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work/objects/binary_libs/asap7/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122@69356-1794015536-fbb2a041.blib
+read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work/objects/binary_libs/asap7/asap7sc7p5t_OA_RVT_TT_nldm_211120@3765433-1794015536-fbb2a041.blib
+read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work/objects/binary_libs/asap7/asap7sc7p5t_SEQ_RVT_TT_nldm_220123@1512690-1794015536-fbb2a041.blib
+read_liberty /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work/objects/binary_libs/asap7/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120@446864-1794015536-fbb2a041.blib
+read_db /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work/results/asap7/stream_proposed_8x8_unsigned/base/6_final.odb
+read_sdc /home/ihs12/TetraMAC_OpenROAD/OpenROAD/outputs/systems/runs/stream_proposed_8x8_unsigned/9ba86fd5da31d69a/work/results/asap7/stream_proposed_8x8_unsigned/base/6_final.sdc
+source /OpenROAD-flow-scripts/flow/platforms/asap7/setRC.tcl
+ time 1ps
+ capacitance 1fF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1pW
+ distance 1um
+Design area 6849 um^2 44% utilization.
+Annotated 3014 pin activities.
+ASAP7_POSTROUTE_REPORT_COMPLETE
+Elapsed time: 0:14.85[h:]min:sec. CPU time: user 16.98 sys 0.41 (117%). Peak memory: 780800KB.
+make: Leaving directory '/OpenROAD-flow-scripts/flow'

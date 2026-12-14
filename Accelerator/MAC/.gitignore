@@ -1,0 +1,5 @@
+build/
+__pycache__/
+FPGA/work/
+FPGA/cache/
+FPGA/generated/

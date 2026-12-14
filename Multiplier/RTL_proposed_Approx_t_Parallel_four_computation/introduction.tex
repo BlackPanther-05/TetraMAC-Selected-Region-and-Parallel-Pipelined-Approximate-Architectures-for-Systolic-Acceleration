@@ -1,0 +1,17 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Deep Neural Networks (DNNs) have achieved unprecedented success across a wide range of applications, including computer vision and natural language processing. However, the inference phase of these models demands massive computational resources, largely dominated by millions of matrix multiplication operations. To deploy such models on resource-constrained edge devices, approximate computing has emerged as a highly effective paradigm. By intentionally trading off negligible application-level accuracy for significant hardware savings, approximate multipliers have become a cornerstone of energy-efficient AI hardware design.
+
+Among various approximate designs, Taylor expansion-based architectures (such as Approx-T) have demonstrated exceptional promise. These designs simplify the costly binary multiplication by expanding the product around a fixed Taylor Expansion Point (TEP) in the mantissa domain. This allows the baseline multiplication to be approximated using only low-cost shift and add operations. However, this base approximation suffers from a fundamental limitation: the approximation error grows quadratically as the input operands diverge from the TEP. 
+
+Despite these advantages, existing Taylor-based architectures typically employ a multi-level approximation hierarchy, progressively adding correction terms or multiplexing between precision levels for accuracy refinement. Such a strategy introduces unnecessary hardware overhead, as the complex configuration logic and secondary multiplier blocks incur significant area and power costs with only marginal accuracy improvements in practical ML inference. 
+
+To overcome these limitations, this paper proposes a direct, monolithic approximate multiplier that leverages the spatial relationship between the input operands and the Taylor Expansion Point (TEP) to dynamically estimate error correction values. By calculating the exact distance of the operands from the TEP ($D_x$ and $D_y$), the underlying approximation error can be directly quantified and corrected. Instead of relying on a sequential or configurable multi-level hierarchy, the proposed architecture explicitly computes a hardware-friendly distance-based residual bias using a lightweight shift-and-add mechanism. This distance-aware correction strategy eliminates the need for deep multiplexer trees and bulky DSP macros, ensuring high computational accuracy while delivering superior throughput and improved energy efficiency for ML inference workloads.
+
+The primary contributions of this paper are summarized as follows:
+\begin{itemize}
+    \item We present a novel hardware-friendly approximation architecture that directly estimates error correction values based on the operand distances from the TEP, bypassing the need for a multi-level precision hierarchy.
+    \item We introduce an explicit, lightweight shift-and-add Boolean tree for distance bias multiplication, strictly preventing synthesis tools from instantiating bulky DSP macros or generic hardware multipliers.
+    \item We demonstrate through extensive application-level benchmarking that the proposed direct-correction architecture achieves optimal accuracy for DNN inference (e.g., LeNet, BERT) while significantly reducing area, power consumption, and latency compared to state-of-the-art scalable multiplier designs.
+\end{itemize}
